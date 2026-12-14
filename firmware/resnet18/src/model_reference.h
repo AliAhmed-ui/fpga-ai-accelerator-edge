@@ -1,0 +1,14 @@
+#ifndef MODEL_REFERENCE_H
+#define MODEL_REFERENCE_H
+
+#define WBX_FILE_BYTES 5697660U
+#define WBX_FILE_CRC32 0x4D360E96U
+#define MODEL_W_BYTES  5685672U
+#define MODEL_B_WORDS  4842U
+#define MODEL_X_BYTES  2304U
+
+static const int reference_scores[] = {
+    13884, 8421, 8421, 758030, 8421, 169139, 8421, 8421, 8421, 8421,
+};
+
+#endif

@@ -1,0 +1,13 @@
+# Python environment used for training, export and verification (Python 3.11.5).
+# Versions match the project's conda environment and CGRA4ML's pyproject.toml.
+#   conda create -n cgra4ml python=3.11.5 && conda activate cgra4ml
+#   pip install -r requirements.txt
+#   pip install -e third_party/cgra4ml        # the deepsocflow package (CGRA4ML)
+numpy==1.26.2
+pyparsing==3.0.9
+pytest==7.4.0
+QKeras==0.9.0
+tensorflow==2.15.0
+keras==2.15.0
+tensorflow-model-optimization==0.7.5
+h5py==3.16.0

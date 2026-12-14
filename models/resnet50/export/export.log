@@ -1,0 +1,1676 @@
+2026-12-07 02:08:28.775009: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-07 02:08:28.775097: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-07 02:08:28.776960: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-07 02:08:28.785297: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-07 02:08:29.885057: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+2026-12-07 02:08:31.377668: I external/local_xla/xla/stream_executor/cuda/cuda_executor.cc:901] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero. See more at https://github.com/torvalds/linux/blob/v6.0/Documentation/ABI/testing/sysfs-bus-pci#L344-L355
+2026-12-07 02:08:31.438303: I external/local_xla/xla/stream_executor/cuda/cuda_executor.cc:901] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero. See more at https://github.com/torvalds/linux/blob/v6.0/Documentation/ABI/testing/sysfs-bus-pci#L344-L355
+2026-12-07 02:08:31.440516: I external/local_xla/xla/stream_executor/cuda/cuda_executor.cc:901] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero. See more at https://github.com/torvalds/linux/blob/v6.0/Documentation/ABI/testing/sysfs-bus-pci#L344-L355
+2026-12-07 02:08:31.444191: I external/local_xla/xla/stream_executor/cuda/cuda_executor.cc:901] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero. See more at https://github.com/torvalds/linux/blob/v6.0/Documentation/ABI/testing/sysfs-bus-pci#L344-L355
+2026-12-07 02:08:31.447000: I external/local_xla/xla/stream_executor/cuda/cuda_executor.cc:901] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero. See more at https://github.com/torvalds/linux/blob/v6.0/Documentation/ABI/testing/sysfs-bus-pci#L344-L355
+2026-12-07 02:08:31.449167: I external/local_xla/xla/stream_executor/cuda/cuda_executor.cc:901] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero. See more at https://github.com/torvalds/linux/blob/v6.0/Documentation/ABI/testing/sysfs-bus-pci#L344-L355
+2026-12-07 02:08:31.579475: I external/local_xla/xla/stream_executor/cuda/cuda_executor.cc:901] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero. See more at https://github.com/torvalds/linux/blob/v6.0/Documentation/ABI/testing/sysfs-bus-pci#L344-L355
+2026-12-07 02:08:31.581468: I external/local_xla/xla/stream_executor/cuda/cuda_executor.cc:901] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero. See more at https://github.com/torvalds/linux/blob/v6.0/Documentation/ABI/testing/sysfs-bus-pci#L344-L355
+2026-12-07 02:08:31.583362: I external/local_xla/xla/stream_executor/cuda/cuda_executor.cc:901] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero. See more at https://github.com/torvalds/linux/blob/v6.0/Documentation/ABI/testing/sysfs-bus-pci#L344-L355
+2026-12-07 02:08:31.585205: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1929] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 2124 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 3050 Ti Laptop GPU, pci bus id: 0000:01:00.0, compute capability: 8.6
+2026-12-07 02:08:31.753317: I external/local_tsl/tsl/platform/default/subprocess.cc:304] Start cannot spawn child process: No such file or directory
+~/miniconda3/envs/cgra4ml_env/lib/python3.11/site-packages/keras/src/initializers/initializers.py:120: UserWarning: The initializer HeNormal is unseeded and being called multiple times, which will return identical values each time (even if the initializer is unseeded). Please update your code to provide a seed to the initializer, or avoid using the same initializer instance more than once.
+  warnings.warn(
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+0 x: (None, 32, 32, 3), prev:None
+1 x: (None, 8, 8, 64), prev:0
+2 x: (None, 8, 8, 64), prev:0
+3 x: (None, 8, 8, 64), prev:2
+4 x: (None, 8, 8, 64), prev:3
+5 x: (None, 8, 8, 256), prev:4
+6 x: (None, 8, 8, 64), prev:5
+7 x: (None, 8, 8, 64), prev:6
+8 x: (None, 8, 8, 256), prev:7
+9 x: (None, 8, 8, 64), prev:8
+10 x: (None, 8, 8, 64), prev:9
+11 x: (None, 8, 8, 256), prev:10
+12 x: (None, 8, 8, 256), prev:10
+13 x: (None, 8, 8, 128), prev:12
+14 x: (None, 8, 8, 128), prev:13
+15 x: (None, 8, 8, 512), prev:14
+16 x: (None, 8, 8, 128), prev:15
+17 x: (None, 8, 8, 128), prev:16
+18 x: (None, 8, 8, 512), prev:17
+19 x: (None, 8, 8, 128), prev:18
+20 x: (None, 8, 8, 128), prev:19
+21 x: (None, 8, 8, 512), prev:20
+22 x: (None, 8, 8, 128), prev:21
+23 x: (None, 8, 8, 128), prev:22
+24 x: (None, 8, 8, 512), prev:23
+25 x: (None, 8, 8, 512), prev:23
+26 x: (None, 8, 8, 256), prev:25
+27 x: (None, 8, 8, 256), prev:26
+28 x: (None, 8, 8, 1024), prev:27
+29 x: (None, 8, 8, 256), prev:28
+30 x: (None, 8, 8, 256), prev:29
+31 x: (None, 8, 8, 1024), prev:30
+32 x: (None, 8, 8, 256), prev:31
+33 x: (None, 8, 8, 256), prev:32
+34 x: (None, 8, 8, 1024), prev:33
+35 x: (None, 8, 8, 256), prev:34
+36 x: (None, 8, 8, 256), prev:35
+37 x: (None, 8, 8, 1024), prev:36
+38 x: (None, 8, 8, 256), prev:37
+39 x: (None, 8, 8, 256), prev:38
+40 x: (None, 8, 8, 1024), prev:39
+41 x: (None, 8, 8, 256), prev:40
+42 x: (None, 8, 8, 256), prev:41
+43 x: (None, 8, 8, 1024), prev:42
+44 x: (None, 8, 8, 1024), prev:42
+45 x: (None, 8, 8, 512), prev:44
+46 x: (None, 8, 8, 512), prev:45
+47 x: (None, 8, 8, 2048), prev:46
+48 x: (None, 8, 8, 512), prev:47
+49 x: (None, 8, 8, 512), prev:48
+50 x: (None, 8, 8, 2048), prev:49
+51 x: (None, 8, 8, 512), prev:50
+52 x: (None, 8, 8, 512), prev:51
+53 x: (None, 2048), prev:52
+Golden image label: 3
+2026-12-07 02:08:41.577437: I external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:454] Loaded cuDNN version 8904
+2026-12-07 02:08:41.634036: I external/local_tsl/tsl/platform/default/subprocess.cc:304] Start cannot spawn child process: No such file or directory
+0 x: (1, 32, 32, 3), prev:None
+1 x: (1, 8, 8, 64), prev:0
+2 x: (1, 8, 8, 64), prev:0
+3 x: (1, 8, 8, 64), prev:2
+4 x: (1, 8, 8, 64), prev:3
+5 x: (1, 8, 8, 256), prev:4
+6 x: (1, 8, 8, 64), prev:5
+7 x: (1, 8, 8, 64), prev:6
+8 x: (1, 8, 8, 256), prev:7
+9 x: (1, 8, 8, 64), prev:8
+10 x: (1, 8, 8, 64), prev:9
+11 x: (1, 8, 8, 256), prev:10
+12 x: (1, 8, 8, 256), prev:10
+13 x: (1, 8, 8, 128), prev:12
+14 x: (1, 8, 8, 128), prev:13
+15 x: (1, 8, 8, 512), prev:14
+16 x: (1, 8, 8, 128), prev:15
+17 x: (1, 8, 8, 128), prev:16
+18 x: (1, 8, 8, 512), prev:17
+19 x: (1, 8, 8, 128), prev:18
+20 x: (1, 8, 8, 128), prev:19
+21 x: (1, 8, 8, 512), prev:20
+22 x: (1, 8, 8, 128), prev:21
+23 x: (1, 8, 8, 128), prev:22
+24 x: (1, 8, 8, 512), prev:23
+25 x: (1, 8, 8, 512), prev:23
+26 x: (1, 8, 8, 256), prev:25
+27 x: (1, 8, 8, 256), prev:26
+28 x: (1, 8, 8, 1024), prev:27
+29 x: (1, 8, 8, 256), prev:28
+30 x: (1, 8, 8, 256), prev:29
+31 x: (1, 8, 8, 1024), prev:30
+32 x: (1, 8, 8, 256), prev:31
+33 x: (1, 8, 8, 256), prev:32
+34 x: (1, 8, 8, 1024), prev:33
+35 x: (1, 8, 8, 256), prev:34
+36 x: (1, 8, 8, 256), prev:35
+37 x: (1, 8, 8, 1024), prev:36
+38 x: (1, 8, 8, 256), prev:37
+39 x: (1, 8, 8, 256), prev:38
+40 x: (1, 8, 8, 1024), prev:39
+41 x: (1, 8, 8, 256), prev:40
+42 x: (1, 8, 8, 256), prev:41
+43 x: (1, 8, 8, 1024), prev:42
+44 x: (1, 8, 8, 1024), prev:42
+45 x: (1, 8, 8, 512), prev:44
+46 x: (1, 8, 8, 512), prev:45
+47 x: (1, 8, 8, 2048), prev:46
+48 x: (1, 8, 8, 512), prev:47
+49 x: (1, 8, 8, 512), prev:48
+50 x: (1, 8, 8, 2048), prev:49
+51 x: (1, 8, 8, 512), prev:50
+52 x: (1, 8, 8, 512), prev:51
+53 x: (1, 2048), prev:52
+Bundle 0: <deepsocflow.py.xbundle.XBundle object at 0x795f3a032550>
+Bundle 1: <deepsocflow.py.xbundle.XBundle object at 0x795f3a014e10>
+Bundle 2: <deepsocflow.py.xbundle.XBundle object at 0x795f3a014e90>
+Bundle 3: <deepsocflow.py.xbundle.XBundle object at 0x795f3a033a50>
+Bundle 4: <deepsocflow.py.xbundle.XBundle object at 0x795f58bc28d0>
+Bundle 5: <deepsocflow.py.xbundle.XBundle object at 0x795f5d07a490>
+Bundle 6: <deepsocflow.py.xbundle.XBundle object at 0x795f39ffec50>
+Bundle 7: <deepsocflow.py.xbundle.XBundle object at 0x795f381f2bd0>
+Bundle 8: <deepsocflow.py.xbundle.XBundle object at 0x795f39390790>
+Bundle 9: <deepsocflow.py.xbundle.XBundle object at 0x795f381d1210>
+Bundle 10: <deepsocflow.py.xbundle.XBundle object at 0x795f39309c10>
+Bundle 11: <deepsocflow.py.xbundle.XBundle object at 0x795f392e9290>
+Bundle 12: <deepsocflow.py.xbundle.XBundle object at 0x795f3935c510>
+Bundle 13: <deepsocflow.py.xbundle.XBundle object at 0x795f39391310>
+Bundle 14: <deepsocflow.py.xbundle.XBundle object at 0x795f3935d590>
+Bundle 15: <deepsocflow.py.xbundle.XBundle object at 0x795f3932c190>
+Bundle 16: <deepsocflow.py.xbundle.XBundle object at 0x795f3a030990>
+Bundle 17: <deepsocflow.py.xbundle.XBundle object at 0x795f3a02a590>
+Bundle 18: <deepsocflow.py.xbundle.XBundle object at 0x795f39390850>
+Bundle 19: <deepsocflow.py.xbundle.XBundle object at 0x795f94ffbc90>
+Bundle 20: <deepsocflow.py.xbundle.XBundle object at 0x795f3809f910>
+Bundle 21: <deepsocflow.py.xbundle.XBundle object at 0x795f5dfaf650>
+Bundle 22: <deepsocflow.py.xbundle.XBundle object at 0x795f392e9f90>
+Bundle 23: <deepsocflow.py.xbundle.XBundle object at 0x795f39308110>
+Bundle 24: <deepsocflow.py.xbundle.XBundle object at 0x795f3825f690>
+Bundle 25: <deepsocflow.py.xbundle.XBundle object at 0x795f3937e710>
+Bundle 26: <deepsocflow.py.xbundle.XBundle object at 0x795f3935e5d0>
+Bundle 27: <deepsocflow.py.xbundle.XBundle object at 0x795f39eef9d0>
+Bundle 28: <deepsocflow.py.xbundle.XBundle object at 0x795f39eef750>
+Bundle 29: <deepsocflow.py.xbundle.XBundle object at 0x795f3a028d10>
+Bundle 30: <deepsocflow.py.xbundle.XBundle object at 0x795f3935dd50>
+Bundle 31: <deepsocflow.py.xbundle.XBundle object at 0x795f381d34d0>
+Bundle 32: <deepsocflow.py.xbundle.XBundle object at 0x795f3a033f50>
+Bundle 33: <deepsocflow.py.xbundle.XBundle object at 0x795f3930b810>
+Bundle 34: <deepsocflow.py.xbundle.XBundle object at 0x795f38283910>
+Bundle 35: <deepsocflow.py.xbundle.XBundle object at 0x795f392ea090>
+Bundle 36: <deepsocflow.py.xbundle.XBundle object at 0x795f3935c190>
+Bundle 37: <deepsocflow.py.xbundle.XBundle object at 0x795f381d1950>
+Bundle 38: <deepsocflow.py.xbundle.XBundle object at 0x795f381d3b90>
+Bundle 39: <deepsocflow.py.xbundle.XBundle object at 0x795f38104a10>
+Bundle 40: <deepsocflow.py.xbundle.XBundle object at 0x795f3935edd0>
+Bundle 41: <deepsocflow.py.xbundle.XBundle object at 0x795f381f1750>
+Bundle 42: <deepsocflow.py.xbundle.XBundle object at 0x795f381484d0>
+Bundle 43: <deepsocflow.py.xbundle.XBundle object at 0x795f3a0291d0>
+Bundle 44: <deepsocflow.py.xbundle.XBundle object at 0x795f38137750>
+Bundle 45: <deepsocflow.py.xbundle.XBundle object at 0x795f380d66d0>
+Bundle 46: <deepsocflow.py.xbundle.XBundle object at 0x795f38149fd0>
+Bundle 47: <deepsocflow.py.xbundle.XBundle object at 0x795f38173810>
+Bundle 48: <deepsocflow.py.xbundle.XBundle object at 0x795f3930b010>
+Bundle 49: <deepsocflow.py.xbundle.XBundle object at 0x795f38177850>
+Bundle 50: <deepsocflow.py.xbundle.XBundle object at 0x795f39309110>
+Bundle 51: <deepsocflow.py.xbundle.XBundle object at 0x795f381d2e50>
+Bundle 52: <deepsocflow.py.xbundle.XBundle object at 0x795f2d4e8dd0>
+Bundle 53: <deepsocflow.py.xbundle.XBundle object at 0x795f2d4f6210>
+
+-----------STARTING EXPORT-----------
+
+-----------------ib:0-----------------------
+weights initial (KH, KW, CI, CO) = (7, 7, 3, 64)
+KH=7, KW=7, CI=3, CO=64, CO_PRL=3, EG=3, IT=22, CO_PAD=66, CM=36, CP=1
+input initial (XN, XH, XW, CI)= (1, 32, 32, 3)
+out after (strides:(2, 2), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 16, 16, 64)
+pool mode:  same
+out after (strides:(2, 2), sizes:(3, 3)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 64)
+final output (1, 8, 8, 64)
+{'w_shape': (7, 7, 3, 64), 'x_shape': (1, 32, 32, 3), 'o_shape': (1, 8, 8, 64), 'flatten': None, 'KH': 7, 'KW': 7, 'CI': 3, 'CO': 64, 'CO_PRL': 3, 'EG': 3, 'IT': 22, 'CO_PAD': 66, 'CM': 36, 'CP': 1, 'CM_0': 3, 'XN': 1, 'XH': 32, 'XW': 32, 'XL': 4, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 64, 'X_PAD': 4, 'CSH': 2, 'CSW': 2, 'CYH': 16, 'CYW': 16, 'CSH_SHIFT': 1, 'CSW_SHIFT': 1, 'PKH': 3, 'PKW': 3, 'PSH': 2, 'PSW': 2, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 64}
+Runtime(w_shape=(7, 7, 3, 64), x_shape=(1, 32, 32, 3), o_shape=(1, 8, 8, 64), flatten=None, KH=7, KW=7, CI=3, CO=64, CO_PRL=3, EG=3, IT=22, CO_PAD=66, CM=36, CP=1, CM_0=3, XN=1, XH=32, XW=32, XL=4, YN=1, YH=8, YW=8, YC=64, X_PAD=4, CSH=2, CSW=2, CYH=16, CYW=16, CSH_SHIFT=1, CSW_SHIFT=1, PKH=3, PKW=3, PSH=2, PSW=2, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=64, header=1104253308380923)
+
+    w_sparsity   : 7.73%
+    x_sparsity   : 0.10%
+
+    both_zero    : 0.01%
+    only_one_zero: 7.81%
+    neither_zero : 92.18%
+    zero_result  : 7.82%
+    
+input initial (XN, XH, XW, CI)= (1, 32, 32, 3)
+x reshape: [int]:(1, 32, 32, 3), int:(1, 32, 32, 3). xe:(4608,)
+input_out_map:[]
+out_buffer_idx: 0
+out_buffer_map:[{'in': 0, 'out': [1, 2]}]
+input_add_map:[]
+add_out_buffer_idx: -1
+add_buffer_map:[]
+-----------------ib:1-----------------------
+weights initial (KH, KW, CI, CO) = (1, 1, 64, 256)
+KH=1, KW=1, CI=64, CO=256, CO_PRL=24, EG=24, IT=11, CO_PAD=264, CM=256, CP=1
+input initial (XN, XH, XW, CI)= (1, 8, 8, 64)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 256)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 256)
+final output (1, 8, 8, 256)
+{'w_shape': (1, 1, 64, 256), 'x_shape': (1, 8, 8, 64), 'o_shape': (1, 8, 8, 256), 'flatten': None, 'KH': 1, 'KW': 1, 'CI': 64, 'CO': 256, 'CO_PRL': 24, 'EG': 24, 'IT': 11, 'CO_PAD': 264, 'CM': 256, 'CP': 1, 'CM_0': 64, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 256, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 256}
+Runtime(w_shape=(1, 1, 64, 256), x_shape=(1, 8, 8, 64), o_shape=(1, 8, 8, 256), flatten=None, KH=1, KW=1, CI=64, CO=256, CO_PRL=24, EG=24, IT=11, CO_PAD=264, CM=256, CP=1, CM_0=64, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=256, X_PAD=0, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=256, header=1122584459735096)
+
+    w_sparsity   : 2.98%
+    x_sparsity   : 40.41%
+
+    both_zero    : 1.20%
+    only_one_zero: 40.98%
+    neither_zero : 57.82%
+    zero_result  : 42.18%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 64)
+x reshape: [int]:(1, 8, 8, 64), int:(1, 8, 8, 64). xe:(4096,)
+input_out_map:[{'in': 0, 'out': [1, 2]}]
+out_buffer_idx: -1
+out_buffer_map:[{'in': 0, 'out': [1, 2]}]
+input_add_map:[]
+add_out_buffer_idx: 0
+add_buffer_map:[{'in': 1, 'out': ListWrapper([4])}]
+-----------------ib:2-----------------------
+weights initial (KH, KW, CI, CO) = (1, 1, 64, 64)
+KH=1, KW=1, CI=64, CO=64, CO_PRL=24, EG=24, IT=3, CO_PAD=72, CM=256, CP=1
+input initial (XN, XH, XW, CI)= (1, 8, 8, 64)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 64)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 64)
+final output (1, 8, 8, 64)
+{'w_shape': (1, 1, 64, 64), 'x_shape': (1, 8, 8, 64), 'o_shape': (1, 8, 8, 64), 'flatten': None, 'KH': 1, 'KW': 1, 'CI': 64, 'CO': 64, 'CO_PRL': 24, 'EG': 24, 'IT': 3, 'CO_PAD': 72, 'CM': 256, 'CP': 1, 'CM_0': 64, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 64, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 64}
+Runtime(w_shape=(1, 1, 64, 64), x_shape=(1, 8, 8, 64), o_shape=(1, 8, 8, 64), flatten=None, KH=1, KW=1, CI=64, CO=64, CO_PRL=24, EG=24, IT=3, CO_PAD=72, CM=256, CP=1, CM_0=64, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=64, X_PAD=0, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=64, header=1122584459735096)
+
+    w_sparsity   : 3.12%
+    x_sparsity   : 40.41%
+
+    both_zero    : 1.26%
+    only_one_zero: 41.00%
+    neither_zero : 57.73%
+    zero_result  : 42.27%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 64)
+x reshape: [int]:(1, 8, 8, 64), int:(1, 8, 8, 64). xe:(4096,)
+input_out_map:[{'in': 0, 'out': [1, 2]}]
+out_buffer_idx: 1
+out_buffer_map:[None, {'in': 2, 'out': [3]}]
+input_add_map:[{'in': 1, 'out': ListWrapper([4])}]
+add_out_buffer_idx: -1
+add_buffer_map:[{'in': 1, 'out': ListWrapper([4])}]
+-----------------ib:3-----------------------
+weights initial (KH, KW, CI, CO) = (3, 3, 64, 64)
+KH=3, KW=3, CI=64, CO=64, CO_PRL=8, EG=8, IT=8, CO_PAD=64, CM=85, CP=1
+input initial (XN, XH, XW, CI)= (1, 8, 8, 64)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 64)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 64)
+final output (1, 8, 8, 64)
+{'w_shape': (3, 3, 64, 64), 'x_shape': (1, 8, 8, 64), 'o_shape': (1, 8, 8, 64), 'flatten': None, 'KH': 3, 'KW': 3, 'CI': 64, 'CO': 64, 'CO_PRL': 8, 'EG': 8, 'IT': 8, 'CO_PAD': 64, 'CM': 85, 'CP': 1, 'CM_0': 64, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 64, 'X_PAD': 4, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 64}
+Runtime(w_shape=(3, 3, 64, 64), x_shape=(1, 8, 8, 64), o_shape=(1, 8, 8, 64), flatten=None, KH=3, KW=3, CI=64, CO=64, CO_PRL=8, EG=8, IT=8, CO_PAD=64, CM=85, CP=1, CM_0=64, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=64, X_PAD=4, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=64, header=1120385257173049)
+
+    w_sparsity   : 11.52%
+    x_sparsity   : 65.67%
+
+    both_zero    : 7.56%
+    only_one_zero: 62.06%
+    neither_zero : 30.37%
+    zero_result  : 69.63%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 64)
+x reshape: [int]:(1, 8, 8, 64), int:(1, 8, 8, 64). xe:(6144,)
+input_out_map:[None, {'in': 2, 'out': [3]}]
+out_buffer_idx: 0
+out_buffer_map:[{'in': 3, 'out': [4]}, None]
+input_add_map:[{'in': 1, 'out': ListWrapper([4])}]
+add_out_buffer_idx: -1
+add_buffer_map:[{'in': 1, 'out': ListWrapper([4])}]
+-----------------ib:4-----------------------
+Bundle 4 source_ib: 1
+weights initial (KH, KW, CI, CO) = (1, 1, 64, 256)
+KH=1, KW=1, CI=64, CO=256, CO_PRL=24, EG=24, IT=11, CO_PAD=264, CM=256, CP=1
+input initial (XN, XH, XW, CI)= (1, 8, 8, 64)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 256)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 256)
+final output (1, 8, 8, 256)
+{'w_shape': (1, 1, 64, 256), 'x_shape': (1, 8, 8, 64), 'o_shape': (1, 8, 8, 256), 'flatten': None, 'KH': 1, 'KW': 1, 'CI': 64, 'CO': 256, 'CO_PRL': 24, 'EG': 24, 'IT': 11, 'CO_PAD': 264, 'CM': 256, 'CP': 1, 'CM_0': 64, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 256, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 256}
+Runtime(w_shape=(1, 1, 64, 256), x_shape=(1, 8, 8, 64), o_shape=(1, 8, 8, 256), flatten=None, KH=1, KW=1, CI=64, CO=256, CO_PRL=24, EG=24, IT=11, CO_PAD=264, CM=256, CP=1, CM_0=64, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=256, X_PAD=0, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=256, header=1122584459735096)
+
+    w_sparsity   : 49.68%
+    x_sparsity   : 58.33%
+
+    both_zero    : 28.97%
+    only_one_zero: 50.05%
+    neither_zero : 20.97%
+    zero_result  : 79.03%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 64)
+x reshape: [int]:(1, 8, 8, 64), int:(1, 8, 8, 64). xe:(4096,)
+input_out_map:[{'in': 3, 'out': [4]}, None]
+out_buffer_idx: 1
+out_buffer_map:[None, {'in': 4, 'out': [5]}]
+input_add_map:[{'in': 1, 'out': ListWrapper([4])}]
+add_out_buffer_idx: 1
+add_buffer_map:[None, {'in': 4, 'out': ListWrapper([7])}]
+-----------------ib:5-----------------------
+weights initial (KH, KW, CI, CO) = (1, 1, 256, 64)
+KH=1, KW=1, CI=256, CO=64, CO_PRL=24, EG=24, IT=3, CO_PAD=72, CM=256, CP=1
+input initial (XN, XH, XW, CI)= (1, 8, 8, 256)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 64)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 64)
+final output (1, 8, 8, 64)
+{'w_shape': (1, 1, 256, 64), 'x_shape': (1, 8, 8, 256), 'o_shape': (1, 8, 8, 64), 'flatten': None, 'KH': 1, 'KW': 1, 'CI': 256, 'CO': 64, 'CO_PRL': 24, 'EG': 24, 'IT': 3, 'CO_PAD': 72, 'CM': 256, 'CP': 1, 'CM_0': 256, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 64, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 64}
+Runtime(w_shape=(1, 1, 256, 64), x_shape=(1, 8, 8, 256), o_shape=(1, 8, 8, 64), flatten=None, KH=1, KW=1, CI=256, CO=64, CO_PRL=24, EG=24, IT=3, CO_PAD=72, CM=256, CP=1, CM_0=256, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=64, X_PAD=0, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=64, header=1125882995404856)
+
+    w_sparsity   : 7.09%
+    x_sparsity   : 63.07%
+
+    both_zero    : 4.47%
+    only_one_zero: 61.21%
+    neither_zero : 34.31%
+    zero_result  : 65.69%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 256)
+x reshape: [int]:(1, 8, 8, 256), int:(1, 8, 8, 256). xe:(16384,)
+input_out_map:[None, {'in': 4, 'out': [5]}]
+out_buffer_idx: 0
+out_buffer_map:[{'in': 5, 'out': [6]}, None]
+input_add_map:[None, {'in': 4, 'out': ListWrapper([7])}]
+add_out_buffer_idx: -1
+add_buffer_map:[None, {'in': 4, 'out': ListWrapper([7])}]
+-----------------ib:6-----------------------
+weights initial (KH, KW, CI, CO) = (3, 3, 64, 64)
+KH=3, KW=3, CI=64, CO=64, CO_PRL=8, EG=8, IT=8, CO_PAD=64, CM=85, CP=1
+input initial (XN, XH, XW, CI)= (1, 8, 8, 64)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 64)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 64)
+final output (1, 8, 8, 64)
+{'w_shape': (3, 3, 64, 64), 'x_shape': (1, 8, 8, 64), 'o_shape': (1, 8, 8, 64), 'flatten': None, 'KH': 3, 'KW': 3, 'CI': 64, 'CO': 64, 'CO_PRL': 8, 'EG': 8, 'IT': 8, 'CO_PAD': 64, 'CM': 85, 'CP': 1, 'CM_0': 64, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 64, 'X_PAD': 4, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 64}
+Runtime(w_shape=(3, 3, 64, 64), x_shape=(1, 8, 8, 64), o_shape=(1, 8, 8, 64), flatten=None, KH=3, KW=3, CI=64, CO=64, CO_PRL=8, EG=8, IT=8, CO_PAD=64, CM=85, CP=1, CM_0=64, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=64, X_PAD=4, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=64, header=1120385257173049)
+
+    w_sparsity   : 21.36%
+    x_sparsity   : 61.25%
+
+    both_zero    : 13.09%
+    only_one_zero: 56.45%
+    neither_zero : 30.47%
+    zero_result  : 69.53%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 64)
+x reshape: [int]:(1, 8, 8, 64), int:(1, 8, 8, 64). xe:(6144,)
+input_out_map:[{'in': 5, 'out': [6]}, None]
+out_buffer_idx: 1
+out_buffer_map:[None, {'in': 6, 'out': [7]}]
+input_add_map:[None, {'in': 4, 'out': ListWrapper([7])}]
+add_out_buffer_idx: -1
+add_buffer_map:[None, {'in': 4, 'out': ListWrapper([7])}]
+-----------------ib:7-----------------------
+Bundle 7 source_ib: 4
+weights initial (KH, KW, CI, CO) = (1, 1, 64, 256)
+KH=1, KW=1, CI=64, CO=256, CO_PRL=24, EG=24, IT=11, CO_PAD=264, CM=256, CP=1
+input initial (XN, XH, XW, CI)= (1, 8, 8, 64)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 256)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 256)
+final output (1, 8, 8, 256)
+{'w_shape': (1, 1, 64, 256), 'x_shape': (1, 8, 8, 64), 'o_shape': (1, 8, 8, 256), 'flatten': None, 'KH': 1, 'KW': 1, 'CI': 64, 'CO': 256, 'CO_PRL': 24, 'EG': 24, 'IT': 11, 'CO_PAD': 264, 'CM': 256, 'CP': 1, 'CM_0': 64, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 256, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 256}
+Runtime(w_shape=(1, 1, 64, 256), x_shape=(1, 8, 8, 64), o_shape=(1, 8, 8, 256), flatten=None, KH=1, KW=1, CI=64, CO=256, CO_PRL=24, EG=24, IT=11, CO_PAD=264, CM=256, CP=1, CM_0=64, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=256, X_PAD=0, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=256, header=1122584459735096)
+
+    w_sparsity   : 70.47%
+    x_sparsity   : 57.50%
+
+    both_zero    : 40.52%
+    only_one_zero: 46.93%
+    neither_zero : 12.55%
+    zero_result  : 87.45%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 64)
+x reshape: [int]:(1, 8, 8, 64), int:(1, 8, 8, 64). xe:(4096,)
+input_out_map:[None, {'in': 6, 'out': [7]}]
+out_buffer_idx: 0
+out_buffer_map:[{'in': 7, 'out': [8]}, None]
+input_add_map:[None, {'in': 4, 'out': ListWrapper([7])}]
+add_out_buffer_idx: 0
+add_buffer_map:[{'in': 7, 'out': ListWrapper([10])}, None]
+-----------------ib:8-----------------------
+weights initial (KH, KW, CI, CO) = (1, 1, 256, 64)
+KH=1, KW=1, CI=256, CO=64, CO_PRL=24, EG=24, IT=3, CO_PAD=72, CM=256, CP=1
+input initial (XN, XH, XW, CI)= (1, 8, 8, 256)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 64)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 64)
+final output (1, 8, 8, 64)
+{'w_shape': (1, 1, 256, 64), 'x_shape': (1, 8, 8, 256), 'o_shape': (1, 8, 8, 64), 'flatten': None, 'KH': 1, 'KW': 1, 'CI': 256, 'CO': 64, 'CO_PRL': 24, 'EG': 24, 'IT': 3, 'CO_PAD': 72, 'CM': 256, 'CP': 1, 'CM_0': 256, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 64, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 64}
+Runtime(w_shape=(1, 1, 256, 64), x_shape=(1, 8, 8, 256), o_shape=(1, 8, 8, 64), flatten=None, KH=1, KW=1, CI=256, CO=64, CO_PRL=24, EG=24, IT=3, CO_PAD=72, CM=256, CP=1, CM_0=256, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=64, X_PAD=0, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=64, header=1125882995404856)
+
+    w_sparsity   : 7.12%
+    x_sparsity   : 54.44%
+
+    both_zero    : 3.87%
+    only_one_zero: 53.81%
+    neither_zero : 42.31%
+    zero_result  : 57.69%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 256)
+x reshape: [int]:(1, 8, 8, 256), int:(1, 8, 8, 256). xe:(16384,)
+input_out_map:[{'in': 7, 'out': [8]}, None]
+out_buffer_idx: 1
+out_buffer_map:[None, {'in': 8, 'out': [9]}]
+input_add_map:[{'in': 7, 'out': ListWrapper([10])}, None]
+add_out_buffer_idx: -1
+add_buffer_map:[{'in': 7, 'out': ListWrapper([10])}, None]
+-----------------ib:9-----------------------
+weights initial (KH, KW, CI, CO) = (3, 3, 64, 64)
+KH=3, KW=3, CI=64, CO=64, CO_PRL=8, EG=8, IT=8, CO_PAD=64, CM=85, CP=1
+input initial (XN, XH, XW, CI)= (1, 8, 8, 64)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 64)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 64)
+final output (1, 8, 8, 64)
+{'w_shape': (3, 3, 64, 64), 'x_shape': (1, 8, 8, 64), 'o_shape': (1, 8, 8, 64), 'flatten': None, 'KH': 3, 'KW': 3, 'CI': 64, 'CO': 64, 'CO_PRL': 8, 'EG': 8, 'IT': 8, 'CO_PAD': 64, 'CM': 85, 'CP': 1, 'CM_0': 64, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 64, 'X_PAD': 4, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 64}
+Runtime(w_shape=(3, 3, 64, 64), x_shape=(1, 8, 8, 64), o_shape=(1, 8, 8, 64), flatten=None, KH=3, KW=3, CI=64, CO=64, CO_PRL=8, EG=8, IT=8, CO_PAD=64, CM=85, CP=1, CM_0=64, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=64, X_PAD=4, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=64, header=1120385257173049)
+
+    w_sparsity   : 19.52%
+    x_sparsity   : 60.77%
+
+    both_zero    : 11.86%
+    only_one_zero: 56.56%
+    neither_zero : 31.57%
+    zero_result  : 68.43%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 64)
+x reshape: [int]:(1, 8, 8, 64), int:(1, 8, 8, 64). xe:(6144,)
+input_out_map:[None, {'in': 8, 'out': [9]}]
+out_buffer_idx: 0
+out_buffer_map:[{'in': 9, 'out': [10]}, None]
+input_add_map:[{'in': 7, 'out': ListWrapper([10])}, None]
+add_out_buffer_idx: -1
+add_buffer_map:[{'in': 7, 'out': ListWrapper([10])}, None]
+-----------------ib:10-----------------------
+Bundle 10 source_ib: 7
+weights initial (KH, KW, CI, CO) = (1, 1, 64, 256)
+KH=1, KW=1, CI=64, CO=256, CO_PRL=24, EG=24, IT=11, CO_PAD=264, CM=256, CP=1
+input initial (XN, XH, XW, CI)= (1, 8, 8, 64)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 256)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 256)
+final output (1, 8, 8, 256)
+{'w_shape': (1, 1, 64, 256), 'x_shape': (1, 8, 8, 64), 'o_shape': (1, 8, 8, 256), 'flatten': None, 'KH': 1, 'KW': 1, 'CI': 64, 'CO': 256, 'CO_PRL': 24, 'EG': 24, 'IT': 11, 'CO_PAD': 264, 'CM': 256, 'CP': 1, 'CM_0': 64, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 256, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 256}
+Runtime(w_shape=(1, 1, 64, 256), x_shape=(1, 8, 8, 64), o_shape=(1, 8, 8, 256), flatten=None, KH=1, KW=1, CI=64, CO=256, CO_PRL=24, EG=24, IT=11, CO_PAD=264, CM=256, CP=1, CM_0=64, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=256, X_PAD=0, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=256, header=1122584459735096)
+
+    w_sparsity   : 71.16%
+    x_sparsity   : 57.28%
+
+    both_zero    : 40.76%
+    only_one_zero: 46.92%
+    neither_zero : 12.32%
+    zero_result  : 87.68%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 64)
+x reshape: [int]:(1, 8, 8, 64), int:(1, 8, 8, 64). xe:(4096,)
+input_out_map:[{'in': 9, 'out': [10]}, None]
+out_buffer_idx: 1
+out_buffer_map:[None, {'in': 10, 'out': [11, 12]}]
+input_add_map:[{'in': 7, 'out': ListWrapper([10])}, None]
+add_out_buffer_idx: -1
+add_buffer_map:[None, None]
+-----------------ib:11-----------------------
+weights initial (KH, KW, CI, CO) = (1, 1, 256, 512)
+KH=1, KW=1, CI=256, CO=512, CO_PRL=24, EG=24, IT=22, CO_PAD=528, CM=256, CP=1
+input initial (XN, XH, XW, CI)= (1, 8, 8, 256)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 512)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 512)
+final output (1, 8, 8, 512)
+{'w_shape': (1, 1, 256, 512), 'x_shape': (1, 8, 8, 256), 'o_shape': (1, 8, 8, 512), 'flatten': None, 'KH': 1, 'KW': 1, 'CI': 256, 'CO': 512, 'CO_PRL': 24, 'EG': 24, 'IT': 22, 'CO_PAD': 528, 'CM': 256, 'CP': 1, 'CM_0': 256, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 512, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 512}
+Runtime(w_shape=(1, 1, 256, 512), x_shape=(1, 8, 8, 256), o_shape=(1, 8, 8, 512), flatten=None, KH=1, KW=1, CI=256, CO=512, CO_PRL=24, EG=24, IT=22, CO_PAD=528, CM=256, CP=1, CM_0=256, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=512, X_PAD=0, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=512, header=1125882995404856)
+
+    w_sparsity   : 7.13%
+    x_sparsity   : 51.45%
+
+    both_zero    : 3.67%
+    only_one_zero: 51.24%
+    neither_zero : 45.09%
+    zero_result  : 54.91%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 256)
+x reshape: [int]:(1, 8, 8, 256), int:(1, 8, 8, 256). xe:(16384,)
+input_out_map:[None, {'in': 10, 'out': [11, 12]}]
+out_buffer_idx: -1
+out_buffer_map:[None, {'in': 10, 'out': [11, 12]}]
+input_add_map:[None, None]
+add_out_buffer_idx: 0
+add_buffer_map:[{'in': 11, 'out': ListWrapper([14])}, None]
+-----------------ib:12-----------------------
+weights initial (KH, KW, CI, CO) = (1, 1, 256, 128)
+KH=1, KW=1, CI=256, CO=128, CO_PRL=24, EG=24, IT=6, CO_PAD=144, CM=256, CP=1
+input initial (XN, XH, XW, CI)= (1, 8, 8, 256)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 128)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 128)
+final output (1, 8, 8, 128)
+{'w_shape': (1, 1, 256, 128), 'x_shape': (1, 8, 8, 256), 'o_shape': (1, 8, 8, 128), 'flatten': None, 'KH': 1, 'KW': 1, 'CI': 256, 'CO': 128, 'CO_PRL': 24, 'EG': 24, 'IT': 6, 'CO_PAD': 144, 'CM': 256, 'CP': 1, 'CM_0': 256, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 128, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 128}
+Runtime(w_shape=(1, 1, 256, 128), x_shape=(1, 8, 8, 256), o_shape=(1, 8, 8, 128), flatten=None, KH=1, KW=1, CI=256, CO=128, CO_PRL=24, EG=24, IT=6, CO_PAD=144, CM=256, CP=1, CM_0=256, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=128, X_PAD=0, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=128, header=1125882995404856)
+
+    w_sparsity   : 6.71%
+    x_sparsity   : 51.45%
+
+    both_zero    : 3.45%
+    only_one_zero: 51.25%
+    neither_zero : 45.29%
+    zero_result  : 54.71%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 256)
+x reshape: [int]:(1, 8, 8, 256), int:(1, 8, 8, 256). xe:(16384,)
+input_out_map:[None, {'in': 10, 'out': [11, 12]}]
+out_buffer_idx: 0
+out_buffer_map:[{'in': 12, 'out': [13]}, None]
+input_add_map:[{'in': 11, 'out': ListWrapper([14])}, None]
+add_out_buffer_idx: -1
+add_buffer_map:[{'in': 11, 'out': ListWrapper([14])}, None]
+-----------------ib:13-----------------------
+weights initial (KH, KW, CI, CO) = (3, 3, 128, 128)
+KH=3, KW=3, CI=128, CO=128, CO_PRL=8, EG=8, IT=16, CO_PAD=128, CM=85, CP=2
+input initial (XN, XH, XW, CI)= (1, 8, 8, 128)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 128)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 128)
+final output (1, 8, 8, 128)
+{'w_shape': (3, 3, 128, 128), 'x_shape': (1, 8, 8, 128), 'o_shape': (1, 8, 8, 128), 'flatten': None, 'KH': 3, 'KW': 3, 'CI': 128, 'CO': 128, 'CO_PRL': 8, 'EG': 8, 'IT': 16, 'CO_PAD': 128, 'CM': 85, 'CP': 2, 'CM_0': 43, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 128, 'X_PAD': 4, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 128}
+Runtime(w_shape=(3, 3, 128, 128), x_shape=(1, 8, 8, 128), o_shape=(1, 8, 8, 128), flatten=None, KH=3, KW=3, CI=128, CO=128, CO_PRL=8, EG=8, IT=16, CO_PAD=128, CM=85, CP=2, CM_0=43, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=128, X_PAD=4, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=128, header=1119302925328441)
+
+    w_sparsity   : 29.61%
+    x_sparsity   : 64.01%
+
+    both_zero    : 18.95%
+    only_one_zero: 55.72%
+    neither_zero : 25.33%
+    zero_result  : 74.67%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 128)
+x reshape: [int]:(1, 8, 8, 128), int:(1, 8, 8, 128). xe:(4128,)
+input_out_map:[{'in': 12, 'out': [13]}, None]
+out_buffer_idx: 1
+out_buffer_map:[None, {'in': 13, 'out': [14]}]
+input_add_map:[{'in': 11, 'out': ListWrapper([14])}, None]
+add_out_buffer_idx: -1
+add_buffer_map:[{'in': 11, 'out': ListWrapper([14])}, None]
+-----------------ib:14-----------------------
+Bundle 14 source_ib: 11
+weights initial (KH, KW, CI, CO) = (1, 1, 128, 512)
+KH=1, KW=1, CI=128, CO=512, CO_PRL=24, EG=24, IT=22, CO_PAD=528, CM=256, CP=1
+input initial (XN, XH, XW, CI)= (1, 8, 8, 128)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 512)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 512)
+final output (1, 8, 8, 512)
+{'w_shape': (1, 1, 128, 512), 'x_shape': (1, 8, 8, 128), 'o_shape': (1, 8, 8, 512), 'flatten': None, 'KH': 1, 'KW': 1, 'CI': 128, 'CO': 512, 'CO_PRL': 24, 'EG': 24, 'IT': 22, 'CO_PAD': 528, 'CM': 256, 'CP': 1, 'CM_0': 128, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 512, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 512}
+Runtime(w_shape=(1, 1, 128, 512), x_shape=(1, 8, 8, 128), o_shape=(1, 8, 8, 512), flatten=None, KH=1, KW=1, CI=128, CO=512, CO_PRL=24, EG=24, IT=22, CO_PAD=528, CM=256, CP=1, CM_0=128, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=512, X_PAD=0, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=512, header=1123683971625016)
+
+    w_sparsity   : 50.38%
+    x_sparsity   : 63.38%
+
+    both_zero    : 31.93%
+    only_one_zero: 49.90%
+    neither_zero : 18.17%
+    zero_result  : 81.83%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 128)
+x reshape: [int]:(1, 8, 8, 128), int:(1, 8, 8, 128). xe:(8192,)
+input_out_map:[None, {'in': 13, 'out': [14]}]
+out_buffer_idx: 0
+out_buffer_map:[{'in': 14, 'out': [15]}, None]
+input_add_map:[{'in': 11, 'out': ListWrapper([14])}, None]
+add_out_buffer_idx: 1
+add_buffer_map:[None, {'in': 14, 'out': ListWrapper([17])}]
+-----------------ib:15-----------------------
+weights initial (KH, KW, CI, CO) = (1, 1, 512, 128)
+KH=1, KW=1, CI=512, CO=128, CO_PRL=24, EG=24, IT=6, CO_PAD=144, CM=256, CP=2
+input initial (XN, XH, XW, CI)= (1, 8, 8, 512)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 128)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 128)
+final output (1, 8, 8, 128)
+{'w_shape': (1, 1, 512, 128), 'x_shape': (1, 8, 8, 512), 'o_shape': (1, 8, 8, 128), 'flatten': None, 'KH': 1, 'KW': 1, 'CI': 512, 'CO': 128, 'CO_PRL': 24, 'EG': 24, 'IT': 6, 'CO_PAD': 144, 'CM': 256, 'CP': 2, 'CM_0': 256, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 128, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 128}
+Runtime(w_shape=(1, 1, 512, 128), x_shape=(1, 8, 8, 512), o_shape=(1, 8, 8, 128), flatten=None, KH=1, KW=1, CI=512, CO=128, CO_PRL=24, EG=24, IT=6, CO_PAD=144, CM=256, CP=2, CM_0=256, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=128, X_PAD=0, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=128, header=1125882995404856)
+
+    w_sparsity   : 22.64%
+    x_sparsity   : 63.16%
+
+    both_zero    : 14.30%
+    only_one_zero: 57.20%
+    neither_zero : 28.50%
+    zero_result  : 71.50%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 512)
+x reshape: [int]:(1, 8, 8, 512), int:(1, 8, 8, 512). xe:(16384,)
+input_out_map:[{'in': 14, 'out': [15]}, None]
+out_buffer_idx: 1
+out_buffer_map:[None, {'in': 15, 'out': [16]}]
+input_add_map:[None, {'in': 14, 'out': ListWrapper([17])}]
+add_out_buffer_idx: -1
+add_buffer_map:[None, {'in': 14, 'out': ListWrapper([17])}]
+-----------------ib:16-----------------------
+weights initial (KH, KW, CI, CO) = (3, 3, 128, 128)
+KH=3, KW=3, CI=128, CO=128, CO_PRL=8, EG=8, IT=16, CO_PAD=128, CM=85, CP=2
+input initial (XN, XH, XW, CI)= (1, 8, 8, 128)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 128)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 128)
+final output (1, 8, 8, 128)
+{'w_shape': (3, 3, 128, 128), 'x_shape': (1, 8, 8, 128), 'o_shape': (1, 8, 8, 128), 'flatten': None, 'KH': 3, 'KW': 3, 'CI': 128, 'CO': 128, 'CO_PRL': 8, 'EG': 8, 'IT': 16, 'CO_PAD': 128, 'CM': 85, 'CP': 2, 'CM_0': 43, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 128, 'X_PAD': 4, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 128}
+Runtime(w_shape=(3, 3, 128, 128), x_shape=(1, 8, 8, 128), o_shape=(1, 8, 8, 128), flatten=None, KH=3, KW=3, CI=128, CO=128, CO_PRL=8, EG=8, IT=16, CO_PAD=128, CM=85, CP=2, CM_0=43, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=128, X_PAD=4, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=128, header=1119302925328441)
+
+    w_sparsity   : 42.34%
+    x_sparsity   : 57.68%
+
+    both_zero    : 24.42%
+    only_one_zero: 51.18%
+    neither_zero : 24.40%
+    zero_result  : 75.60%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 128)
+x reshape: [int]:(1, 8, 8, 128), int:(1, 8, 8, 128). xe:(4128,)
+input_out_map:[None, {'in': 15, 'out': [16]}]
+out_buffer_idx: 0
+out_buffer_map:[{'in': 16, 'out': [17]}, None]
+input_add_map:[None, {'in': 14, 'out': ListWrapper([17])}]
+add_out_buffer_idx: -1
+add_buffer_map:[None, {'in': 14, 'out': ListWrapper([17])}]
+-----------------ib:17-----------------------
+Bundle 17 source_ib: 14
+weights initial (KH, KW, CI, CO) = (1, 1, 128, 512)
+KH=1, KW=1, CI=128, CO=512, CO_PRL=24, EG=24, IT=22, CO_PAD=528, CM=256, CP=1
+input initial (XN, XH, XW, CI)= (1, 8, 8, 128)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 512)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 512)
+final output (1, 8, 8, 512)
+{'w_shape': (1, 1, 128, 512), 'x_shape': (1, 8, 8, 128), 'o_shape': (1, 8, 8, 512), 'flatten': None, 'KH': 1, 'KW': 1, 'CI': 128, 'CO': 512, 'CO_PRL': 24, 'EG': 24, 'IT': 22, 'CO_PAD': 528, 'CM': 256, 'CP': 1, 'CM_0': 128, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 512, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 512}
+Runtime(w_shape=(1, 1, 128, 512), x_shape=(1, 8, 8, 128), o_shape=(1, 8, 8, 512), flatten=None, KH=1, KW=1, CI=128, CO=512, CO_PRL=24, EG=24, IT=22, CO_PAD=528, CM=256, CP=1, CM_0=128, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=512, X_PAD=0, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=512, header=1123683971625016)
+
+    w_sparsity   : 61.10%
+    x_sparsity   : 56.09%
+
+    both_zero    : 34.27%
+    only_one_zero: 48.65%
+    neither_zero : 17.08%
+    zero_result  : 82.92%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 128)
+x reshape: [int]:(1, 8, 8, 128), int:(1, 8, 8, 128). xe:(8192,)
+input_out_map:[{'in': 16, 'out': [17]}, None]
+out_buffer_idx: 1
+out_buffer_map:[None, {'in': 17, 'out': [18]}]
+input_add_map:[None, {'in': 14, 'out': ListWrapper([17])}]
+add_out_buffer_idx: 0
+add_buffer_map:[{'in': 17, 'out': ListWrapper([20])}, None]
+-----------------ib:18-----------------------
+weights initial (KH, KW, CI, CO) = (1, 1, 512, 128)
+KH=1, KW=1, CI=512, CO=128, CO_PRL=24, EG=24, IT=6, CO_PAD=144, CM=256, CP=2
+input initial (XN, XH, XW, CI)= (1, 8, 8, 512)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 128)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 128)
+final output (1, 8, 8, 128)
+{'w_shape': (1, 1, 512, 128), 'x_shape': (1, 8, 8, 512), 'o_shape': (1, 8, 8, 128), 'flatten': None, 'KH': 1, 'KW': 1, 'CI': 512, 'CO': 128, 'CO_PRL': 24, 'EG': 24, 'IT': 6, 'CO_PAD': 144, 'CM': 256, 'CP': 2, 'CM_0': 256, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 128, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 128}
+Runtime(w_shape=(1, 1, 512, 128), x_shape=(1, 8, 8, 512), o_shape=(1, 8, 8, 128), flatten=None, KH=1, KW=1, CI=512, CO=128, CO_PRL=24, EG=24, IT=6, CO_PAD=144, CM=256, CP=2, CM_0=256, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=128, X_PAD=0, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=128, header=1125882995404856)
+
+    w_sparsity   : 19.89%
+    x_sparsity   : 53.75%
+
+    both_zero    : 10.69%
+    only_one_zero: 52.26%
+    neither_zero : 37.05%
+    zero_result  : 62.95%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 512)
+x reshape: [int]:(1, 8, 8, 512), int:(1, 8, 8, 512). xe:(16384,)
+input_out_map:[None, {'in': 17, 'out': [18]}]
+out_buffer_idx: 0
+out_buffer_map:[{'in': 18, 'out': [19]}, None]
+input_add_map:[{'in': 17, 'out': ListWrapper([20])}, None]
+add_out_buffer_idx: -1
+add_buffer_map:[{'in': 17, 'out': ListWrapper([20])}, None]
+-----------------ib:19-----------------------
+weights initial (KH, KW, CI, CO) = (3, 3, 128, 128)
+KH=3, KW=3, CI=128, CO=128, CO_PRL=8, EG=8, IT=16, CO_PAD=128, CM=85, CP=2
+input initial (XN, XH, XW, CI)= (1, 8, 8, 128)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 128)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 128)
+final output (1, 8, 8, 128)
+{'w_shape': (3, 3, 128, 128), 'x_shape': (1, 8, 8, 128), 'o_shape': (1, 8, 8, 128), 'flatten': None, 'KH': 3, 'KW': 3, 'CI': 128, 'CO': 128, 'CO_PRL': 8, 'EG': 8, 'IT': 16, 'CO_PAD': 128, 'CM': 85, 'CP': 2, 'CM_0': 43, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 128, 'X_PAD': 4, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 128}
+Runtime(w_shape=(3, 3, 128, 128), x_shape=(1, 8, 8, 128), o_shape=(1, 8, 8, 128), flatten=None, KH=3, KW=3, CI=128, CO=128, CO_PRL=8, EG=8, IT=16, CO_PAD=128, CM=85, CP=2, CM_0=43, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=128, X_PAD=4, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=128, header=1119302925328441)
+
+    w_sparsity   : 42.99%
+    x_sparsity   : 60.96%
+
+    both_zero    : 26.21%
+    only_one_zero: 51.54%
+    neither_zero : 22.26%
+    zero_result  : 77.74%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 128)
+x reshape: [int]:(1, 8, 8, 128), int:(1, 8, 8, 128). xe:(4128,)
+input_out_map:[{'in': 18, 'out': [19]}, None]
+out_buffer_idx: 1
+out_buffer_map:[None, {'in': 19, 'out': [20]}]
+input_add_map:[{'in': 17, 'out': ListWrapper([20])}, None]
+add_out_buffer_idx: -1
+add_buffer_map:[{'in': 17, 'out': ListWrapper([20])}, None]
+-----------------ib:20-----------------------
+Bundle 20 source_ib: 17
+weights initial (KH, KW, CI, CO) = (1, 1, 128, 512)
+KH=1, KW=1, CI=128, CO=512, CO_PRL=24, EG=24, IT=22, CO_PAD=528, CM=256, CP=1
+input initial (XN, XH, XW, CI)= (1, 8, 8, 128)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 512)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 512)
+final output (1, 8, 8, 512)
+{'w_shape': (1, 1, 128, 512), 'x_shape': (1, 8, 8, 128), 'o_shape': (1, 8, 8, 512), 'flatten': None, 'KH': 1, 'KW': 1, 'CI': 128, 'CO': 512, 'CO_PRL': 24, 'EG': 24, 'IT': 22, 'CO_PAD': 528, 'CM': 256, 'CP': 1, 'CM_0': 128, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 512, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 512}
+Runtime(w_shape=(1, 1, 128, 512), x_shape=(1, 8, 8, 128), o_shape=(1, 8, 8, 512), flatten=None, KH=1, KW=1, CI=128, CO=512, CO_PRL=24, EG=24, IT=22, CO_PAD=528, CM=256, CP=1, CM_0=128, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=512, X_PAD=0, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=512, header=1123683971625016)
+
+    w_sparsity   : 62.69%
+    x_sparsity   : 60.83%
+
+    both_zero    : 38.13%
+    only_one_zero: 47.25%
+    neither_zero : 14.62%
+    zero_result  : 85.38%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 128)
+x reshape: [int]:(1, 8, 8, 128), int:(1, 8, 8, 128). xe:(8192,)
+input_out_map:[None, {'in': 19, 'out': [20]}]
+out_buffer_idx: 0
+out_buffer_map:[{'in': 20, 'out': [21]}, None]
+input_add_map:[{'in': 17, 'out': ListWrapper([20])}, None]
+add_out_buffer_idx: 1
+add_buffer_map:[None, {'in': 20, 'out': ListWrapper([23])}]
+-----------------ib:21-----------------------
+weights initial (KH, KW, CI, CO) = (1, 1, 512, 128)
+KH=1, KW=1, CI=512, CO=128, CO_PRL=24, EG=24, IT=6, CO_PAD=144, CM=256, CP=2
+input initial (XN, XH, XW, CI)= (1, 8, 8, 512)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 128)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 128)
+final output (1, 8, 8, 128)
+{'w_shape': (1, 1, 512, 128), 'x_shape': (1, 8, 8, 512), 'o_shape': (1, 8, 8, 128), 'flatten': None, 'KH': 1, 'KW': 1, 'CI': 512, 'CO': 128, 'CO_PRL': 24, 'EG': 24, 'IT': 6, 'CO_PAD': 144, 'CM': 256, 'CP': 2, 'CM_0': 256, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 128, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 128}
+Runtime(w_shape=(1, 1, 512, 128), x_shape=(1, 8, 8, 512), o_shape=(1, 8, 8, 128), flatten=None, KH=1, KW=1, CI=512, CO=128, CO_PRL=24, EG=24, IT=6, CO_PAD=144, CM=256, CP=2, CM_0=256, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=128, X_PAD=0, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=128, header=1125882995404856)
+
+    w_sparsity   : 17.45%
+    x_sparsity   : 50.46%
+
+    both_zero    : 8.81%
+    only_one_zero: 50.30%
+    neither_zero : 40.89%
+    zero_result  : 59.11%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 512)
+x reshape: [int]:(1, 8, 8, 512), int:(1, 8, 8, 512). xe:(16384,)
+input_out_map:[{'in': 20, 'out': [21]}, None]
+out_buffer_idx: 1
+out_buffer_map:[None, {'in': 21, 'out': [22]}]
+input_add_map:[None, {'in': 20, 'out': ListWrapper([23])}]
+add_out_buffer_idx: -1
+add_buffer_map:[None, {'in': 20, 'out': ListWrapper([23])}]
+-----------------ib:22-----------------------
+weights initial (KH, KW, CI, CO) = (3, 3, 128, 128)
+KH=3, KW=3, CI=128, CO=128, CO_PRL=8, EG=8, IT=16, CO_PAD=128, CM=85, CP=2
+input initial (XN, XH, XW, CI)= (1, 8, 8, 128)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 128)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 128)
+final output (1, 8, 8, 128)
+{'w_shape': (3, 3, 128, 128), 'x_shape': (1, 8, 8, 128), 'o_shape': (1, 8, 8, 128), 'flatten': None, 'KH': 3, 'KW': 3, 'CI': 128, 'CO': 128, 'CO_PRL': 8, 'EG': 8, 'IT': 16, 'CO_PAD': 128, 'CM': 85, 'CP': 2, 'CM_0': 43, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 128, 'X_PAD': 4, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 128}
+Runtime(w_shape=(3, 3, 128, 128), x_shape=(1, 8, 8, 128), o_shape=(1, 8, 8, 128), flatten=None, KH=3, KW=3, CI=128, CO=128, CO_PRL=8, EG=8, IT=16, CO_PAD=128, CM=85, CP=2, CM_0=43, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=128, X_PAD=4, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=128, header=1119302925328441)
+
+    w_sparsity   : 38.22%
+    x_sparsity   : 57.78%
+
+    both_zero    : 22.08%
+    only_one_zero: 51.83%
+    neither_zero : 26.09%
+    zero_result  : 73.91%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 128)
+x reshape: [int]:(1, 8, 8, 128), int:(1, 8, 8, 128). xe:(4128,)
+input_out_map:[None, {'in': 21, 'out': [22]}]
+out_buffer_idx: 0
+out_buffer_map:[{'in': 22, 'out': [23]}, None]
+input_add_map:[None, {'in': 20, 'out': ListWrapper([23])}]
+add_out_buffer_idx: -1
+add_buffer_map:[None, {'in': 20, 'out': ListWrapper([23])}]
+-----------------ib:23-----------------------
+Bundle 23 source_ib: 20
+weights initial (KH, KW, CI, CO) = (1, 1, 128, 512)
+KH=1, KW=1, CI=128, CO=512, CO_PRL=24, EG=24, IT=22, CO_PAD=528, CM=256, CP=1
+input initial (XN, XH, XW, CI)= (1, 8, 8, 128)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 512)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 512)
+final output (1, 8, 8, 512)
+{'w_shape': (1, 1, 128, 512), 'x_shape': (1, 8, 8, 128), 'o_shape': (1, 8, 8, 512), 'flatten': None, 'KH': 1, 'KW': 1, 'CI': 128, 'CO': 512, 'CO_PRL': 24, 'EG': 24, 'IT': 22, 'CO_PAD': 528, 'CM': 256, 'CP': 1, 'CM_0': 128, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 512, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 512}
+Runtime(w_shape=(1, 1, 128, 512), x_shape=(1, 8, 8, 128), o_shape=(1, 8, 8, 512), flatten=None, KH=1, KW=1, CI=128, CO=512, CO_PRL=24, EG=24, IT=22, CO_PAD=528, CM=256, CP=1, CM_0=128, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=512, X_PAD=0, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=512, header=1123683971625016)
+
+    w_sparsity   : 61.60%
+    x_sparsity   : 62.33%
+
+    both_zero    : 38.39%
+    only_one_zero: 47.14%
+    neither_zero : 14.47%
+    zero_result  : 85.53%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 128)
+x reshape: [int]:(1, 8, 8, 128), int:(1, 8, 8, 128). xe:(8192,)
+input_out_map:[{'in': 22, 'out': [23]}, None]
+out_buffer_idx: 1
+out_buffer_map:[None, {'in': 23, 'out': [24, 25]}]
+input_add_map:[None, {'in': 20, 'out': ListWrapper([23])}]
+add_out_buffer_idx: -1
+add_buffer_map:[None, None]
+-----------------ib:24-----------------------
+weights initial (KH, KW, CI, CO) = (1, 1, 512, 1024)
+KH=1, KW=1, CI=512, CO=1024, CO_PRL=24, EG=24, IT=43, CO_PAD=1032, CM=256, CP=2
+input initial (XN, XH, XW, CI)= (1, 8, 8, 512)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 1024)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 1024)
+final output (1, 8, 8, 1024)
+{'w_shape': (1, 1, 512, 1024), 'x_shape': (1, 8, 8, 512), 'o_shape': (1, 8, 8, 1024), 'flatten': None, 'KH': 1, 'KW': 1, 'CI': 512, 'CO': 1024, 'CO_PRL': 24, 'EG': 24, 'IT': 43, 'CO_PAD': 1032, 'CM': 256, 'CP': 2, 'CM_0': 256, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 1024, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 1024}
+Runtime(w_shape=(1, 1, 512, 1024), x_shape=(1, 8, 8, 512), o_shape=(1, 8, 8, 1024), flatten=None, KH=1, KW=1, CI=512, CO=1024, CO_PRL=24, EG=24, IT=43, CO_PAD=1032, CM=256, CP=2, CM_0=256, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=1024, X_PAD=0, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=1024, header=1125882995404856)
+
+    w_sparsity   : 15.99%
+    x_sparsity   : 47.98%
+
+    both_zero    : 7.67%
+    only_one_zero: 48.62%
+    neither_zero : 43.71%
+    zero_result  : 56.29%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 512)
+x reshape: [int]:(1, 8, 8, 512), int:(1, 8, 8, 512). xe:(16384,)
+input_out_map:[None, {'in': 23, 'out': [24, 25]}]
+out_buffer_idx: -1
+out_buffer_map:[None, {'in': 23, 'out': [24, 25]}]
+input_add_map:[None, None]
+add_out_buffer_idx: 0
+add_buffer_map:[{'in': 24, 'out': ListWrapper([27])}, None]
+-----------------ib:25-----------------------
+weights initial (KH, KW, CI, CO) = (1, 1, 512, 256)
+KH=1, KW=1, CI=512, CO=256, CO_PRL=24, EG=24, IT=11, CO_PAD=264, CM=256, CP=2
+input initial (XN, XH, XW, CI)= (1, 8, 8, 512)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 256)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 256)
+final output (1, 8, 8, 256)
+{'w_shape': (1, 1, 512, 256), 'x_shape': (1, 8, 8, 512), 'o_shape': (1, 8, 8, 256), 'flatten': None, 'KH': 1, 'KW': 1, 'CI': 512, 'CO': 256, 'CO_PRL': 24, 'EG': 24, 'IT': 11, 'CO_PAD': 264, 'CM': 256, 'CP': 2, 'CM_0': 256, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 256, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 256}
+Runtime(w_shape=(1, 1, 512, 256), x_shape=(1, 8, 8, 512), o_shape=(1, 8, 8, 256), flatten=None, KH=1, KW=1, CI=512, CO=256, CO_PRL=24, EG=24, IT=11, CO_PAD=264, CM=256, CP=2, CM_0=256, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=256, X_PAD=0, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=256, header=1125882995404856)
+
+    w_sparsity   : 15.69%
+    x_sparsity   : 47.98%
+
+    both_zero    : 7.53%
+    only_one_zero: 48.61%
+    neither_zero : 43.86%
+    zero_result  : 56.14%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 512)
+x reshape: [int]:(1, 8, 8, 512), int:(1, 8, 8, 512). xe:(16384,)
+input_out_map:[None, {'in': 23, 'out': [24, 25]}]
+out_buffer_idx: 0
+out_buffer_map:[{'in': 25, 'out': [26]}, None]
+input_add_map:[{'in': 24, 'out': ListWrapper([27])}, None]
+add_out_buffer_idx: -1
+add_buffer_map:[{'in': 24, 'out': ListWrapper([27])}, None]
+-----------------ib:26-----------------------
+weights initial (KH, KW, CI, CO) = (3, 3, 256, 256)
+KH=3, KW=3, CI=256, CO=256, CO_PRL=8, EG=8, IT=32, CO_PAD=256, CM=85, CP=4
+input initial (XN, XH, XW, CI)= (1, 8, 8, 256)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 256)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 256)
+final output (1, 8, 8, 256)
+{'w_shape': (3, 3, 256, 256), 'x_shape': (1, 8, 8, 256), 'o_shape': (1, 8, 8, 256), 'flatten': None, 'KH': 3, 'KW': 3, 'CI': 256, 'CO': 256, 'CO_PRL': 8, 'EG': 8, 'IT': 32, 'CO_PAD': 256, 'CM': 85, 'CP': 4, 'CM_0': 1, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 256, 'X_PAD': 4, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 256}
+Runtime(w_shape=(3, 3, 256, 256), x_shape=(1, 8, 8, 256), o_shape=(1, 8, 8, 256), flatten=None, KH=3, KW=3, CI=256, CO=256, CO_PRL=8, EG=8, IT=32, CO_PAD=256, CM=85, CP=4, CM_0=1, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=256, X_PAD=4, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=256, header=1117138261639225)
+
+    w_sparsity   : 60.37%
+    x_sparsity   : 60.40%
+
+    both_zero    : 36.46%
+    only_one_zero: 47.84%
+    neither_zero : 15.69%
+    zero_result  : 84.31%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 256)
+x reshape: [int]:(1, 8, 8, 256), int:(1, 8, 8, 256). xe:(96,)
+input_out_map:[{'in': 25, 'out': [26]}, None]
+out_buffer_idx: 1
+out_buffer_map:[None, {'in': 26, 'out': [27]}]
+input_add_map:[{'in': 24, 'out': ListWrapper([27])}, None]
+add_out_buffer_idx: -1
+add_buffer_map:[{'in': 24, 'out': ListWrapper([27])}, None]
+-----------------ib:27-----------------------
+Bundle 27 source_ib: 24
+weights initial (KH, KW, CI, CO) = (1, 1, 256, 1024)
+KH=1, KW=1, CI=256, CO=1024, CO_PRL=24, EG=24, IT=43, CO_PAD=1032, CM=256, CP=1
+input initial (XN, XH, XW, CI)= (1, 8, 8, 256)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 1024)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 1024)
+final output (1, 8, 8, 1024)
+{'w_shape': (1, 1, 256, 1024), 'x_shape': (1, 8, 8, 256), 'o_shape': (1, 8, 8, 1024), 'flatten': None, 'KH': 1, 'KW': 1, 'CI': 256, 'CO': 1024, 'CO_PRL': 24, 'EG': 24, 'IT': 43, 'CO_PAD': 1032, 'CM': 256, 'CP': 1, 'CM_0': 256, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 1024, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 1024}
+Runtime(w_shape=(1, 1, 256, 1024), x_shape=(1, 8, 8, 256), o_shape=(1, 8, 8, 1024), flatten=None, KH=1, KW=1, CI=256, CO=1024, CO_PRL=24, EG=24, IT=43, CO_PAD=1032, CM=256, CP=1, CM_0=256, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=1024, X_PAD=0, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=1024, header=1125882995404856)
+
+    w_sparsity   : 57.63%
+    x_sparsity   : 63.74%
+
+    both_zero    : 36.73%
+    only_one_zero: 47.90%
+    neither_zero : 15.37%
+    zero_result  : 84.63%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 256)
+x reshape: [int]:(1, 8, 8, 256), int:(1, 8, 8, 256). xe:(16384,)
+input_out_map:[None, {'in': 26, 'out': [27]}]
+out_buffer_idx: 0
+out_buffer_map:[{'in': 27, 'out': [28]}, None]
+input_add_map:[{'in': 24, 'out': ListWrapper([27])}, None]
+add_out_buffer_idx: 1
+add_buffer_map:[None, {'in': 27, 'out': ListWrapper([30])}]
+-----------------ib:28-----------------------
+weights initial (KH, KW, CI, CO) = (1, 1, 1024, 256)
+KH=1, KW=1, CI=1024, CO=256, CO_PRL=24, EG=24, IT=11, CO_PAD=264, CM=256, CP=4
+input initial (XN, XH, XW, CI)= (1, 8, 8, 1024)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 256)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 256)
+final output (1, 8, 8, 256)
+{'w_shape': (1, 1, 1024, 256), 'x_shape': (1, 8, 8, 1024), 'o_shape': (1, 8, 8, 256), 'flatten': None, 'KH': 1, 'KW': 1, 'CI': 1024, 'CO': 256, 'CO_PRL': 24, 'EG': 24, 'IT': 11, 'CO_PAD': 264, 'CM': 256, 'CP': 4, 'CM_0': 256, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 256, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 256}
+Runtime(w_shape=(1, 1, 1024, 256), x_shape=(1, 8, 8, 1024), o_shape=(1, 8, 8, 256), flatten=None, KH=1, KW=1, CI=1024, CO=256, CO_PRL=24, EG=24, IT=11, CO_PAD=264, CM=256, CP=4, CM_0=256, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=256, X_PAD=0, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=256, header=1125882995404856)
+
+    w_sparsity   : 42.75%
+    x_sparsity   : 64.68%
+
+    both_zero    : 27.65%
+    only_one_zero: 52.13%
+    neither_zero : 20.22%
+    zero_result  : 79.78%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 1024)
+x reshape: [int]:(1, 8, 8, 1024), int:(1, 8, 8, 1024). xe:(16384,)
+input_out_map:[{'in': 27, 'out': [28]}, None]
+out_buffer_idx: 1
+out_buffer_map:[None, {'in': 28, 'out': [29]}]
+input_add_map:[None, {'in': 27, 'out': ListWrapper([30])}]
+add_out_buffer_idx: -1
+add_buffer_map:[None, {'in': 27, 'out': ListWrapper([30])}]
+-----------------ib:29-----------------------
+weights initial (KH, KW, CI, CO) = (3, 3, 256, 256)
+KH=3, KW=3, CI=256, CO=256, CO_PRL=8, EG=8, IT=32, CO_PAD=256, CM=85, CP=4
+input initial (XN, XH, XW, CI)= (1, 8, 8, 256)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 256)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 256)
+final output (1, 8, 8, 256)
+{'w_shape': (3, 3, 256, 256), 'x_shape': (1, 8, 8, 256), 'o_shape': (1, 8, 8, 256), 'flatten': None, 'KH': 3, 'KW': 3, 'CI': 256, 'CO': 256, 'CO_PRL': 8, 'EG': 8, 'IT': 32, 'CO_PAD': 256, 'CM': 85, 'CP': 4, 'CM_0': 1, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 256, 'X_PAD': 4, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 256}
+Runtime(w_shape=(3, 3, 256, 256), x_shape=(1, 8, 8, 256), o_shape=(1, 8, 8, 256), flatten=None, KH=3, KW=3, CI=256, CO=256, CO_PRL=8, EG=8, IT=32, CO_PAD=256, CM=85, CP=4, CM_0=1, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=256, X_PAD=4, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=256, header=1117138261639225)
+
+    w_sparsity   : 74.88%
+    x_sparsity   : 56.36%
+
+    both_zero    : 42.20%
+    only_one_zero: 46.84%
+    neither_zero : 10.96%
+    zero_result  : 89.04%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 256)
+x reshape: [int]:(1, 8, 8, 256), int:(1, 8, 8, 256). xe:(96,)
+input_out_map:[None, {'in': 28, 'out': [29]}]
+out_buffer_idx: 0
+out_buffer_map:[{'in': 29, 'out': [30]}, None]
+input_add_map:[None, {'in': 27, 'out': ListWrapper([30])}]
+add_out_buffer_idx: -1
+add_buffer_map:[None, {'in': 27, 'out': ListWrapper([30])}]
+-----------------ib:30-----------------------
+Bundle 30 source_ib: 27
+weights initial (KH, KW, CI, CO) = (1, 1, 256, 1024)
+KH=1, KW=1, CI=256, CO=1024, CO_PRL=24, EG=24, IT=43, CO_PAD=1032, CM=256, CP=1
+input initial (XN, XH, XW, CI)= (1, 8, 8, 256)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 1024)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 1024)
+final output (1, 8, 8, 1024)
+{'w_shape': (1, 1, 256, 1024), 'x_shape': (1, 8, 8, 256), 'o_shape': (1, 8, 8, 1024), 'flatten': None, 'KH': 1, 'KW': 1, 'CI': 256, 'CO': 1024, 'CO_PRL': 24, 'EG': 24, 'IT': 43, 'CO_PAD': 1032, 'CM': 256, 'CP': 1, 'CM_0': 256, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 1024, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 1024}
+Runtime(w_shape=(1, 1, 256, 1024), x_shape=(1, 8, 8, 256), o_shape=(1, 8, 8, 1024), flatten=None, KH=1, KW=1, CI=256, CO=1024, CO_PRL=24, EG=24, IT=43, CO_PAD=1032, CM=256, CP=1, CM_0=256, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=1024, X_PAD=0, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=1024, header=1125882995404856)
+
+    w_sparsity   : 76.39%
+    x_sparsity   : 59.65%
+
+    both_zero    : 45.56%
+    only_one_zero: 44.91%
+    neither_zero : 9.53%
+    zero_result  : 90.47%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 256)
+x reshape: [int]:(1, 8, 8, 256), int:(1, 8, 8, 256). xe:(16384,)
+input_out_map:[{'in': 29, 'out': [30]}, None]
+out_buffer_idx: 1
+out_buffer_map:[None, {'in': 30, 'out': [31]}]
+input_add_map:[None, {'in': 27, 'out': ListWrapper([30])}]
+add_out_buffer_idx: 0
+add_buffer_map:[{'in': 30, 'out': ListWrapper([33])}, None]
+-----------------ib:31-----------------------
+weights initial (KH, KW, CI, CO) = (1, 1, 1024, 256)
+KH=1, KW=1, CI=1024, CO=256, CO_PRL=24, EG=24, IT=11, CO_PAD=264, CM=256, CP=4
+input initial (XN, XH, XW, CI)= (1, 8, 8, 1024)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 256)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 256)
+final output (1, 8, 8, 256)
+{'w_shape': (1, 1, 1024, 256), 'x_shape': (1, 8, 8, 1024), 'o_shape': (1, 8, 8, 256), 'flatten': None, 'KH': 1, 'KW': 1, 'CI': 1024, 'CO': 256, 'CO_PRL': 24, 'EG': 24, 'IT': 11, 'CO_PAD': 264, 'CM': 256, 'CP': 4, 'CM_0': 256, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 256, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 256}
+Runtime(w_shape=(1, 1, 1024, 256), x_shape=(1, 8, 8, 1024), o_shape=(1, 8, 8, 256), flatten=None, KH=1, KW=1, CI=1024, CO=256, CO_PRL=24, EG=24, IT=11, CO_PAD=264, CM=256, CP=4, CM_0=256, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=256, X_PAD=0, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=256, header=1125882995404856)
+
+    w_sparsity   : 37.46%
+    x_sparsity   : 57.80%
+
+    both_zero    : 21.65%
+    only_one_zero: 51.96%
+    neither_zero : 26.40%
+    zero_result  : 73.60%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 1024)
+x reshape: [int]:(1, 8, 8, 1024), int:(1, 8, 8, 1024). xe:(16384,)
+input_out_map:[None, {'in': 30, 'out': [31]}]
+out_buffer_idx: 0
+out_buffer_map:[{'in': 31, 'out': [32]}, None]
+input_add_map:[{'in': 30, 'out': ListWrapper([33])}, None]
+add_out_buffer_idx: -1
+add_buffer_map:[{'in': 30, 'out': ListWrapper([33])}, None]
+-----------------ib:32-----------------------
+weights initial (KH, KW, CI, CO) = (3, 3, 256, 256)
+KH=3, KW=3, CI=256, CO=256, CO_PRL=8, EG=8, IT=32, CO_PAD=256, CM=85, CP=4
+input initial (XN, XH, XW, CI)= (1, 8, 8, 256)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 256)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 256)
+final output (1, 8, 8, 256)
+{'w_shape': (3, 3, 256, 256), 'x_shape': (1, 8, 8, 256), 'o_shape': (1, 8, 8, 256), 'flatten': None, 'KH': 3, 'KW': 3, 'CI': 256, 'CO': 256, 'CO_PRL': 8, 'EG': 8, 'IT': 32, 'CO_PAD': 256, 'CM': 85, 'CP': 4, 'CM_0': 1, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 256, 'X_PAD': 4, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 256}
+Runtime(w_shape=(3, 3, 256, 256), x_shape=(1, 8, 8, 256), o_shape=(1, 8, 8, 256), flatten=None, KH=3, KW=3, CI=256, CO=256, CO_PRL=8, EG=8, IT=32, CO_PAD=256, CM=85, CP=4, CM_0=1, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=256, X_PAD=4, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=256, header=1117138261639225)
+
+    w_sparsity   : 70.13%
+    x_sparsity   : 57.41%
+
+    both_zero    : 40.26%
+    only_one_zero: 47.02%
+    neither_zero : 12.72%
+    zero_result  : 87.28%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 256)
+x reshape: [int]:(1, 8, 8, 256), int:(1, 8, 8, 256). xe:(96,)
+input_out_map:[{'in': 31, 'out': [32]}, None]
+out_buffer_idx: 1
+out_buffer_map:[None, {'in': 32, 'out': [33]}]
+input_add_map:[{'in': 30, 'out': ListWrapper([33])}, None]
+add_out_buffer_idx: -1
+add_buffer_map:[{'in': 30, 'out': ListWrapper([33])}, None]
+-----------------ib:33-----------------------
+Bundle 33 source_ib: 30
+weights initial (KH, KW, CI, CO) = (1, 1, 256, 1024)
+KH=1, KW=1, CI=256, CO=1024, CO_PRL=24, EG=24, IT=43, CO_PAD=1032, CM=256, CP=1
+input initial (XN, XH, XW, CI)= (1, 8, 8, 256)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 1024)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 1024)
+final output (1, 8, 8, 1024)
+{'w_shape': (1, 1, 256, 1024), 'x_shape': (1, 8, 8, 256), 'o_shape': (1, 8, 8, 1024), 'flatten': None, 'KH': 1, 'KW': 1, 'CI': 256, 'CO': 1024, 'CO_PRL': 24, 'EG': 24, 'IT': 43, 'CO_PAD': 1032, 'CM': 256, 'CP': 1, 'CM_0': 256, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 1024, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 1024}
+Runtime(w_shape=(1, 1, 256, 1024), x_shape=(1, 8, 8, 256), o_shape=(1, 8, 8, 1024), flatten=None, KH=1, KW=1, CI=256, CO=1024, CO_PRL=24, EG=24, IT=43, CO_PAD=1032, CM=256, CP=1, CM_0=256, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=1024, X_PAD=0, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=1024, header=1125882995404856)
+
+    w_sparsity   : 73.74%
+    x_sparsity   : 60.21%
+
+    both_zero    : 44.39%
+    only_one_zero: 45.16%
+    neither_zero : 10.45%
+    zero_result  : 89.55%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 256)
+x reshape: [int]:(1, 8, 8, 256), int:(1, 8, 8, 256). xe:(16384,)
+input_out_map:[None, {'in': 32, 'out': [33]}]
+out_buffer_idx: 0
+out_buffer_map:[{'in': 33, 'out': [34]}, None]
+input_add_map:[{'in': 30, 'out': ListWrapper([33])}, None]
+add_out_buffer_idx: 1
+add_buffer_map:[None, {'in': 33, 'out': ListWrapper([36])}]
+-----------------ib:34-----------------------
+weights initial (KH, KW, CI, CO) = (1, 1, 1024, 256)
+KH=1, KW=1, CI=1024, CO=256, CO_PRL=24, EG=24, IT=11, CO_PAD=264, CM=256, CP=4
+input initial (XN, XH, XW, CI)= (1, 8, 8, 1024)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 256)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 256)
+final output (1, 8, 8, 256)
+{'w_shape': (1, 1, 1024, 256), 'x_shape': (1, 8, 8, 1024), 'o_shape': (1, 8, 8, 256), 'flatten': None, 'KH': 1, 'KW': 1, 'CI': 1024, 'CO': 256, 'CO_PRL': 24, 'EG': 24, 'IT': 11, 'CO_PAD': 264, 'CM': 256, 'CP': 4, 'CM_0': 256, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 256, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 256}
+Runtime(w_shape=(1, 1, 1024, 256), x_shape=(1, 8, 8, 1024), o_shape=(1, 8, 8, 256), flatten=None, KH=1, KW=1, CI=1024, CO=256, CO_PRL=24, EG=24, IT=11, CO_PAD=264, CM=256, CP=4, CM_0=256, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=256, X_PAD=0, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=256, header=1125882995404856)
+
+    w_sparsity   : 30.74%
+    x_sparsity   : 55.56%
+
+    both_zero    : 17.08%
+    only_one_zero: 52.14%
+    neither_zero : 30.78%
+    zero_result  : 69.22%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 1024)
+x reshape: [int]:(1, 8, 8, 1024), int:(1, 8, 8, 1024). xe:(16384,)
+input_out_map:[{'in': 33, 'out': [34]}, None]
+out_buffer_idx: 1
+out_buffer_map:[None, {'in': 34, 'out': [35]}]
+input_add_map:[None, {'in': 33, 'out': ListWrapper([36])}]
+add_out_buffer_idx: -1
+add_buffer_map:[None, {'in': 33, 'out': ListWrapper([36])}]
+-----------------ib:35-----------------------
+weights initial (KH, KW, CI, CO) = (3, 3, 256, 256)
+KH=3, KW=3, CI=256, CO=256, CO_PRL=8, EG=8, IT=32, CO_PAD=256, CM=85, CP=4
+input initial (XN, XH, XW, CI)= (1, 8, 8, 256)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 256)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 256)
+final output (1, 8, 8, 256)
+{'w_shape': (3, 3, 256, 256), 'x_shape': (1, 8, 8, 256), 'o_shape': (1, 8, 8, 256), 'flatten': None, 'KH': 3, 'KW': 3, 'CI': 256, 'CO': 256, 'CO_PRL': 8, 'EG': 8, 'IT': 32, 'CO_PAD': 256, 'CM': 85, 'CP': 4, 'CM_0': 1, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 256, 'X_PAD': 4, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 256}
+Runtime(w_shape=(3, 3, 256, 256), x_shape=(1, 8, 8, 256), o_shape=(1, 8, 8, 256), flatten=None, KH=3, KW=3, CI=256, CO=256, CO_PRL=8, EG=8, IT=32, CO_PAD=256, CM=85, CP=4, CM_0=1, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=256, X_PAD=4, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=256, header=1117138261639225)
+
+    w_sparsity   : 68.18%
+    x_sparsity   : 57.93%
+
+    both_zero    : 39.50%
+    only_one_zero: 47.11%
+    neither_zero : 13.38%
+    zero_result  : 86.62%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 256)
+x reshape: [int]:(1, 8, 8, 256), int:(1, 8, 8, 256). xe:(96,)
+input_out_map:[None, {'in': 34, 'out': [35]}]
+out_buffer_idx: 0
+out_buffer_map:[{'in': 35, 'out': [36]}, None]
+input_add_map:[None, {'in': 33, 'out': ListWrapper([36])}]
+add_out_buffer_idx: -1
+add_buffer_map:[None, {'in': 33, 'out': ListWrapper([36])}]
+-----------------ib:36-----------------------
+Bundle 36 source_ib: 33
+weights initial (KH, KW, CI, CO) = (1, 1, 256, 1024)
+KH=1, KW=1, CI=256, CO=1024, CO_PRL=24, EG=24, IT=43, CO_PAD=1032, CM=256, CP=1
+input initial (XN, XH, XW, CI)= (1, 8, 8, 256)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 1024)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 1024)
+final output (1, 8, 8, 1024)
+{'w_shape': (1, 1, 256, 1024), 'x_shape': (1, 8, 8, 256), 'o_shape': (1, 8, 8, 1024), 'flatten': None, 'KH': 1, 'KW': 1, 'CI': 256, 'CO': 1024, 'CO_PRL': 24, 'EG': 24, 'IT': 43, 'CO_PAD': 1032, 'CM': 256, 'CP': 1, 'CM_0': 256, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 1024, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 1024}
+Runtime(w_shape=(1, 1, 256, 1024), x_shape=(1, 8, 8, 256), o_shape=(1, 8, 8, 1024), flatten=None, KH=1, KW=1, CI=256, CO=1024, CO_PRL=24, EG=24, IT=43, CO_PAD=1032, CM=256, CP=1, CM_0=256, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=1024, X_PAD=0, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=1024, header=1125882995404856)
+
+    w_sparsity   : 72.70%
+    x_sparsity   : 62.05%
+
+    both_zero    : 45.11%
+    only_one_zero: 44.53%
+    neither_zero : 10.36%
+    zero_result  : 89.64%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 256)
+x reshape: [int]:(1, 8, 8, 256), int:(1, 8, 8, 256). xe:(16384,)
+input_out_map:[{'in': 35, 'out': [36]}, None]
+out_buffer_idx: 1
+out_buffer_map:[None, {'in': 36, 'out': [37]}]
+input_add_map:[None, {'in': 33, 'out': ListWrapper([36])}]
+add_out_buffer_idx: 0
+add_buffer_map:[{'in': 36, 'out': ListWrapper([39])}, None]
+-----------------ib:37-----------------------
+weights initial (KH, KW, CI, CO) = (1, 1, 1024, 256)
+KH=1, KW=1, CI=1024, CO=256, CO_PRL=24, EG=24, IT=11, CO_PAD=264, CM=256, CP=4
+input initial (XN, XH, XW, CI)= (1, 8, 8, 1024)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 256)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 256)
+final output (1, 8, 8, 256)
+{'w_shape': (1, 1, 1024, 256), 'x_shape': (1, 8, 8, 1024), 'o_shape': (1, 8, 8, 256), 'flatten': None, 'KH': 1, 'KW': 1, 'CI': 1024, 'CO': 256, 'CO_PRL': 24, 'EG': 24, 'IT': 11, 'CO_PAD': 264, 'CM': 256, 'CP': 4, 'CM_0': 256, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 256, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 256}
+Runtime(w_shape=(1, 1, 1024, 256), x_shape=(1, 8, 8, 1024), o_shape=(1, 8, 8, 256), flatten=None, KH=1, KW=1, CI=1024, CO=256, CO_PRL=24, EG=24, IT=11, CO_PAD=264, CM=256, CP=4, CM_0=256, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=256, X_PAD=0, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=256, header=1125882995404856)
+
+    w_sparsity   : 25.39%
+    x_sparsity   : 55.18%
+
+    both_zero    : 14.01%
+    only_one_zero: 52.55%
+    neither_zero : 33.44%
+    zero_result  : 66.56%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 1024)
+x reshape: [int]:(1, 8, 8, 1024), int:(1, 8, 8, 1024). xe:(16384,)
+input_out_map:[None, {'in': 36, 'out': [37]}]
+out_buffer_idx: 0
+out_buffer_map:[{'in': 37, 'out': [38]}, None]
+input_add_map:[{'in': 36, 'out': ListWrapper([39])}, None]
+add_out_buffer_idx: -1
+add_buffer_map:[{'in': 36, 'out': ListWrapper([39])}, None]
+-----------------ib:38-----------------------
+weights initial (KH, KW, CI, CO) = (3, 3, 256, 256)
+KH=3, KW=3, CI=256, CO=256, CO_PRL=8, EG=8, IT=32, CO_PAD=256, CM=85, CP=4
+input initial (XN, XH, XW, CI)= (1, 8, 8, 256)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 256)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 256)
+final output (1, 8, 8, 256)
+{'w_shape': (3, 3, 256, 256), 'x_shape': (1, 8, 8, 256), 'o_shape': (1, 8, 8, 256), 'flatten': None, 'KH': 3, 'KW': 3, 'CI': 256, 'CO': 256, 'CO_PRL': 8, 'EG': 8, 'IT': 32, 'CO_PAD': 256, 'CM': 85, 'CP': 4, 'CM_0': 1, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 256, 'X_PAD': 4, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 256}
+Runtime(w_shape=(3, 3, 256, 256), x_shape=(1, 8, 8, 256), o_shape=(1, 8, 8, 256), flatten=None, KH=3, KW=3, CI=256, CO=256, CO_PRL=8, EG=8, IT=32, CO_PAD=256, CM=85, CP=4, CM_0=1, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=256, X_PAD=4, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=256, header=1117138261639225)
+
+    w_sparsity   : 65.53%
+    x_sparsity   : 57.95%
+
+    both_zero    : 37.97%
+    only_one_zero: 47.53%
+    neither_zero : 14.50%
+    zero_result  : 85.50%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 256)
+x reshape: [int]:(1, 8, 8, 256), int:(1, 8, 8, 256). xe:(96,)
+input_out_map:[{'in': 37, 'out': [38]}, None]
+out_buffer_idx: 1
+out_buffer_map:[None, {'in': 38, 'out': [39]}]
+input_add_map:[{'in': 36, 'out': ListWrapper([39])}, None]
+add_out_buffer_idx: -1
+add_buffer_map:[{'in': 36, 'out': ListWrapper([39])}, None]
+-----------------ib:39-----------------------
+Bundle 39 source_ib: 36
+weights initial (KH, KW, CI, CO) = (1, 1, 256, 1024)
+KH=1, KW=1, CI=256, CO=1024, CO_PRL=24, EG=24, IT=43, CO_PAD=1032, CM=256, CP=1
+input initial (XN, XH, XW, CI)= (1, 8, 8, 256)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 1024)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 1024)
+final output (1, 8, 8, 1024)
+{'w_shape': (1, 1, 256, 1024), 'x_shape': (1, 8, 8, 256), 'o_shape': (1, 8, 8, 1024), 'flatten': None, 'KH': 1, 'KW': 1, 'CI': 256, 'CO': 1024, 'CO_PRL': 24, 'EG': 24, 'IT': 43, 'CO_PAD': 1032, 'CM': 256, 'CP': 1, 'CM_0': 256, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 1024, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 1024}
+Runtime(w_shape=(1, 1, 256, 1024), x_shape=(1, 8, 8, 256), o_shape=(1, 8, 8, 1024), flatten=None, KH=1, KW=1, CI=256, CO=1024, CO_PRL=24, EG=24, IT=43, CO_PAD=1032, CM=256, CP=1, CM_0=256, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=1024, X_PAD=0, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=1024, header=1125882995404856)
+
+    w_sparsity   : 76.48%
+    x_sparsity   : 62.00%
+
+    both_zero    : 47.42%
+    only_one_zero: 43.65%
+    neither_zero : 8.94%
+    zero_result  : 91.06%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 256)
+x reshape: [int]:(1, 8, 8, 256), int:(1, 8, 8, 256). xe:(16384,)
+input_out_map:[None, {'in': 38, 'out': [39]}]
+out_buffer_idx: 0
+out_buffer_map:[{'in': 39, 'out': [40]}, None]
+input_add_map:[{'in': 36, 'out': ListWrapper([39])}, None]
+add_out_buffer_idx: 1
+add_buffer_map:[None, {'in': 39, 'out': ListWrapper([42])}]
+-----------------ib:40-----------------------
+weights initial (KH, KW, CI, CO) = (1, 1, 1024, 256)
+KH=1, KW=1, CI=1024, CO=256, CO_PRL=24, EG=24, IT=11, CO_PAD=264, CM=256, CP=4
+input initial (XN, XH, XW, CI)= (1, 8, 8, 1024)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 256)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 256)
+final output (1, 8, 8, 256)
+{'w_shape': (1, 1, 1024, 256), 'x_shape': (1, 8, 8, 1024), 'o_shape': (1, 8, 8, 256), 'flatten': None, 'KH': 1, 'KW': 1, 'CI': 1024, 'CO': 256, 'CO_PRL': 24, 'EG': 24, 'IT': 11, 'CO_PAD': 264, 'CM': 256, 'CP': 4, 'CM_0': 256, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 256, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 256}
+Runtime(w_shape=(1, 1, 1024, 256), x_shape=(1, 8, 8, 1024), o_shape=(1, 8, 8, 256), flatten=None, KH=1, KW=1, CI=1024, CO=256, CO_PRL=24, EG=24, IT=11, CO_PAD=264, CM=256, CP=4, CM_0=256, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=256, X_PAD=0, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=256, header=1125882995404856)
+
+    w_sparsity   : 20.97%
+    x_sparsity   : 56.11%
+
+    both_zero    : 11.77%
+    only_one_zero: 53.55%
+    neither_zero : 34.68%
+    zero_result  : 65.32%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 1024)
+x reshape: [int]:(1, 8, 8, 1024), int:(1, 8, 8, 1024). xe:(16384,)
+input_out_map:[{'in': 39, 'out': [40]}, None]
+out_buffer_idx: 1
+out_buffer_map:[None, {'in': 40, 'out': [41]}]
+input_add_map:[None, {'in': 39, 'out': ListWrapper([42])}]
+add_out_buffer_idx: -1
+add_buffer_map:[None, {'in': 39, 'out': ListWrapper([42])}]
+-----------------ib:41-----------------------
+weights initial (KH, KW, CI, CO) = (3, 3, 256, 256)
+KH=3, KW=3, CI=256, CO=256, CO_PRL=8, EG=8, IT=32, CO_PAD=256, CM=85, CP=4
+input initial (XN, XH, XW, CI)= (1, 8, 8, 256)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 256)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 256)
+final output (1, 8, 8, 256)
+{'w_shape': (3, 3, 256, 256), 'x_shape': (1, 8, 8, 256), 'o_shape': (1, 8, 8, 256), 'flatten': None, 'KH': 3, 'KW': 3, 'CI': 256, 'CO': 256, 'CO_PRL': 8, 'EG': 8, 'IT': 32, 'CO_PAD': 256, 'CM': 85, 'CP': 4, 'CM_0': 1, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 256, 'X_PAD': 4, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 256}
+Runtime(w_shape=(3, 3, 256, 256), x_shape=(1, 8, 8, 256), o_shape=(1, 8, 8, 256), flatten=None, KH=3, KW=3, CI=256, CO=256, CO_PRL=8, EG=8, IT=32, CO_PAD=256, CM=85, CP=4, CM_0=1, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=256, X_PAD=4, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=256, header=1117138261639225)
+
+    w_sparsity   : 63.15%
+    x_sparsity   : 59.39%
+
+    both_zero    : 37.51%
+    only_one_zero: 47.53%
+    neither_zero : 14.96%
+    zero_result  : 85.04%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 256)
+x reshape: [int]:(1, 8, 8, 256), int:(1, 8, 8, 256). xe:(96,)
+input_out_map:[None, {'in': 40, 'out': [41]}]
+out_buffer_idx: 0
+out_buffer_map:[{'in': 41, 'out': [42]}, None]
+input_add_map:[None, {'in': 39, 'out': ListWrapper([42])}]
+add_out_buffer_idx: -1
+add_buffer_map:[None, {'in': 39, 'out': ListWrapper([42])}]
+-----------------ib:42-----------------------
+Bundle 42 source_ib: 39
+weights initial (KH, KW, CI, CO) = (1, 1, 256, 1024)
+KH=1, KW=1, CI=256, CO=1024, CO_PRL=24, EG=24, IT=43, CO_PAD=1032, CM=256, CP=1
+input initial (XN, XH, XW, CI)= (1, 8, 8, 256)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 1024)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 1024)
+final output (1, 8, 8, 1024)
+{'w_shape': (1, 1, 256, 1024), 'x_shape': (1, 8, 8, 256), 'o_shape': (1, 8, 8, 1024), 'flatten': None, 'KH': 1, 'KW': 1, 'CI': 256, 'CO': 1024, 'CO_PRL': 24, 'EG': 24, 'IT': 43, 'CO_PAD': 1032, 'CM': 256, 'CP': 1, 'CM_0': 256, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 1024, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 1024}
+Runtime(w_shape=(1, 1, 256, 1024), x_shape=(1, 8, 8, 256), o_shape=(1, 8, 8, 1024), flatten=None, KH=1, KW=1, CI=256, CO=1024, CO_PRL=24, EG=24, IT=43, CO_PAD=1032, CM=256, CP=1, CM_0=256, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=1024, X_PAD=0, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=1024, header=1125882995404856)
+
+    w_sparsity   : 76.02%
+    x_sparsity   : 60.69%
+
+    both_zero    : 46.13%
+    only_one_zero: 44.44%
+    neither_zero : 9.43%
+    zero_result  : 90.57%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 256)
+x reshape: [int]:(1, 8, 8, 256), int:(1, 8, 8, 256). xe:(16384,)
+input_out_map:[{'in': 41, 'out': [42]}, None]
+out_buffer_idx: 1
+out_buffer_map:[None, {'in': 42, 'out': [43, 44]}]
+input_add_map:[None, {'in': 39, 'out': ListWrapper([42])}]
+add_out_buffer_idx: -1
+add_buffer_map:[None, None]
+-----------------ib:43-----------------------
+weights initial (KH, KW, CI, CO) = (1, 1, 1024, 2048)
+KH=1, KW=1, CI=1024, CO=2048, CO_PRL=24, EG=24, IT=86, CO_PAD=2064, CM=256, CP=4
+input initial (XN, XH, XW, CI)= (1, 8, 8, 1024)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 2048)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 2048)
+final output (1, 8, 8, 2048)
+{'w_shape': (1, 1, 1024, 2048), 'x_shape': (1, 8, 8, 1024), 'o_shape': (1, 8, 8, 2048), 'flatten': None, 'KH': 1, 'KW': 1, 'CI': 1024, 'CO': 2048, 'CO_PRL': 24, 'EG': 24, 'IT': 86, 'CO_PAD': 2064, 'CM': 256, 'CP': 4, 'CM_0': 256, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 2048, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 2048}
+Runtime(w_shape=(1, 1, 1024, 2048), x_shape=(1, 8, 8, 1024), o_shape=(1, 8, 8, 2048), flatten=None, KH=1, KW=1, CI=1024, CO=2048, CO_PRL=24, EG=24, IT=86, CO_PAD=2064, CM=256, CP=4, CM_0=256, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=2048, X_PAD=0, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=2048, header=1125882995404856)
+
+    w_sparsity   : 18.81%
+    x_sparsity   : 54.93%
+
+    both_zero    : 10.33%
+    only_one_zero: 53.07%
+    neither_zero : 36.59%
+    zero_result  : 63.41%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 1024)
+x reshape: [int]:(1, 8, 8, 1024), int:(1, 8, 8, 1024). xe:(16384,)
+input_out_map:[None, {'in': 42, 'out': [43, 44]}]
+out_buffer_idx: -1
+out_buffer_map:[None, {'in': 42, 'out': [43, 44]}]
+input_add_map:[None, None]
+add_out_buffer_idx: 0
+add_buffer_map:[{'in': 43, 'out': ListWrapper([46])}, None]
+-----------------ib:44-----------------------
+weights initial (KH, KW, CI, CO) = (1, 1, 1024, 512)
+KH=1, KW=1, CI=1024, CO=512, CO_PRL=24, EG=24, IT=22, CO_PAD=528, CM=256, CP=4
+input initial (XN, XH, XW, CI)= (1, 8, 8, 1024)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 512)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 512)
+final output (1, 8, 8, 512)
+{'w_shape': (1, 1, 1024, 512), 'x_shape': (1, 8, 8, 1024), 'o_shape': (1, 8, 8, 512), 'flatten': None, 'KH': 1, 'KW': 1, 'CI': 1024, 'CO': 512, 'CO_PRL': 24, 'EG': 24, 'IT': 22, 'CO_PAD': 528, 'CM': 256, 'CP': 4, 'CM_0': 256, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 512, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 512}
+Runtime(w_shape=(1, 1, 1024, 512), x_shape=(1, 8, 8, 1024), o_shape=(1, 8, 8, 512), flatten=None, KH=1, KW=1, CI=1024, CO=512, CO_PRL=24, EG=24, IT=22, CO_PAD=528, CM=256, CP=4, CM_0=256, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=512, X_PAD=0, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=512, header=1125882995404856)
+
+    w_sparsity   : 17.02%
+    x_sparsity   : 54.93%
+
+    both_zero    : 9.35%
+    only_one_zero: 53.25%
+    neither_zero : 37.40%
+    zero_result  : 62.60%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 1024)
+x reshape: [int]:(1, 8, 8, 1024), int:(1, 8, 8, 1024). xe:(16384,)
+input_out_map:[None, {'in': 42, 'out': [43, 44]}]
+out_buffer_idx: 0
+out_buffer_map:[{'in': 44, 'out': [45]}, None]
+input_add_map:[{'in': 43, 'out': ListWrapper([46])}, None]
+add_out_buffer_idx: -1
+add_buffer_map:[{'in': 43, 'out': ListWrapper([46])}, None]
+-----------------ib:45-----------------------
+weights initial (KH, KW, CI, CO) = (3, 3, 512, 512)
+KH=3, KW=3, CI=512, CO=512, CO_PRL=8, EG=8, IT=64, CO_PAD=512, CM=85, CP=7
+input initial (XN, XH, XW, CI)= (1, 8, 8, 512)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 512)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 512)
+final output (1, 8, 8, 512)
+{'w_shape': (3, 3, 512, 512), 'x_shape': (1, 8, 8, 512), 'o_shape': (1, 8, 8, 512), 'flatten': None, 'KH': 3, 'KW': 3, 'CI': 512, 'CO': 512, 'CO_PRL': 8, 'EG': 8, 'IT': 64, 'CO_PAD': 512, 'CM': 85, 'CP': 7, 'CM_0': 2, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 512, 'X_PAD': 4, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 512}
+Runtime(w_shape=(3, 3, 512, 512), x_shape=(1, 8, 8, 512), o_shape=(1, 8, 8, 512), flatten=None, KH=3, KW=3, CI=512, CO=512, CO_PRL=8, EG=8, IT=64, CO_PAD=512, CM=85, CP=7, CM_0=2, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=512, X_PAD=4, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=512, header=1117189801250873)
+
+    w_sparsity   : 86.66%
+    x_sparsity   : 60.84%
+
+    both_zero    : 52.72%
+    only_one_zero: 42.05%
+    neither_zero : 5.22%
+    zero_result  : 94.78%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 512)
+x reshape: [int]:(1, 8, 8, 512), int:(1, 8, 8, 512). xe:(192,)
+input_out_map:[{'in': 44, 'out': [45]}, None]
+out_buffer_idx: 1
+out_buffer_map:[None, {'in': 45, 'out': [46]}]
+input_add_map:[{'in': 43, 'out': ListWrapper([46])}, None]
+add_out_buffer_idx: -1
+add_buffer_map:[{'in': 43, 'out': ListWrapper([46])}, None]
+-----------------ib:46-----------------------
+Bundle 46 source_ib: 43
+weights initial (KH, KW, CI, CO) = (1, 1, 512, 2048)
+KH=1, KW=1, CI=512, CO=2048, CO_PRL=24, EG=24, IT=86, CO_PAD=2064, CM=256, CP=2
+input initial (XN, XH, XW, CI)= (1, 8, 8, 512)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 2048)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 2048)
+final output (1, 8, 8, 2048)
+{'w_shape': (1, 1, 512, 2048), 'x_shape': (1, 8, 8, 512), 'o_shape': (1, 8, 8, 2048), 'flatten': None, 'KH': 1, 'KW': 1, 'CI': 512, 'CO': 2048, 'CO_PRL': 24, 'EG': 24, 'IT': 86, 'CO_PAD': 2064, 'CM': 256, 'CP': 2, 'CM_0': 256, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 2048, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 2048}
+Runtime(w_shape=(1, 1, 512, 2048), x_shape=(1, 8, 8, 512), o_shape=(1, 8, 8, 2048), flatten=None, KH=1, KW=1, CI=512, CO=2048, CO_PRL=24, EG=24, IT=86, CO_PAD=2064, CM=256, CP=2, CM_0=256, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=2048, X_PAD=0, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=2048, header=1125882995404856)
+
+    w_sparsity   : 72.46%
+    x_sparsity   : 65.14%
+
+    both_zero    : 47.20%
+    only_one_zero: 43.20%
+    neither_zero : 9.60%
+    zero_result  : 90.40%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 512)
+x reshape: [int]:(1, 8, 8, 512), int:(1, 8, 8, 512). xe:(16384,)
+input_out_map:[None, {'in': 45, 'out': [46]}]
+out_buffer_idx: 0
+out_buffer_map:[{'in': 46, 'out': [47]}, None]
+input_add_map:[{'in': 43, 'out': ListWrapper([46])}, None]
+add_out_buffer_idx: 1
+add_buffer_map:[None, {'in': 46, 'out': ListWrapper([49])}]
+-----------------ib:47-----------------------
+weights initial (KH, KW, CI, CO) = (1, 1, 2048, 512)
+KH=1, KW=1, CI=2048, CO=512, CO_PRL=24, EG=24, IT=22, CO_PAD=528, CM=256, CP=8
+input initial (XN, XH, XW, CI)= (1, 8, 8, 2048)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 512)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 512)
+final output (1, 8, 8, 512)
+{'w_shape': (1, 1, 2048, 512), 'x_shape': (1, 8, 8, 2048), 'o_shape': (1, 8, 8, 512), 'flatten': None, 'KH': 1, 'KW': 1, 'CI': 2048, 'CO': 512, 'CO_PRL': 24, 'EG': 24, 'IT': 22, 'CO_PAD': 528, 'CM': 256, 'CP': 8, 'CM_0': 256, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 512, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 512}
+Runtime(w_shape=(1, 1, 2048, 512), x_shape=(1, 8, 8, 2048), o_shape=(1, 8, 8, 512), flatten=None, KH=1, KW=1, CI=2048, CO=512, CO_PRL=24, EG=24, IT=22, CO_PAD=528, CM=256, CP=8, CM_0=256, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=512, X_PAD=0, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=512, header=1125882995404856)
+
+    w_sparsity   : 74.86%
+    x_sparsity   : 65.95%
+
+    both_zero    : 49.36%
+    only_one_zero: 42.07%
+    neither_zero : 8.56%
+    zero_result  : 91.44%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 2048)
+x reshape: [int]:(1, 8, 8, 2048), int:(1, 8, 8, 2048). xe:(16384,)
+input_out_map:[{'in': 46, 'out': [47]}, None]
+out_buffer_idx: 1
+out_buffer_map:[None, {'in': 47, 'out': [48]}]
+input_add_map:[None, {'in': 46, 'out': ListWrapper([49])}]
+add_out_buffer_idx: -1
+add_buffer_map:[None, {'in': 46, 'out': ListWrapper([49])}]
+-----------------ib:48-----------------------
+weights initial (KH, KW, CI, CO) = (3, 3, 512, 512)
+KH=3, KW=3, CI=512, CO=512, CO_PRL=8, EG=8, IT=64, CO_PAD=512, CM=85, CP=7
+input initial (XN, XH, XW, CI)= (1, 8, 8, 512)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 512)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 512)
+final output (1, 8, 8, 512)
+{'w_shape': (3, 3, 512, 512), 'x_shape': (1, 8, 8, 512), 'o_shape': (1, 8, 8, 512), 'flatten': None, 'KH': 3, 'KW': 3, 'CI': 512, 'CO': 512, 'CO_PRL': 8, 'EG': 8, 'IT': 64, 'CO_PAD': 512, 'CM': 85, 'CP': 7, 'CM_0': 2, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 512, 'X_PAD': 4, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 512}
+Runtime(w_shape=(3, 3, 512, 512), x_shape=(1, 8, 8, 512), o_shape=(1, 8, 8, 512), flatten=None, KH=3, KW=3, CI=512, CO=512, CO_PRL=8, EG=8, IT=64, CO_PAD=512, CM=85, CP=7, CM_0=2, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=512, X_PAD=4, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=512, header=1117189801250873)
+
+    w_sparsity   : 96.33%
+    x_sparsity   : 62.12%
+
+    both_zero    : 59.84%
+    only_one_zero: 38.77%
+    neither_zero : 1.39%
+    zero_result  : 98.61%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 512)
+x reshape: [int]:(1, 8, 8, 512), int:(1, 8, 8, 512). xe:(192,)
+input_out_map:[None, {'in': 47, 'out': [48]}]
+out_buffer_idx: 0
+out_buffer_map:[{'in': 48, 'out': [49]}, None]
+input_add_map:[None, {'in': 46, 'out': ListWrapper([49])}]
+add_out_buffer_idx: -1
+add_buffer_map:[None, {'in': 46, 'out': ListWrapper([49])}]
+-----------------ib:49-----------------------
+Bundle 49 source_ib: 46
+weights initial (KH, KW, CI, CO) = (1, 1, 512, 2048)
+KH=1, KW=1, CI=512, CO=2048, CO_PRL=24, EG=24, IT=86, CO_PAD=2064, CM=256, CP=2
+input initial (XN, XH, XW, CI)= (1, 8, 8, 512)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 2048)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 2048)
+final output (1, 8, 8, 2048)
+{'w_shape': (1, 1, 512, 2048), 'x_shape': (1, 8, 8, 512), 'o_shape': (1, 8, 8, 2048), 'flatten': None, 'KH': 1, 'KW': 1, 'CI': 512, 'CO': 2048, 'CO_PRL': 24, 'EG': 24, 'IT': 86, 'CO_PAD': 2064, 'CM': 256, 'CP': 2, 'CM_0': 256, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 2048, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 2048}
+Runtime(w_shape=(1, 1, 512, 2048), x_shape=(1, 8, 8, 512), o_shape=(1, 8, 8, 2048), flatten=None, KH=1, KW=1, CI=512, CO=2048, CO_PRL=24, EG=24, IT=86, CO_PAD=2064, CM=256, CP=2, CM_0=256, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=2048, X_PAD=0, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=2048, header=1125882995404856)
+
+    w_sparsity   : 60.16%
+    x_sparsity   : 61.22%
+
+    both_zero    : 36.83%
+    only_one_zero: 47.72%
+    neither_zero : 15.45%
+    zero_result  : 84.55%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 512)
+x reshape: [int]:(1, 8, 8, 512), int:(1, 8, 8, 512). xe:(16384,)
+input_out_map:[{'in': 48, 'out': [49]}, None]
+out_buffer_idx: 1
+out_buffer_map:[None, {'in': 49, 'out': [50]}]
+input_add_map:[None, {'in': 46, 'out': ListWrapper([49])}]
+add_out_buffer_idx: 0
+add_buffer_map:[{'in': 49, 'out': ListWrapper([52])}, None]
+-----------------ib:50-----------------------
+weights initial (KH, KW, CI, CO) = (1, 1, 2048, 512)
+KH=1, KW=1, CI=2048, CO=512, CO_PRL=24, EG=24, IT=22, CO_PAD=528, CM=256, CP=8
+input initial (XN, XH, XW, CI)= (1, 8, 8, 2048)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 512)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 512)
+final output (1, 8, 8, 512)
+{'w_shape': (1, 1, 2048, 512), 'x_shape': (1, 8, 8, 2048), 'o_shape': (1, 8, 8, 512), 'flatten': None, 'KH': 1, 'KW': 1, 'CI': 2048, 'CO': 512, 'CO_PRL': 24, 'EG': 24, 'IT': 22, 'CO_PAD': 528, 'CM': 256, 'CP': 8, 'CM_0': 256, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 512, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 512}
+Runtime(w_shape=(1, 1, 2048, 512), x_shape=(1, 8, 8, 2048), o_shape=(1, 8, 8, 512), flatten=None, KH=1, KW=1, CI=2048, CO=512, CO_PRL=24, EG=24, IT=22, CO_PAD=528, CM=256, CP=8, CM_0=256, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=512, X_PAD=0, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=512, header=1125882995404856)
+
+    w_sparsity   : 80.47%
+    x_sparsity   : 65.16%
+
+    both_zero    : 52.43%
+    only_one_zero: 40.76%
+    neither_zero : 6.81%
+    zero_result  : 93.19%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 2048)
+x reshape: [int]:(1, 8, 8, 2048), int:(1, 8, 8, 2048). xe:(16384,)
+input_out_map:[None, {'in': 49, 'out': [50]}]
+out_buffer_idx: 0
+out_buffer_map:[{'in': 50, 'out': [51]}, None]
+input_add_map:[{'in': 49, 'out': ListWrapper([52])}, None]
+add_out_buffer_idx: -1
+add_buffer_map:[{'in': 49, 'out': ListWrapper([52])}, None]
+-----------------ib:51-----------------------
+weights initial (KH, KW, CI, CO) = (3, 3, 512, 512)
+KH=3, KW=3, CI=512, CO=512, CO_PRL=8, EG=8, IT=64, CO_PAD=512, CM=85, CP=7
+input initial (XN, XH, XW, CI)= (1, 8, 8, 512)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 512)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 8, 8, 512)
+final output (1, 8, 8, 512)
+{'w_shape': (3, 3, 512, 512), 'x_shape': (1, 8, 8, 512), 'o_shape': (1, 8, 8, 512), 'flatten': None, 'KH': 3, 'KW': 3, 'CI': 512, 'CO': 512, 'CO_PRL': 8, 'EG': 8, 'IT': 64, 'CO_PAD': 512, 'CM': 85, 'CP': 7, 'CM_0': 2, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 8, 'YW': 8, 'YC': 512, 'X_PAD': 4, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 8, 'PYW': 8, 'YL': 1, 'ON': 1, 'OH': 8, 'OW': 8, 'OC': 512}
+Runtime(w_shape=(3, 3, 512, 512), x_shape=(1, 8, 8, 512), o_shape=(1, 8, 8, 512), flatten=None, KH=3, KW=3, CI=512, CO=512, CO_PRL=8, EG=8, IT=64, CO_PAD=512, CM=85, CP=7, CM_0=2, XN=1, XH=8, XW=8, XL=1, YN=1, YH=8, YW=8, YC=512, X_PAD=4, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=8, PYW=8, YL=1, ON=1, OH=8, OW=8, OC=512, header=1117189801250873)
+
+    w_sparsity   : 94.88%
+    x_sparsity   : 74.33%
+
+    both_zero    : 70.53%
+    only_one_zero: 28.16%
+    neither_zero : 1.31%
+    zero_result  : 98.69%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 512)
+x reshape: [int]:(1, 8, 8, 512), int:(1, 8, 8, 512). xe:(192,)
+input_out_map:[{'in': 50, 'out': [51]}, None]
+out_buffer_idx: 1
+out_buffer_map:[None, {'in': 51, 'out': [52]}]
+input_add_map:[{'in': 49, 'out': ListWrapper([52])}, None]
+add_out_buffer_idx: -1
+add_buffer_map:[{'in': 49, 'out': ListWrapper([52])}, None]
+-----------------ib:52-----------------------
+Bundle 52 source_ib: 49
+weights initial (KH, KW, CI, CO) = (1, 1, 512, 2048)
+KH=1, KW=1, CI=512, CO=2048, CO_PRL=24, EG=24, IT=86, CO_PAD=2064, CM=256, CP=2
+input initial (XN, XH, XW, CI)= (1, 8, 8, 512)
+out after (strides:(1, 1), mode:same) CONV_STRIDING: (XN, CYH, CYW, CO)=(1, 8, 8, 2048)
+pool mode:  same
+out after (strides:(8, 8), sizes:(8, 8)) POOLING: (XN, PYH, PYW, CO)=(1, 1, 1, 2048)
+final output (1, 2048)
+{'w_shape': (1, 1, 512, 2048), 'x_shape': (1, 8, 8, 512), 'o_shape': (1, 2048), 'flatten': <keras.src.layers.reshaping.flatten.Flatten object at 0x795f2d4f4910>, 'KH': 1, 'KW': 1, 'CI': 512, 'CO': 2048, 'CO_PRL': 24, 'EG': 24, 'IT': 86, 'CO_PAD': 2064, 'CM': 256, 'CP': 2, 'CM_0': 256, 'XN': 1, 'XH': 8, 'XW': 8, 'XL': 1, 'YN': 1, 'YH': 1, 'YW': 1, 'YC': 2048, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 8, 'CYW': 8, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 8, 'PKW': 8, 'PSH': 8, 'PSW': 8, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 1, 'PYW': 1, 'YL': 1, 'ON': 1, 'OH': 1, 'OW': 1, 'OC': 2048}
+Runtime(w_shape=(1, 1, 512, 2048), x_shape=(1, 8, 8, 512), o_shape=(1, 2048), flatten=<keras.src.layers.reshaping.flatten.Flatten object at 0x795f2d4f4910>, KH=1, KW=1, CI=512, CO=2048, CO_PRL=24, EG=24, IT=86, CO_PAD=2064, CM=256, CP=2, CM_0=256, XN=1, XH=8, XW=8, XL=1, YN=1, YH=1, YW=1, YC=2048, X_PAD=0, CSH=1, CSW=1, CYH=8, CYW=8, CSH_SHIFT=0, CSW_SHIFT=0, PKH=8, PKW=8, PSH=8, PSW=8, PSH_SHIFT=0, PSW_SHIFT=0, PYH=1, PYW=1, YL=1, ON=1, OH=1, OW=1, OC=2048, header=1125882995404856)
+
+    w_sparsity   : 40.68%
+    x_sparsity   : 68.34%
+
+    both_zero    : 27.80%
+    only_one_zero: 53.42%
+    neither_zero : 18.78%
+    zero_result  : 81.22%
+    
+input initial (XN, XH, XW, CI)= (1, 8, 8, 512)
+x reshape: [int]:(1, 8, 8, 512), int:(1, 8, 8, 512). xe:(16384,)
+input_out_map:[None, {'in': 51, 'out': [52]}]
+out_buffer_idx: 0
+out_buffer_map:[{'in': 52, 'out': [53]}, None]
+input_add_map:[{'in': 49, 'out': ListWrapper([52])}, None]
+add_out_buffer_idx: -1
+add_buffer_map:[None, None]
+-----------------ib:53-----------------------
+Conv -> Dense Reshape
+weights initial (KH, KW, CI, CO) = (1, 1, 2048, 10)
+KH=1, KW=1, CI=2048, CO=10, CO_PRL=24, EG=24, IT=1, CO_PAD=24, CM=256, CP=8
+input initial (XN, XH, XW, CI)= (1, 1, 1, 2048)
+out after (strides:(1, 1), sizes:(1, 1)) POOLING: (XN, PYH, PYW, CO)=(1, 1, 1, 10)
+final output (1, 10)
+{'w_shape': (1, 1, 2048, 10), 'x_shape': (1, 1, 1, 2048), 'o_shape': (1, 10), 'flatten': None, 'KH': 1, 'KW': 1, 'CI': 2048, 'CO': 10, 'CO_PRL': 24, 'EG': 24, 'IT': 1, 'CO_PAD': 24, 'CM': 256, 'CP': 8, 'CM_0': 256, 'XN': 1, 'XH': 1, 'XW': 1, 'XL': 1, 'YN': 1, 'YH': 1, 'YW': 1, 'YC': 10, 'X_PAD': 0, 'CSH': 1, 'CSW': 1, 'CYH': 1, 'CYW': 1, 'CSH_SHIFT': 0, 'CSW_SHIFT': 0, 'PKH': 1, 'PKW': 1, 'PSH': 1, 'PSW': 1, 'PSH_SHIFT': 0, 'PSW_SHIFT': 0, 'PYH': 1, 'PYW': 1, 'YL': 1, 'ON': 1, 'OH': 1, 'OW': 1, 'OC': 10}
+Runtime(w_shape=(1, 1, 2048, 10), x_shape=(1, 1, 1, 2048), o_shape=(1, 10), flatten=None, KH=1, KW=1, CI=2048, CO=10, CO_PRL=24, EG=24, IT=1, CO_PAD=24, CM=256, CP=8, CM_0=256, XN=1, XH=1, XW=1, XL=1, YN=1, YH=1, YW=1, YC=10, X_PAD=0, CSH=1, CSW=1, CYH=1, CYW=1, CSH_SHIFT=0, CSW_SHIFT=0, PKH=1, PKW=1, PSH=1, PSW=1, PSH_SHIFT=0, PSW_SHIFT=0, PYH=1, PYW=1, YL=1, ON=1, OH=1, OW=1, OC=10, header=1125882995404800)
+
+    w_sparsity   : 6.20%
+    x_sparsity   : 39.75%
+
+    both_zero    : 2.46%
+    only_one_zero: 41.02%
+    neither_zero : 56.52%
+    zero_result  : 43.48%
+    
+input initial (XN, XH, XW, CI)= (1, 1, 1, 2048)
+x reshape: [int]:(1, 2048), int:(1, 1, 1, 2048). xe:(2048,)
+input_out_map:[{'in': 52, 'out': [53]}, None]
+out_buffer_idx: -1
+out_buffer_map:[None, None]
+input_add_map:[None, None]
+add_out_buffer_idx: -1
+add_buffer_map:[None, None]
+---0: util:80.96 mem_mb:0.65 b.r.XN=1 b.r.XH=32 b.r.XW=32 b.r.CI=3 b.r.CO=64 b.r.KH=7 b.r.KW=7
+---1: util:95.29 mem_mb:0.28 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=64 b.r.CO=256 b.r.KH=1 b.r.KW=1
+---2: util:87.35 mem_mb:0.07 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=64 b.r.CO=64 b.r.KH=1 b.r.KW=1
+---3: util:99.42 mem_mb:0.33 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=64 b.r.CO=64 b.r.KH=3 b.r.KW=3
+---4: util:95.29 mem_mb:0.28 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=64 b.r.CO=256 b.r.KH=1 b.r.KW=1
+---5: util:88.50 mem_mb:0.25 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=256 b.r.CO=64 b.r.KH=1 b.r.KW=1
+---6: util:99.42 mem_mb:0.33 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=64 b.r.CO=64 b.r.KH=3 b.r.KW=3
+---7: util:95.29 mem_mb:0.28 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=64 b.r.CO=256 b.r.KH=1 b.r.KW=1
+---8: util:88.50 mem_mb:0.25 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=256 b.r.CO=64 b.r.KH=1 b.r.KW=1
+---9: util:99.42 mem_mb:0.33 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=64 b.r.CO=64 b.r.KH=3 b.r.KW=3
+---10: util:95.29 mem_mb:0.28 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=64 b.r.CO=256 b.r.KH=1 b.r.KW=1
+---11: util:96.55 mem_mb:1.84 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=256 b.r.CO=512 b.r.KH=1 b.r.KW=1
+---12: util:88.50 mem_mb:0.50 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=256 b.r.CO=128 b.r.KH=1 b.r.KW=1
+---13: util:99.42 mem_mb:1.13 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=128 b.r.CO=128 b.r.KH=3 b.r.KW=3
+---14: util:96.12 mem_mb:0.98 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=128 b.r.CO=512 b.r.KH=1 b.r.KW=1
+---15: util:88.50 mem_mb:1.00 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=512 b.r.CO=128 b.r.KH=1 b.r.KW=1
+---16: util:99.42 mem_mb:1.13 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=128 b.r.CO=128 b.r.KH=3 b.r.KW=3
+---17: util:96.12 mem_mb:0.98 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=128 b.r.CO=512 b.r.KH=1 b.r.KW=1
+---18: util:88.50 mem_mb:1.00 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=512 b.r.CO=128 b.r.KH=1 b.r.KW=1
+---19: util:99.42 mem_mb:1.13 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=128 b.r.CO=128 b.r.KH=3 b.r.KW=3
+---20: util:96.12 mem_mb:0.98 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=128 b.r.CO=512 b.r.KH=1 b.r.KW=1
+---21: util:88.50 mem_mb:1.00 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=512 b.r.CO=128 b.r.KH=1 b.r.KW=1
+---22: util:99.42 mem_mb:1.13 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=128 b.r.CO=128 b.r.KH=3 b.r.KW=3
+---23: util:96.12 mem_mb:0.98 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=128 b.r.CO=512 b.r.KH=1 b.r.KW=1
+---24: util:98.79 mem_mb:7.22 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=512 b.r.CO=1024 b.r.KH=1 b.r.KW=1
+---25: util:96.55 mem_mb:1.84 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=512 b.r.CO=256 b.r.KH=1 b.r.KW=1
+---26: util:99.42 mem_mb:3.04 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=256 b.r.CO=256 b.r.KH=3 b.r.KW=3
+---27: util:98.79 mem_mb:3.61 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=256 b.r.CO=1024 b.r.KH=1 b.r.KW=1
+---28: util:96.55 mem_mb:3.69 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=1024 b.r.CO=256 b.r.KH=1 b.r.KW=1
+---29: util:99.42 mem_mb:3.04 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=256 b.r.CO=256 b.r.KH=3 b.r.KW=3
+---30: util:98.79 mem_mb:3.61 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=256 b.r.CO=1024 b.r.KH=1 b.r.KW=1
+---31: util:96.55 mem_mb:3.69 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=1024 b.r.CO=256 b.r.KH=1 b.r.KW=1
+---32: util:99.42 mem_mb:3.04 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=256 b.r.CO=256 b.r.KH=3 b.r.KW=3
+---33: util:98.79 mem_mb:3.61 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=256 b.r.CO=1024 b.r.KH=1 b.r.KW=1
+---34: util:96.55 mem_mb:3.69 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=1024 b.r.CO=256 b.r.KH=1 b.r.KW=1
+---35: util:99.42 mem_mb:3.04 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=256 b.r.CO=256 b.r.KH=3 b.r.KW=3
+---36: util:98.79 mem_mb:3.61 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=256 b.r.CO=1024 b.r.KH=1 b.r.KW=1
+---37: util:96.55 mem_mb:3.69 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=1024 b.r.CO=256 b.r.KH=1 b.r.KW=1
+---38: util:99.42 mem_mb:3.04 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=256 b.r.CO=256 b.r.KH=3 b.r.KW=3
+---39: util:98.79 mem_mb:3.61 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=256 b.r.CO=1024 b.r.KH=1 b.r.KW=1
+---40: util:96.55 mem_mb:3.69 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=1024 b.r.CO=256 b.r.KH=1 b.r.KW=1
+---41: util:99.42 mem_mb:3.04 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=256 b.r.CO=256 b.r.KH=3 b.r.KW=3
+---42: util:98.79 mem_mb:3.61 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=256 b.r.CO=1024 b.r.KH=1 b.r.KW=1
+---43: util:98.79 mem_mb:28.88 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=1024 b.r.CO=2048 b.r.KH=1 b.r.KW=1
+---44: util:96.55 mem_mb:7.38 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=1024 b.r.CO=512 b.r.KH=1 b.r.KW=1
+---45: util:99.49 mem_mb:12.12 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=512 b.r.CO=512 b.r.KH=3 b.r.KW=3
+---46: util:98.79 mem_mb:14.44 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=512 b.r.CO=2048 b.r.KH=1 b.r.KW=1
+---47: util:96.55 mem_mb:14.75 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=2048 b.r.CO=512 b.r.KH=1 b.r.KW=1
+---48: util:99.49 mem_mb:12.12 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=512 b.r.CO=512 b.r.KH=3 b.r.KW=3
+---49: util:98.79 mem_mb:14.44 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=512 b.r.CO=2048 b.r.KH=1 b.r.KW=1
+---50: util:96.55 mem_mb:14.75 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=2048 b.r.CO=512 b.r.KH=1 b.r.KW=1
+---51: util:99.49 mem_mb:12.12 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=512 b.r.CO=512 b.r.KH=3 b.r.KW=3
+---52: util:98.79 mem_mb:14.44 b.r.XN=1 b.r.XH=8 b.r.XW=8 b.r.CI=512 b.r.CO=2048 b.r.KH=1 b.r.KW=1
+---53: util:5.17 mem_mb:0.24 b.r.XN=1 b.r.XH=1 b.r.XW=1 b.r.CI=2048 b.r.CO=10 b.r.KH=1 b.r.KW=1
+Predicted performance: {'operations': [9633792, 1048576, 262144, 2359296, 1048576, 1048576, 2359296, 1048576, 1048576, 2359296, 1048576, 8388608, 2097152, 9437184, 4194304, 4194304, 9437184, 4194304, 4194304, 9437184, 4194304, 4194304, 9437184, 4194304, 33554432, 8388608, 37748736, 16777216, 16777216, 37748736, 16777216, 16777216, 37748736, 16777216, 16777216, 37748736, 16777216, 16777216, 37748736, 16777216, 16777216, 37748736, 16777216, 134217728, 33554432, 150994944, 67108864, 67108864, 150994944, 67108864, 67108864, 150994944, 67108864, 20480], 'utilization_all': [0.8096298447736148, 0.952945966381667, 0.873533802516528, 0.9941747572815534, 0.952945966381667, 0.884999729919516, 0.9941747572815534, 0.952945966381667, 0.884999729919516, 0.9941747572815534, 0.952945966381667, 0.9654542508212902, 0.884999729919516, 0.9941747572815534, 0.9612484965824752, 0.884999729919516, 0.9941747572815534, 0.9612484965824752, 0.884999729919516, 0.9941747572815534, 0.9612484965824752, 0.884999729919516, 0.9941747572815534, 0.9612484965824752, 0.9879066752589947, 0.9654542508212902, 0.9941747572815534, 0.9879066752589947, 0.9654542508212902, 0.9941747572815534, 0.9879066752589947, 0.9654542508212902, 0.9941747572815534, 0.9879066752589947, 0.9654542508212902, 0.9941747572815534, 0.9879066752589947, 0.9654542508212902, 0.9941747572815534, 0.9879066752589947, 0.9654542508212902, 0.9941747572815534, 0.9879066752589947, 0.9879066752589947, 0.9654542508212902, 0.99489919844547, 0.9879066752589947, 0.9654542508212902, 0.99489919844547, 0.9879066752589947, 0.9654542508212902, 0.99489919844547, 0.9879066752589947, 0.05167958656330749], 'clocks_all': [61974, 5731, 1563, 12360, 5731, 6171, 12360, 5731, 6171, 12360, 5731, 45254, 12342, 49440, 22726, 24684, 49440, 22726, 24684, 49440, 22726, 24684, 49440, 22726, 176902, 45254, 197760, 88451, 90508, 197760, 88451, 90508, 197760, 88451, 90508, 197760, 88451, 90508, 197760, 88451, 90508, 197760, 88451, 707608, 181016, 790464, 353804, 362032, 790464, 353804, 362032, 790464, 353804, 2064], 'mem_bytes_all': [84776.0, 36352.0, 9728.0, 43008.0, 36352.0, 32768.0, 43008.0, 36352.0, 32768.0, 43008.0, 36352.0, 241664.0, 65536.0, 147840.0, 129024.0, 131072.0, 147840.0, 129024.0, 131072.0, 147840.0, 129024.0, 131072.0, 147840.0, 129024.0, 946176.0, 241664.0, 397824.0, 473088.0, 483328.0, 397824.0, 473088.0, 483328.0, 397824.0, 473088.0, 483328.0, 397824.0, 473088.0, 483328.0, 397824.0, 473088.0, 483328.0, 397824.0, 473088.0, 3784704.0, 966656.0, 1588736.0, 1892352.0, 1933312.0, 1588736.0, 1892352.0, 1933312.0, 1588736.0, 1892352.0, 31784.0], 'g_ops': 1.510166528, 'clocks_total': 7995713, 'mem_bytes_total': 30165328.0, 'seconds_per_batch': 0.09871250617283951, 'frames_per_sec': 81.04342914759447, 'ms_per_frame': 12.339063271604939}
+y_exp 0: 0.0005487743765115738
+y_exp 1: 0.002459435723721981
+y_exp 2: 0.0005487743765115738
+y_exp 3: 0.9922072291374207
+y_exp 4: 0.0005487743765115738
+y_exp 5: 0.0014917232329025865
+y_exp 6: 0.0005487743765115738
+y_exp 7: 0.0005487743765115738
+y_exp 8: 0.0005487743765115738
+y_exp 9: 0.0005487743765115738
+Weights, inputs, outputs saved to vectors/ib_ip_it_*.txt

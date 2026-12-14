@@ -1,0 +1,115 @@
+# ---------------------------------------------------------------------------
+# Build outputs of this repository's scripts
+# ---------------------------------------------------------------------------
+hardware/build/
+firmware/*/workspace/
+firmware/*/ide_workspace/
+# written by split_config.py / make_cifar_set.py
+firmware/*/model/
+*.elf
+*.bit
+*.xsa
+*.mmi
+*.ltx
+
+# ---------------------------------------------------------------------------
+# Vivado
+# ---------------------------------------------------------------------------
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.gen/
+*.ip_user_files/
+*.srcs/
+*.xpr
+*.dcp
+*.jou
+*.str
+vivado*.log
+vivado*.jou
+webtalk*
+usage_statistics_webtalk.*
+.Xil/
+NA/
+*.wdb
+xsim.dir/
+.hbs/
+
+# ---------------------------------------------------------------------------
+# Vitis / Eclipse / Theia
+# ---------------------------------------------------------------------------
+.metadata/
+.analytics
+RemoteSystemsTempFiles/
+_ide/
+.theia/
+.rigel_lopper/
+.vitis/
+.peers.ini
+.repo.yaml
+.vitisWorkspace.json
+ide_workspace*.log
+ide_gui.log
+IDE.log
+*.launch
+
+# ---------------------------------------------------------------------------
+# C / embedded build products
+# ---------------------------------------------------------------------------
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+*.o
+*.obj
+*.a
+*.d
+*.map
+*.su
+.cache/
+.clangd
+
+# ---------------------------------------------------------------------------
+# Verilator / simulation
+# ---------------------------------------------------------------------------
+obj_dir/
+*.vcd
+*.fst
+*.wlf
+
+# ---------------------------------------------------------------------------
+# Python / ML
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.conda/
+*.egg-info/
+.pytest_cache/
+# checkpoints and datasets are distributed separately (see BUILD.md)
+*.weights.h5
+runs/
+datasets/
+cifar-10-batches-py/
+*.tar.gz
+cifar_set.bin
+
+# ---------------------------------------------------------------------------
+# OS / editors
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+*~
+*.swp
+.vscode/
+.idea/
+
+# ---------------------------------------------------------------------------
+# Local-only material: release assets, publication review (never commit)
+# ---------------------------------------------------------------------------
+private/

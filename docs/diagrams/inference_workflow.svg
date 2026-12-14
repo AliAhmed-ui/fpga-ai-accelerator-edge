@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 600" width="1040" height="600" role="img" aria-label="Firmware-to-hardware inference workflow (ResNet multi-pass)"><title>Firmware-to-hardware inference workflow (ResNet multi-pass)</title><defs><marker id="a-data" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="a-ctrl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="a-clk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="a-flow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker></defs><rect x="0" y="0" width="1040" height="600" fill="#ffffff"/><text x="520" y="30" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#111827">Firmware-to-hardware inference workflow (ResNet-18 / ResNet-50, main.c)</text>
+<text x="520" y="50" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#475569">21 or 54 bundles run as 4 passes of the unchanged 16-bundle runtime; each pass is its own compiled copy of runtime.h</text>
+<rect x="20" y="66" width="320" height="510" rx="10" fill="#fbfdff" stroke="#cbd5e1" stroke-width="1.4" stroke-dasharray="7 5"/>
+<text x="32" y="84" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="start" fill="#475569">Host PC (xsdb, JTAG)</text>
+<rect x="360" y="66" width="320" height="510" rx="10" fill="#fbfdff" stroke="#cbd5e1" stroke-width="1.4" stroke-dasharray="7 5"/>
+<text x="372" y="84" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="start" fill="#475569">MicroBlaze firmware (main.c)</text>
+<rect x="700" y="66" width="320" height="510" rx="10" fill="#fbfdff" stroke="#cbd5e1" stroke-width="1.4" stroke-dasharray="7 5"/>
+<text x="712" y="84" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="start" fill="#475569">CGRA + DDR2</text>
+<rect x="40" y="100" width="280" height="70" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="180.0" y="125.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#7c3aed">run_on_board.tcl</text>
+<text x="180.0" y="143.5" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">prepare_input.py packs a CIFAR-10</text>
+<text x="180.0" y="158.0" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">test image into wbx.bin</text>
+<rect x="40" y="190" width="280" height="60" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="180.0" y="217.25" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#7c3aed">fpga -file · dow ELF</text>
+<text x="180.0" y="235.75" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">program bitstream, load app to LMB</text>
+<rect x="40" y="270" width="280" height="60" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="180.0" y="297.25" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#7c3aed">dow -data wbx.bin</text>
+<text x="180.0" y="315.75" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">model + image → DDR2 0xC800_0000</text>
+<rect x="40" y="350" width="280" height="60" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="180.0" y="377.25" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#7c3aed">SampleInfo → DDR2</text>
+<text x="180.0" y="395.75" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">image index, label, CRC; then con</text>
+<rect x="380" y="100" width="280" height="60" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="520.0" y="127.25" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#1d4ed8">Start</text>
+<text x="520.0" y="145.75" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">D-cache off (MSR), DDR2 read/write test</text>
+<rect x="380" y="175" width="280" height="60" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="520.0" y="202.25" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#1d4ed8">Model CRC check</text>
+<text x="520.0" y="220.75" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">CRC32 of wbx.bin vs model_reference.h</text>
+<rect x="380" y="250" width="280" height="60" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="520.0" y="277.25" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#1d4ed8">Copy weights per pass</text>
+<text x="520.0" y="295.75" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">into 4 pass memories (16 MB slots)</text>
+<rect x="380" y="325" width="280" height="80" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="520.0" y="347.75" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#1d4ed8">for pass k = 1..4: passk_run()</text>
+<text x="520.0" y="366.25" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">unchanged runtime.h run():</text>
+<text x="520.0" y="380.75" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">configure ≤ 16 bundles, START,</text>
+<text x="520.0" y="395.25" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">post-process every output tile</text>
+<rect x="380" y="420" width="280" height="60" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="520.0" y="447.25" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#1d4ed8">hand_over(k → k+1)</text>
+<text x="520.0" y="465.75" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">R18: retile() · R50: tile_nhwc()</text>
+<rect x="380" y="495" width="280" height="65" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="520.0" y="517.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#1d4ed8">Result on UART</text>
+<text x="520.0" y="536.0" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">10 class scores, raw logits,</text>
+<text x="520.0" y="550.5" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">prediction, CORRECT / WRONG</text>
+<rect x="720" y="300" width="280" height="130" rx="6" fill="#fff7ed" stroke="#c2410c" stroke-width="1.6"/>
+<text x="860.0" y="333.25" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#c2410c">Accelerator</text>
+<text x="860.0" y="351.75" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">reads weights + tiled x from DDR2</text>
+<text x="860.0" y="366.25" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">(CGRA DMA view 0x8000_0000)</text>
+<text x="860.0" y="380.75" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">writes 20-bit sums to</text>
+<text x="860.0" y="395.25" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">ping-pong ocm[0/1]</text>
+<text x="860.0" y="409.75" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">DONE_WRITE / DONE_READ handshake</text>
+<rect x="720" y="100" width="280" height="150" rx="6" fill="#f0fdf4" stroke="#15803d" stroke-width="1.6"/>
+<text x="860.0" y="143.25" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#15803d">DDR2 layout (ResNet-50)</text>
+<text x="860.0" y="161.75" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">0xC800_0000 model file (wbx.bin)</text>
+<text x="860.0" y="176.25" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">0xC900_0000 probe · 0xC900_1000 SampleInfo</text>
+<text x="860.0" y="190.75" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">0xCA/CB/CC/CD00_0000 pass 1-4</text>
+<text x="860.0" y="205.25" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">0xCE00_0000 pass .bss (runtime)</text>
+<text x="860.0" y="219.75" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">0xCE40_0000 CIFAR-10 test set (opt.)</text>
+<path d="M 180,170 L 180,190" fill="none" stroke="#0f766e" stroke-width="1.8" marker-end="url(#a-flow)"/>
+<path d="M 180,250 L 180,270" fill="none" stroke="#0f766e" stroke-width="1.8" marker-end="url(#a-flow)"/>
+<path d="M 180,330 L 180,350" fill="none" stroke="#0f766e" stroke-width="1.8" marker-end="url(#a-flow)"/>
+<path d="M 320,380 L 350,380 L 350,130 L 380,130" fill="none" stroke="#1d4ed8" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#a-ctrl)"/>
+<text x="350.0" y="249.0" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1d4ed8">con</text>
+<path d="M 520,160 L 520,175" fill="none" stroke="#0f766e" stroke-width="1.8" marker-end="url(#a-flow)"/>
+<path d="M 520,235 L 520,250" fill="none" stroke="#0f766e" stroke-width="1.8" marker-end="url(#a-flow)"/>
+<path d="M 520,310 L 520,325" fill="none" stroke="#0f766e" stroke-width="1.8" marker-end="url(#a-flow)"/>
+<path d="M 520,405 L 520,420" fill="none" stroke="#0f766e" stroke-width="1.8" marker-end="url(#a-flow)"/>
+<path d="M 520,480 L 520,495" fill="none" stroke="#0f766e" stroke-width="1.8" marker-end="url(#a-flow)"/>
+<path d="M 660,450 L 685,450 L 685,375 L 660,375" fill="none" stroke="#0f766e" stroke-width="1.8" marker-end="url(#a-flow)"/>
+<text x="612" y="418" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="start" fill="#0f766e">k + 1</text>
+<path d="M 660,340 L 720,340" fill="none" stroke="#1d4ed8" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#a-ctrl)"/>
+<text x="690.0" y="334.0" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#1d4ed8">AXI4-Lite</text>
+<path d="M 860,300 L 860,250" fill="none" stroke="#1f2937" stroke-width="1.8" marker-end="url(#a-data)" marker-start="url(#a-data)"/></svg>

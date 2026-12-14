@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 570" width="1040" height="570" role="img" aria-label="MicroBlaze and accelerator integration"><title>MicroBlaze and accelerator integration</title><defs><marker id="a-data" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="a-ctrl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="a-clk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="a-flow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker></defs><rect x="0" y="0" width="1040" height="570" fill="#ffffff"/><text x="520" y="30" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#111827">MicroBlaze ↔ accelerator integration: register interface and ping-pong output protocol</text>
+<text x="520" y="50" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#475569">dma_controller.sv registers (word index from CONFIG_BASEADDR 0x4000_0000) · runtime.h run() loop</text>
+<rect x="20" y="75" width="360" height="315" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="200" y="98" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#1d4ed8">MicroBlaze software (runtime.h)</text>
+<text x="36" y="124" font-family="SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="normal" text-anchor="start" fill="#1e3a8a">1 write 8-word config per bundle</text>
+<text x="36" y="148" font-family="SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="normal" text-anchor="start" fill="#1e3a8a">2 WEIGHTS_BASE, OCM_BASE[0/1],</text>
+<text x="36" y="172" font-family="SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="normal" text-anchor="start" fill="#1e3a8a">  N_BUNDLES_1</text>
+<text x="36" y="196" font-family="SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="normal" text-anchor="start" fill="#1e3a8a">3 START = 1</text>
+<text x="36" y="220" font-family="SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="normal" text-anchor="start" fill="#1e3a8a">4 poll DONE_WRITE[bank]</text>
+<text x="36" y="244" font-family="SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="normal" text-anchor="start" fill="#1e3a8a">5 read 20-bit sums from ocm[bank]:</text>
+<text x="36" y="268" font-family="SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="normal" text-anchor="start" fill="#1e3a8a">  pass sums, bias, requantize,</text>
+<text x="36" y="292" font-family="SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="normal" text-anchor="start" fill="#1e3a8a">  activation, residual, pool, re-tile</text>
+<text x="36" y="316" font-family="SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="normal" text-anchor="start" fill="#1e3a8a">6 DONE_READ[bank] = 1 (bank free)</text>
+<text x="36" y="340" font-family="SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="normal" text-anchor="start" fill="#1e3a8a">7 BUNDLE_DONE = 1 → next bundle</text>
+<text x="36" y="364" font-family="SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="normal" text-anchor="start" fill="#1e3a8a">8 last bundle: softmax + raw logits</text>
+<rect x="430" y="75" width="300" height="315" rx="6" fill="#fff7ed" stroke="#c2410c" stroke-width="1.6"/>
+<text x="580" y="98" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#c2410c">axi_cgra4ml_0 · dma_controller</text>
+<text x="448" y="128" font-family="SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="normal" text-anchor="start" fill="#9a3412">0x0</text>
+<text x="530" y="128" font-family="SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="normal" text-anchor="start" fill="#7c2d12">START</text>
+<text x="448" y="157" font-family="SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="normal" text-anchor="start" fill="#9a3412">0x1-0x2</text>
+<text x="530" y="157" font-family="SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="normal" text-anchor="start" fill="#7c2d12">DONE_READ[0..1]</text>
+<text x="448" y="186" font-family="SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="normal" text-anchor="start" fill="#9a3412">0x3-0x4</text>
+<text x="530" y="186" font-family="SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="normal" text-anchor="start" fill="#7c2d12">DONE_WRITE[0..1]</text>
+<text x="448" y="215" font-family="SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="normal" text-anchor="start" fill="#9a3412">0x5-0x6</text>
+<text x="530" y="215" font-family="SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="normal" text-anchor="start" fill="#7c2d12">OCM_BASE[0..1]</text>
+<text x="448" y="244" font-family="SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="normal" text-anchor="start" fill="#9a3412">0x7</text>
+<text x="530" y="244" font-family="SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="normal" text-anchor="start" fill="#7c2d12">WEIGHTS_BASE</text>
+<text x="448" y="273" font-family="SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="normal" text-anchor="start" fill="#9a3412">0x8</text>
+<text x="530" y="273" font-family="SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="normal" text-anchor="start" fill="#7c2d12">BUNDLE_DONE</text>
+<text x="448" y="302" font-family="SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="normal" text-anchor="start" fill="#9a3412">0x9</text>
+<text x="530" y="302" font-family="SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="normal" text-anchor="start" fill="#7c2d12">N_BUNDLES_1</text>
+<text x="448" y="331" font-family="SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="normal" text-anchor="start" fill="#9a3412">0xA-0xC</text>
+<text x="530" y="331" font-family="SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="normal" text-anchor="start" fill="#7c2d12">W/X/O_DONE (debug)</text>
+<text x="448" y="360" font-family="SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="normal" text-anchor="start" fill="#9a3412">16+8·b</text>
+<text x="530" y="360" font-family="SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="normal" text-anchor="start" fill="#7c2d12">bundle b config, 256 bit</text>
+<rect x="790" y="75" width="230" height="110" rx="6" fill="#fff7ed" stroke="#c2410c" stroke-width="1.6"/>
+<text x="905.0" y="120.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#c2410c">Weights DMA</text>
+<text x="905.0" y="138.5" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">AXI4 read from WEIGHTS_BASE</text>
+<text x="905.0" y="153.0" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">per pass and iteration</text>
+<rect x="790" y="200" width="230" height="80" rx="6" fill="#fff7ed" stroke="#c2410c" stroke-width="1.6"/>
+<text x="905.0" y="230.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#c2410c">Pixel DMA</text>
+<text x="905.0" y="248.5" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">AXI4 read of the tiled input</text>
+<text x="905.0" y="263.0" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">address from config RAM</text>
+<rect x="790" y="295" width="230" height="95" rx="6" fill="#fff7ed" stroke="#c2410c" stroke-width="1.6"/>
+<text x="905.0" y="325.25" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#c2410c">Output DMA</text>
+<text x="905.0" y="343.75" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">AXI4 write of one tile</text>
+<text x="905.0" y="358.25" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">to ocm[bank]; status sets</text>
+<text x="905.0" y="372.75" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">DONE_WRITE[bank]</text>
+<path d="M 380,150 L 430,150" fill="none" stroke="#1d4ed8" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#a-ctrl)"/>
+<text x="405.0" y="144.0" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#1d4ed8">write</text>
+<path d="M 430,220 L 380,220" fill="none" stroke="#1d4ed8" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#a-ctrl)"/>
+<text x="405.0" y="214.0" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#1d4ed8">read</text>
+<path d="M 730,130 L 790,130" fill="none" stroke="#1f2937" stroke-width="1.8" marker-end="url(#a-data)"/>
+<path d="M 730,240 L 790,240" fill="none" stroke="#1f2937" stroke-width="1.8" marker-end="url(#a-data)"/>
+<path d="M 730,340 L 790,340" fill="none" stroke="#1f2937" stroke-width="1.8" marker-end="url(#a-data)"/>
+<rect x="20" y="415" width="1000" height="130" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="40" y="441" font-family="Helvetica, Arial, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#111827">Ping-pong buffers ocm[0] / ocm[1] (inside Memory_st, in BRAM or DDR2)</text>
+<text x="40" y="466" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#334155">The output DMA writes tile k into ocm[k mod 2] only after the CPU has set DONE_READ for that bank. It clears the flag,</text>
+<text x="40" y="485" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#334155">writes the tile and raises DONE_WRITE when the AXI write response returns. The CPU post-processes one bank while the</text>
+<text x="40" y="504" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#334155">engine fills the other, so MAC work and software post-processing overlap. The CGRA performs only multiply-accumulates;</text>
+<text x="40" y="523" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#334155">everything else in the network runs on the MicroBlaze, which is why the soft CPU bounds end-to-end latency (results/).</text></svg>

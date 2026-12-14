@@ -1,0 +1,36 @@
+#define N_BUNDLES 7
+Bundle_t bundles [N_BUNDLES] = {
+   {.n=1  , .l=4  , .kw=7  , .coe=3  , .h=28 , .w=28 , .ci=1   , .co=8   , .w_kw2=25 , .t=3  , .p=1  , .cm=36 , .cm_p0=1  , .on=1  , .oh=7  , .ow=10 , .oc=8   , .ch=14 , .ph=7  , .cw=28 , .pw=10 , .pkh=3  , .psh=2  , .pkw=4  , .psw=3  , .xp_words=1344  , .b_offset=0    , .w_bpt=84   , .w_bpt_p0=84   , .x_bpt=672     , .x_bpt_p0=672     , .o_words=640     , .o_bytes=320     , .ib_out=1   , .in_buffer_idx=-1 , .out_buffer_idx=0  , .add_out_buffer_idx=0 , .add_in_buffer_idx=-1, .is_bias=1  , .is_flatten=0  , .is_softmax=0  , .x_pad=4  , .b_val_shift=9  , .b_bias_shift=0  , .ca_nzero=0  , .ca_shift=12 , .ca_pl_scale=0  , .aa_nzero=0  , .aa_shift=0  , .aa_pl_scale=0  , .pa_nzero=1  , .pa_shift=0  , .pa_pl_scale=0  , .softmax_frac=0  , .csh=2  , .csh_shift=1  , .psh_shift=0  , .csw=1  , .csw_shift=0  , .psw_shift=1  , .pool=POOL_AVG  , .softmax_max_i=0              , .header=       1104012790204123u, .debug_nhwc_words=560       },
+   {.n=1  , .l=1  , .kw=1  , .coe=24 , .h=7  , .w=10 , .ci=8   , .co=8   , .w_kw2=10 , .t=1  , .p=1  , .cm=256, .cm_p0=8  , .on=1  , .oh=7  , .ow=10 , .oc=8   , .ch=7  , .ph=7  , .cw=10 , .pw=10 , .pkh=1  , .psh=1  , .pkw=1  , .psw=1  , .xp_words=80    , .b_offset=9    , .w_bpt=96   , .w_bpt_p0=96   , .x_bpt=320     , .x_bpt_p0=320     , .o_words=960     , .o_bytes=480     , .ib_out=2   , .in_buffer_idx=0  , .out_buffer_idx=1  , .add_out_buffer_idx=1 , .add_in_buffer_idx=0 , .is_bias=1  , .is_flatten=0  , .is_softmax=0  , .x_pad=0  , .b_val_shift=9  , .b_bias_shift=0  , .ca_nzero=1  , .ca_shift=12 , .ca_pl_scale=0  , .aa_nzero=1  , .aa_shift=3  , .aa_pl_scale=3  , .pa_nzero=0  , .pa_shift=0  , .pa_pl_scale=0  , .softmax_frac=0  , .csh=1  , .csh_shift=0  , .psh_shift=0  , .csw=1  , .csw_shift=0  , .psw_shift=0  , .pool=POOL_NONE , .softmax_max_i=0              , .header=       1121622386831432u, .debug_nhwc_words=560       },
+   {.n=1  , .l=1  , .kw=7  , .coe=3  , .h=7  , .w=10 , .ci=8   , .co=8   , .w_kw2=7  , .t=3  , .p=1  , .cm=36 , .cm_p0=8  , .on=1  , .oh=7  , .ow=10 , .oc=8   , .ch=7  , .ph=7  , .cw=10 , .pw=10 , .pkh=1  , .psh=1  , .pkw=1  , .psw=1  , .xp_words=120   , .b_offset=33   , .w_bpt=672  , .w_bpt_p0=672  , .x_bpt=480     , .x_bpt_p0=480     , .o_words=960     , .o_bytes=480     , .ib_out=3   , .in_buffer_idx=1  , .out_buffer_idx=0  , .add_out_buffer_idx=-1, .add_in_buffer_idx=1 , .is_bias=1  , .is_flatten=0  , .is_softmax=0  , .x_pad=4  , .b_val_shift=9  , .b_bias_shift=0  , .ca_nzero=1  , .ca_shift=12 , .ca_pl_scale=0  , .aa_nzero=0  , .aa_shift=0  , .aa_pl_scale=0  , .pa_nzero=0  , .pa_shift=0  , .pa_pl_scale=0  , .softmax_frac=0  , .csh=1  , .csh_shift=0  , .psh_shift=0  , .csw=1  , .csw_shift=0  , .psw_shift=0  , .pool=POOL_NONE , .softmax_max_i=0              , .header=       1104854603821131u, .debug_nhwc_words=560       },
+   {.n=1  , .l=1  , .kw=5  , .coe=4  , .h=7  , .w=10 , .ci=8   , .co=8   , .w_kw2=8  , .t=2  , .p=1  , .cm=51 , .cm_p0=8  , .on=1  , .oh=7  , .ow=10 , .oc=8   , .ch=7  , .ph=7  , .cw=10 , .pw=10 , .pkh=1  , .psh=1  , .pkw=1  , .psw=1  , .xp_words=120   , .b_offset=42   , .w_bpt=480  , .w_bpt_p0=480  , .x_bpt=480     , .x_bpt_p0=480     , .o_words=960     , .o_bytes=480     , .ib_out=4   , .in_buffer_idx=0  , .out_buffer_idx=1  , .add_out_buffer_idx=-1, .add_in_buffer_idx=0 , .is_bias=1  , .is_flatten=0  , .is_softmax=0  , .x_pad=4  , .b_val_shift=9  , .b_bias_shift=0  , .ca_nzero=1  , .ca_shift=12 , .ca_pl_scale=0  , .aa_nzero=0  , .aa_shift=0  , .aa_pl_scale=0  , .pa_nzero=0  , .pa_shift=0  , .pa_pl_scale=0  , .softmax_frac=0  , .csh=1  , .csh_shift=0  , .psh_shift=0  , .csw=1  , .csw_shift=0  , .psw_shift=0  , .pool=POOL_NONE , .softmax_max_i=0              , .header=       1117773881176138u, .debug_nhwc_words=560       },
+   {.n=1  , .l=1  , .kw=3  , .coe=8  , .h=7  , .w=10 , .ci=8   , .co=24  , .w_kw2=9  , .t=3  , .p=1  , .cm=85 , .cm_p0=8  , .on=1  , .oh=7  , .ow=10 , .oc=24  , .ch=7  , .ph=7  , .cw=10 , .pw=10 , .pkh=1  , .psh=1  , .pkw=1  , .psw=1  , .xp_words=120   , .b_offset=50   , .w_bpt=288  , .w_bpt_p0=288  , .x_bpt=480     , .x_bpt_p0=480     , .o_words=1920    , .o_bytes=960     , .ib_out=5   , .in_buffer_idx=1  , .out_buffer_idx=0  , .add_out_buffer_idx=-1, .add_in_buffer_idx=-1, .is_bias=1  , .is_flatten=0  , .is_softmax=0  , .x_pad=4  , .b_val_shift=9  , .b_bias_shift=0  , .ca_nzero=0  , .ca_shift=12 , .ca_pl_scale=0  , .aa_nzero=0  , .aa_shift=0  , .aa_pl_scale=0  , .pa_nzero=0  , .pa_shift=0  , .pa_pl_scale=0  , .softmax_frac=0  , .csh=1  , .csh_shift=0  , .psh_shift=0  , .csw=1  , .csw_shift=0  , .psw_shift=0  , .pool=POOL_NONE , .softmax_max_i=0              , .header=       1117499038920777u, .debug_nhwc_words=1680      },
+   {.n=1  , .l=1  , .kw=1  , .coe=24 , .h=7  , .w=10 , .ci=24  , .co=10  , .w_kw2=10 , .t=1  , .p=1  , .cm=256, .cm_p0=24 , .on=1  , .oh=1  , .ow=1  , .oc=700 , .ch=7  , .ph=7  , .cw=10 , .pw=10 , .pkh=1  , .psh=1  , .pkw=1  , .psw=1  , .xp_words=80    , .b_offset=74   , .w_bpt=288  , .w_bpt_p0=288  , .x_bpt=960     , .x_bpt_p0=960     , .o_words=5600    , .o_bytes=2800    , .ib_out=6   , .in_buffer_idx=0  , .out_buffer_idx=1  , .add_out_buffer_idx=-1, .add_in_buffer_idx=-1, .is_bias=1  , .is_flatten=1  , .is_softmax=0  , .x_pad=0  , .b_val_shift=9  , .b_bias_shift=0  , .ca_nzero=0  , .ca_shift=12 , .ca_pl_scale=0  , .aa_nzero=0  , .aa_shift=0  , .aa_pl_scale=0  , .pa_nzero=0  , .pa_shift=0  , .pa_pl_scale=0  , .softmax_frac=0  , .csh=1  , .csh_shift=0  , .psh_shift=0  , .csw=1  , .csw_shift=0  , .psw_shift=0  , .pool=POOL_NONE , .softmax_max_i=0              , .header=       1121897264803912u, .debug_nhwc_words=700       },
+   {.n=1  , .l=1  , .kw=1  , .coe=24 , .h=1  , .w=1  , .ci=700 , .co=10  , .w_kw2=1  , .t=1  , .p=3  , .cm=256, .cm_p0=188, .on=1  , .oh=1  , .ow=1  , .oc=10  , .ch=1  , .ph=1  , .cw=1  , .pw=1  , .pkh=1  , .psh=1  , .pkw=1  , .psw=1  , .xp_words=8     , .b_offset=98   , .w_bpt=3072 , .w_bpt_p0=2256 , .x_bpt=1024    , .x_bpt_p0=752     , .o_words=10      , .o_bytes=40      , .ib_out=-1  , .in_buffer_idx=1  , .out_buffer_idx=-1 , .add_out_buffer_idx=-1, .add_in_buffer_idx=-1, .is_bias=0  , .is_flatten=0  , .is_softmax=1  , .x_pad=0  , .b_val_shift=0  , .b_bias_shift=0  , .ca_nzero=1  , .ca_shift=3  , .ca_pl_scale=0  , .aa_nzero=0  , .aa_shift=0  , .aa_pl_scale=0  , .pa_nzero=0  , .pa_shift=0  , .pa_pl_scale=0  , .softmax_frac=3  , .csh=1  , .csh_shift=0  , .psh_shift=0  , .csw=1  , .csw_shift=0  , .psw_shift=0  , .pool=POOL_NONE , .softmax_max_i=-98304         , .header=       1124714764021760u, .debug_nhwc_words=10        }
+};
+
+#define X_BITS_L2   2
+#define W_BITS_L2   2
+#define KH_MAX      9
+#define PE_ROWS     8
+#define PE_COLS     24
+
+#define N_OUT_BUF   2
+#define N_ADD_BUF   2
+#define WB_BYTES    13072
+#define W_BYTES     12876
+#define X_BYTES     672
+#define O_WORDS     10
+#define O_WORDS_MAX 5600
+#define O_BYTES_MAX 2800
+#define X_BYTES_ALL 6192
+#define NHWC_WORDS  6272
+#define Y_TYPE      int32_t
+#define B_TYPE      int16_t
+#define O_TYPE      float
+#define B_WORDS     98
+#define AXI_WIDTH   32
+#define CONFIG_BASEADDR 0x40000000
+#define DATA_DIR   "../vectors"
+
+static const uint8_t X_POSITION_INVERTED_MASKS [] = { 240, 15 };

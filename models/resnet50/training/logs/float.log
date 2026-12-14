@@ -1,0 +1,571 @@
+2026-12-06 17:03:39.290750: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-06 17:03:39.290827: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-06 17:03:39.292381: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-06 17:03:39.299098: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-06 17:03:40.079987: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+2026-12-06 17:03:41.114051: I external/local_xla/xla/stream_executor/cuda/cuda_executor.cc:901] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero. See more at https://github.com/torvalds/linux/blob/v6.0/Documentation/ABI/testing/sysfs-bus-pci#L344-L355
+2026-12-06 17:03:41.168129: I external/local_xla/xla/stream_executor/cuda/cuda_executor.cc:901] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero. See more at https://github.com/torvalds/linux/blob/v6.0/Documentation/ABI/testing/sysfs-bus-pci#L344-L355
+2026-12-06 17:03:41.170293: I external/local_xla/xla/stream_executor/cuda/cuda_executor.cc:901] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero. See more at https://github.com/torvalds/linux/blob/v6.0/Documentation/ABI/testing/sysfs-bus-pci#L344-L355
+2026-12-06 17:03:41.173626: I external/local_xla/xla/stream_executor/cuda/cuda_executor.cc:901] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero. See more at https://github.com/torvalds/linux/blob/v6.0/Documentation/ABI/testing/sysfs-bus-pci#L344-L355
+2026-12-06 17:03:41.175729: I external/local_xla/xla/stream_executor/cuda/cuda_executor.cc:901] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero. See more at https://github.com/torvalds/linux/blob/v6.0/Documentation/ABI/testing/sysfs-bus-pci#L344-L355
+2026-12-06 17:03:41.177981: I external/local_xla/xla/stream_executor/cuda/cuda_executor.cc:901] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero. See more at https://github.com/torvalds/linux/blob/v6.0/Documentation/ABI/testing/sysfs-bus-pci#L344-L355
+2026-12-06 17:03:41.297928: I external/local_xla/xla/stream_executor/cuda/cuda_executor.cc:901] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero. See more at https://github.com/torvalds/linux/blob/v6.0/Documentation/ABI/testing/sysfs-bus-pci#L344-L355
+2026-12-06 17:03:41.299801: I external/local_xla/xla/stream_executor/cuda/cuda_executor.cc:901] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero. See more at https://github.com/torvalds/linux/blob/v6.0/Documentation/ABI/testing/sysfs-bus-pci#L344-L355
+2026-12-06 17:03:41.301547: I tensorflow/core/common_runtime/gpu/gpu_process_state.cc:236] Using CUDA malloc Async allocator for GPU: 0
+2026-12-06 17:03:41.301676: I external/local_xla/xla/stream_executor/cuda/cuda_executor.cc:901] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero. See more at https://github.com/torvalds/linux/blob/v6.0/Documentation/ABI/testing/sysfs-bus-pci#L344-L355
+2026-12-06 17:03:41.303466: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1929] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 2124 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 3050 Ti Laptop GPU, pci bus id: 0000:01:00.0, compute capability: 8.6
+2026-12-06 17:03:41.354240: I external/local_xla/xla/stream_executor/cuda/cuda_executor.cc:901] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero. See more at https://github.com/torvalds/linux/blob/v6.0/Documentation/ABI/testing/sysfs-bus-pci#L344-L355
+Training on GPU: NVIDIA GeForce RTX 3050 Ti Laptop GPU
+2026-12-06 17:03:41.697456: I external/local_tsl/tsl/platform/default/subprocess.cc:304] Start cannot spawn child process: No such file or directory
+~/miniconda3/envs/cgra4ml_env/lib/python3.11/site-packages/keras/src/constraints.py:365: UserWarning: The `keras.constraints.serialize()` API should only be used for objects of type `keras.constraints.Constraint`. Found an instance of type <class 'qkeras.quantizers.quantized_bits'>, which may lead to improper serialization.
+  warnings.warn(
+54 x: (None, 32, 32, 3), prev:None
+55 x: (None, 8, 8, 64), prev:54
+56 x: (None, 8, 8, 64), prev:54
+57 x: (None, 8, 8, 64), prev:56
+58 x: (None, 8, 8, 64), prev:57
+59 x: (None, 8, 8, 256), prev:58
+60 x: (None, 8, 8, 64), prev:59
+61 x: (None, 8, 8, 64), prev:60
+62 x: (None, 8, 8, 256), prev:61
+63 x: (None, 8, 8, 64), prev:62
+64 x: (None, 8, 8, 64), prev:63
+65 x: (None, 8, 8, 256), prev:64
+66 x: (None, 8, 8, 256), prev:64
+67 x: (None, 8, 8, 128), prev:66
+68 x: (None, 8, 8, 128), prev:67
+69 x: (None, 8, 8, 512), prev:68
+70 x: (None, 8, 8, 128), prev:69
+71 x: (None, 8, 8, 128), prev:70
+72 x: (None, 8, 8, 512), prev:71
+73 x: (None, 8, 8, 128), prev:72
+74 x: (None, 8, 8, 128), prev:73
+75 x: (None, 8, 8, 512), prev:74
+76 x: (None, 8, 8, 128), prev:75
+77 x: (None, 8, 8, 128), prev:76
+78 x: (None, 8, 8, 512), prev:77
+79 x: (None, 8, 8, 512), prev:77
+80 x: (None, 8, 8, 256), prev:79
+81 x: (None, 8, 8, 256), prev:80
+82 x: (None, 8, 8, 1024), prev:81
+83 x: (None, 8, 8, 256), prev:82
+84 x: (None, 8, 8, 256), prev:83
+85 x: (None, 8, 8, 1024), prev:84
+86 x: (None, 8, 8, 256), prev:85
+87 x: (None, 8, 8, 256), prev:86
+88 x: (None, 8, 8, 1024), prev:87
+89 x: (None, 8, 8, 256), prev:88
+90 x: (None, 8, 8, 256), prev:89
+91 x: (None, 8, 8, 1024), prev:90
+92 x: (None, 8, 8, 256), prev:91
+93 x: (None, 8, 8, 256), prev:92
+94 x: (None, 8, 8, 1024), prev:93
+95 x: (None, 8, 8, 256), prev:94
+96 x: (None, 8, 8, 256), prev:95
+97 x: (None, 8, 8, 1024), prev:96
+98 x: (None, 8, 8, 1024), prev:96
+99 x: (None, 8, 8, 512), prev:98
+100 x: (None, 8, 8, 512), prev:99
+101 x: (None, 8, 8, 2048), prev:100
+102 x: (None, 8, 8, 512), prev:101
+103 x: (None, 8, 8, 512), prev:102
+104 x: (None, 8, 8, 2048), prev:103
+105 x: (None, 8, 8, 512), prev:104
+106 x: (None, 8, 8, 512), prev:105
+107 x: (None, 2048), prev:106
+108 x: (None, 32, 32, 3), prev:None
+109 x: (None, 8, 8, 64), prev:108
+110 x: (None, 8, 8, 64), prev:108
+111 x: (None, 8, 8, 64), prev:110
+112 x: (None, 8, 8, 64), prev:111
+113 x: (None, 8, 8, 256), prev:112
+114 x: (None, 8, 8, 64), prev:113
+115 x: (None, 8, 8, 64), prev:114
+116 x: (None, 8, 8, 256), prev:115
+117 x: (None, 8, 8, 64), prev:116
+118 x: (None, 8, 8, 64), prev:117
+119 x: (None, 8, 8, 256), prev:118
+120 x: (None, 8, 8, 256), prev:118
+121 x: (None, 8, 8, 128), prev:120
+122 x: (None, 8, 8, 128), prev:121
+123 x: (None, 8, 8, 512), prev:122
+124 x: (None, 8, 8, 128), prev:123
+125 x: (None, 8, 8, 128), prev:124
+126 x: (None, 8, 8, 512), prev:125
+127 x: (None, 8, 8, 128), prev:126
+128 x: (None, 8, 8, 128), prev:127
+129 x: (None, 8, 8, 512), prev:128
+130 x: (None, 8, 8, 128), prev:129
+131 x: (None, 8, 8, 128), prev:130
+132 x: (None, 8, 8, 512), prev:131
+133 x: (None, 8, 8, 512), prev:131
+134 x: (None, 8, 8, 256), prev:133
+135 x: (None, 8, 8, 256), prev:134
+136 x: (None, 8, 8, 1024), prev:135
+137 x: (None, 8, 8, 256), prev:136
+138 x: (None, 8, 8, 256), prev:137
+139 x: (None, 8, 8, 1024), prev:138
+140 x: (None, 8, 8, 256), prev:139
+141 x: (None, 8, 8, 256), prev:140
+142 x: (None, 8, 8, 1024), prev:141
+143 x: (None, 8, 8, 256), prev:142
+144 x: (None, 8, 8, 256), prev:143
+145 x: (None, 8, 8, 1024), prev:144
+146 x: (None, 8, 8, 256), prev:145
+147 x: (None, 8, 8, 256), prev:146
+148 x: (None, 8, 8, 1024), prev:147
+149 x: (None, 8, 8, 256), prev:148
+150 x: (None, 8, 8, 256), prev:149
+151 x: (None, 8, 8, 1024), prev:150
+152 x: (None, 8, 8, 1024), prev:150
+153 x: (None, 8, 8, 512), prev:152
+154 x: (None, 8, 8, 512), prev:153
+155 x: (None, 8, 8, 2048), prev:154
+156 x: (None, 8, 8, 512), prev:155
+157 x: (None, 8, 8, 512), prev:156
+158 x: (None, 8, 8, 2048), prev:157
+159 x: (None, 8, 8, 512), prev:158
+160 x: (None, 8, 8, 512), prev:159
+161 x: (None, 2048), prev:160
+2026-12-06 17:03:53.492807: I external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:454] Loaded cuDNN version 8904
+2026-12-06 17:03:53.583312: I external/local_tsl/tsl/platform/default/subprocess.cc:304] Start cannot spawn child process: No such file or directory
+Before training: {'loss': 0.7728503942489624, 'accuracy': 0.7287999987602234}
+Epoch 1/20
+162 x: (None, 32, 32, 3), prev:None
+163 x: (None, 8, 8, 64), prev:162
+164 x: (None, 8, 8, 64), prev:162
+165 x: (None, 8, 8, 64), prev:164
+166 x: (None, 8, 8, 64), prev:165
+167 x: (None, 8, 8, 256), prev:166
+168 x: (None, 8, 8, 64), prev:167
+169 x: (None, 8, 8, 64), prev:168
+170 x: (None, 8, 8, 256), prev:169
+171 x: (None, 8, 8, 64), prev:170
+172 x: (None, 8, 8, 64), prev:171
+173 x: (None, 8, 8, 256), prev:172
+174 x: (None, 8, 8, 256), prev:172
+175 x: (None, 8, 8, 128), prev:174
+176 x: (None, 8, 8, 128), prev:175
+177 x: (None, 8, 8, 512), prev:176
+178 x: (None, 8, 8, 128), prev:177
+179 x: (None, 8, 8, 128), prev:178
+180 x: (None, 8, 8, 512), prev:179
+181 x: (None, 8, 8, 128), prev:180
+182 x: (None, 8, 8, 128), prev:181
+183 x: (None, 8, 8, 512), prev:182
+184 x: (None, 8, 8, 128), prev:183
+185 x: (None, 8, 8, 128), prev:184
+186 x: (None, 8, 8, 512), prev:185
+187 x: (None, 8, 8, 512), prev:185
+188 x: (None, 8, 8, 256), prev:187
+189 x: (None, 8, 8, 256), prev:188
+190 x: (None, 8, 8, 1024), prev:189
+191 x: (None, 8, 8, 256), prev:190
+192 x: (None, 8, 8, 256), prev:191
+193 x: (None, 8, 8, 1024), prev:192
+194 x: (None, 8, 8, 256), prev:193
+195 x: (None, 8, 8, 256), prev:194
+196 x: (None, 8, 8, 1024), prev:195
+197 x: (None, 8, 8, 256), prev:196
+198 x: (None, 8, 8, 256), prev:197
+199 x: (None, 8, 8, 1024), prev:198
+200 x: (None, 8, 8, 256), prev:199
+201 x: (None, 8, 8, 256), prev:200
+202 x: (None, 8, 8, 1024), prev:201
+203 x: (None, 8, 8, 256), prev:202
+204 x: (None, 8, 8, 256), prev:203
+205 x: (None, 8, 8, 1024), prev:204
+206 x: (None, 8, 8, 1024), prev:204
+207 x: (None, 8, 8, 512), prev:206
+208 x: (None, 8, 8, 512), prev:207
+209 x: (None, 8, 8, 2048), prev:208
+210 x: (None, 8, 8, 512), prev:209
+211 x: (None, 8, 8, 512), prev:210
+212 x: (None, 8, 8, 2048), prev:211
+213 x: (None, 8, 8, 512), prev:212
+214 x: (None, 8, 8, 512), prev:213
+215 x: (None, 2048), prev:214
+216 x: (None, 32, 32, 3), prev:None
+217 x: (None, 8, 8, 64), prev:216
+218 x: (None, 8, 8, 64), prev:216
+219 x: (None, 8, 8, 64), prev:218
+220 x: (None, 8, 8, 64), prev:219
+221 x: (None, 8, 8, 256), prev:220
+222 x: (None, 8, 8, 64), prev:221
+223 x: (None, 8, 8, 64), prev:222
+224 x: (None, 8, 8, 256), prev:223
+225 x: (None, 8, 8, 64), prev:224
+226 x: (None, 8, 8, 64), prev:225
+227 x: (None, 8, 8, 256), prev:226
+228 x: (None, 8, 8, 256), prev:226
+229 x: (None, 8, 8, 128), prev:228
+230 x: (None, 8, 8, 128), prev:229
+231 x: (None, 8, 8, 512), prev:230
+232 x: (None, 8, 8, 128), prev:231
+233 x: (None, 8, 8, 128), prev:232
+234 x: (None, 8, 8, 512), prev:233
+235 x: (None, 8, 8, 128), prev:234
+236 x: (None, 8, 8, 128), prev:235
+237 x: (None, 8, 8, 512), prev:236
+238 x: (None, 8, 8, 128), prev:237
+239 x: (None, 8, 8, 128), prev:238
+240 x: (None, 8, 8, 512), prev:239
+241 x: (None, 8, 8, 512), prev:239
+242 x: (None, 8, 8, 256), prev:241
+243 x: (None, 8, 8, 256), prev:242
+244 x: (None, 8, 8, 1024), prev:243
+245 x: (None, 8, 8, 256), prev:244
+246 x: (None, 8, 8, 256), prev:245
+247 x: (None, 8, 8, 1024), prev:246
+248 x: (None, 8, 8, 256), prev:247
+249 x: (None, 8, 8, 256), prev:248
+250 x: (None, 8, 8, 1024), prev:249
+251 x: (None, 8, 8, 256), prev:250
+252 x: (None, 8, 8, 256), prev:251
+253 x: (None, 8, 8, 1024), prev:252
+254 x: (None, 8, 8, 256), prev:253
+255 x: (None, 8, 8, 256), prev:254
+256 x: (None, 8, 8, 1024), prev:255
+257 x: (None, 8, 8, 256), prev:256
+258 x: (None, 8, 8, 256), prev:257
+259 x: (None, 8, 8, 1024), prev:258
+260 x: (None, 8, 8, 1024), prev:258
+261 x: (None, 8, 8, 512), prev:260
+262 x: (None, 8, 8, 512), prev:261
+263 x: (None, 8, 8, 2048), prev:262
+264 x: (None, 8, 8, 512), prev:263
+265 x: (None, 8, 8, 512), prev:264
+266 x: (None, 8, 8, 2048), prev:265
+267 x: (None, 8, 8, 512), prev:266
+268 x: (None, 8, 8, 512), prev:267
+269 x: (None, 2048), prev:268
+2026-12-06 17:04:22.028339: E tensorflow/core/grappler/optimizers/meta_optimizer.cc:961] layout failed: INVALID_ARGUMENT: Size of values 0 does not match size of permutation 4 @ fanin shape ingradient_tape/model/res_net50/x_bundle_52/x_activation_69/SelectV2-2-TransposeNHWCToNCHW-LayoutOptimizer
+2026-12-06 17:04:23.780998: I external/local_xla/xla/service/service.cc:168] XLA service 0x7f449b8a9450 initialized for platform CUDA (this does not guarantee that XLA will be used). Devices:
+2026-12-06 17:04:23.781054: I external/local_xla/xla/service/service.cc:176]   StreamExecutor device (0): NVIDIA GeForce RTX 3050 Ti Laptop GPU, Compute Capability 8.6
+2026-12-06 17:04:23.786828: I tensorflow/compiler/mlir/tensorflow/utils/dump_mlir_util.cc:269] disabling MLIR crash reproducer, set env var `MLIR_CRASH_REPRODUCER_DIRECTORY` to enable.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796558663.883949  171278 device_compiler.h:186] Compiled cluster using XLA!  This line is logged at most once for the lifetime of the process.
+  Batch 50/704, accuracy 0.751
+  Batch 100/704, accuracy 0.754
+  Batch 150/704, accuracy 0.754
+  Batch 200/704, accuracy 0.751
+  Batch 250/704, accuracy 0.750
+  Batch 300/704, accuracy 0.752
+  Batch 350/704, accuracy 0.750
+  Batch 400/704, accuracy 0.750
+  Batch 450/704, accuracy 0.750
+  Batch 500/704, accuracy 0.749
+  Batch 550/704, accuracy 0.749
+  Batch 600/704, accuracy 0.749
+  Batch 650/704, accuracy 0.748
+  Batch 700/704, accuracy 0.749
+704/704 - 254s - loss: 0.7212 - accuracy: 0.7489 - val_loss: 0.7136 - val_accuracy: 0.7572 - lr: 0.0010 - 254s/epoch - 360ms/step
+Epoch 2/20
+  Batch 50/704, accuracy 0.752
+  Batch 100/704, accuracy 0.752
+  Batch 150/704, accuracy 0.761
+  Batch 200/704, accuracy 0.764
+  Batch 250/704, accuracy 0.766
+  Batch 300/704, accuracy 0.764
+  Batch 350/704, accuracy 0.763
+  Batch 400/704, accuracy 0.764
+  Batch 450/704, accuracy 0.763
+  Batch 500/704, accuracy 0.764
+  Batch 550/704, accuracy 0.764
+  Batch 600/704, accuracy 0.763
+  Batch 650/704, accuracy 0.762
+  Batch 700/704, accuracy 0.762
+704/704 - 225s - loss: 0.6781 - accuracy: 0.7622 - val_loss: 0.6890 - val_accuracy: 0.7606 - lr: 0.0010 - 225s/epoch - 320ms/step
+Epoch 3/20
+  Batch 50/704, accuracy 0.768
+  Batch 100/704, accuracy 0.772
+  Batch 150/704, accuracy 0.780
+  Batch 200/704, accuracy 0.778
+  Batch 250/704, accuracy 0.776
+  Batch 300/704, accuracy 0.776
+  Batch 350/704, accuracy 0.776
+  Batch 400/704, accuracy 0.775
+  Batch 450/704, accuracy 0.775
+  Batch 500/704, accuracy 0.776
+  Batch 550/704, accuracy 0.775
+  Batch 600/704, accuracy 0.775
+  Batch 650/704, accuracy 0.775
+  Batch 700/704, accuracy 0.775
+704/704 - 225s - loss: 0.6454 - accuracy: 0.7747 - val_loss: 0.7209 - val_accuracy: 0.7480 - lr: 0.0010 - 225s/epoch - 319ms/step
+Epoch 4/20
+  Batch 50/704, accuracy 0.783
+  Batch 100/704, accuracy 0.786
+  Batch 150/704, accuracy 0.788
+  Batch 200/704, accuracy 0.785
+  Batch 250/704, accuracy 0.787
+  Batch 300/704, accuracy 0.787
+  Batch 350/704, accuracy 0.785
+  Batch 400/704, accuracy 0.788
+  Batch 450/704, accuracy 0.788
+  Batch 500/704, accuracy 0.788
+  Batch 550/704, accuracy 0.788
+  Batch 600/704, accuracy 0.788
+  Batch 650/704, accuracy 0.787
+  Batch 700/704, accuracy 0.786
+704/704 - 225s - loss: 0.6139 - accuracy: 0.7860 - val_loss: 0.8831 - val_accuracy: 0.7216 - lr: 0.0010 - 225s/epoch - 320ms/step
+Epoch 5/20
+  Batch 50/704, accuracy 0.775
+  Batch 100/704, accuracy 0.783
+  Batch 150/704, accuracy 0.788
+  Batch 200/704, accuracy 0.794
+  Batch 250/704, accuracy 0.791
+  Batch 300/704, accuracy 0.793
+  Batch 350/704, accuracy 0.793
+  Batch 400/704, accuracy 0.792
+  Batch 450/704, accuracy 0.792
+  Batch 500/704, accuracy 0.793
+  Batch 550/704, accuracy 0.793
+  Batch 600/704, accuracy 0.793
+  Batch 650/704, accuracy 0.793
+  Batch 700/704, accuracy 0.793
+704/704 - 227s - loss: 0.5884 - accuracy: 0.7934 - val_loss: 0.6013 - val_accuracy: 0.7922 - lr: 0.0010 - 227s/epoch - 323ms/step
+Epoch 6/20
+  Batch 50/704, accuracy 0.785
+  Batch 100/704, accuracy 0.799
+  Batch 150/704, accuracy 0.801
+  Batch 200/704, accuracy 0.802
+  Batch 250/704, accuracy 0.799
+  Batch 300/704, accuracy 0.801
+  Batch 350/704, accuracy 0.804
+  Batch 400/704, accuracy 0.805
+  Batch 450/704, accuracy 0.805
+  Batch 500/704, accuracy 0.805
+  Batch 550/704, accuracy 0.803
+  Batch 600/704, accuracy 0.804
+  Batch 650/704, accuracy 0.804
+  Batch 700/704, accuracy 0.805
+704/704 - 226s - loss: 0.5618 - accuracy: 0.8048 - val_loss: 0.6659 - val_accuracy: 0.7708 - lr: 0.0010 - 226s/epoch - 321ms/step
+Epoch 7/20
+  Batch 50/704, accuracy 0.807
+  Batch 100/704, accuracy 0.817
+  Batch 150/704, accuracy 0.816
+  Batch 200/704, accuracy 0.815
+  Batch 250/704, accuracy 0.816
+  Batch 300/704, accuracy 0.816
+  Batch 350/704, accuracy 0.816
+  Batch 400/704, accuracy 0.815
+  Batch 450/704, accuracy 0.813
+  Batch 500/704, accuracy 0.814
+  Batch 550/704, accuracy 0.815
+  Batch 600/704, accuracy 0.815
+  Batch 650/704, accuracy 0.813
+  Batch 700/704, accuracy 0.814
+704/704 - 224s - loss: 0.5354 - accuracy: 0.8135 - val_loss: 0.6560 - val_accuracy: 0.7762 - lr: 0.0010 - 224s/epoch - 319ms/step
+Epoch 8/20
+  Batch 50/704, accuracy 0.823
+  Batch 100/704, accuracy 0.824
+  Batch 150/704, accuracy 0.824
+  Batch 200/704, accuracy 0.822
+  Batch 250/704, accuracy 0.818
+  Batch 300/704, accuracy 0.817
+  Batch 350/704, accuracy 0.819
+  Batch 400/704, accuracy 0.820
+  Batch 450/704, accuracy 0.819
+  Batch 500/704, accuracy 0.819
+  Batch 550/704, accuracy 0.819
+  Batch 600/704, accuracy 0.820
+  Batch 650/704, accuracy 0.820
+  Batch 700/704, accuracy 0.821
+704/704 - 224s - loss: 0.5152 - accuracy: 0.8208 - val_loss: 0.7575 - val_accuracy: 0.7482 - lr: 0.0010 - 224s/epoch - 319ms/step
+Epoch 9/20
+  Batch 50/704, accuracy 0.851
+  Batch 100/704, accuracy 0.850
+  Batch 150/704, accuracy 0.855
+  Batch 200/704, accuracy 0.856
+  Batch 250/704, accuracy 0.858
+  Batch 300/704, accuracy 0.858
+  Batch 350/704, accuracy 0.858
+  Batch 400/704, accuracy 0.859
+  Batch 450/704, accuracy 0.860
+  Batch 500/704, accuracy 0.862
+  Batch 550/704, accuracy 0.863
+  Batch 600/704, accuracy 0.864
+  Batch 650/704, accuracy 0.865
+  Batch 700/704, accuracy 0.865
+704/704 - 225s - loss: 0.3923 - accuracy: 0.8649 - val_loss: 0.4924 - val_accuracy: 0.8330 - lr: 1.0000e-04 - 225s/epoch - 320ms/step
+Epoch 10/20
+  Batch 50/704, accuracy 0.875
+  Batch 100/704, accuracy 0.876
+  Batch 150/704, accuracy 0.880
+  Batch 200/704, accuracy 0.879
+  Batch 250/704, accuracy 0.878
+  Batch 300/704, accuracy 0.875
+  Batch 350/704, accuracy 0.876
+  Batch 400/704, accuracy 0.877
+  Batch 450/704, accuracy 0.877
+  Batch 500/704, accuracy 0.876
+  Batch 550/704, accuracy 0.877
+  Batch 600/704, accuracy 0.877
+  Batch 650/704, accuracy 0.877
+  Batch 700/704, accuracy 0.877
+704/704 - 226s - loss: 0.3585 - accuracy: 0.8764 - val_loss: 0.4814 - val_accuracy: 0.8388 - lr: 1.0000e-04 - 226s/epoch - 321ms/step
+Epoch 11/20
+  Batch 50/704, accuracy 0.883
+  Batch 100/704, accuracy 0.883
+  Batch 150/704, accuracy 0.881
+  Batch 200/704, accuracy 0.878
+  Batch 250/704, accuracy 0.878
+  Batch 300/704, accuracy 0.879
+  Batch 350/704, accuracy 0.877
+  Batch 400/704, accuracy 0.878
+  Batch 450/704, accuracy 0.879
+  Batch 500/704, accuracy 0.881
+  Batch 550/704, accuracy 0.881
+  Batch 600/704, accuracy 0.881
+  Batch 650/704, accuracy 0.881
+  Batch 700/704, accuracy 0.881
+704/704 - 225s - loss: 0.3452 - accuracy: 0.8805 - val_loss: 0.4641 - val_accuracy: 0.8430 - lr: 1.0000e-04 - 225s/epoch - 320ms/step
+Epoch 12/20
+  Batch 50/704, accuracy 0.884
+  Batch 100/704, accuracy 0.888
+  Batch 150/704, accuracy 0.888
+  Batch 200/704, accuracy 0.889
+  Batch 250/704, accuracy 0.887
+  Batch 300/704, accuracy 0.887
+  Batch 350/704, accuracy 0.885
+  Batch 400/704, accuracy 0.884
+  Batch 450/704, accuracy 0.885
+  Batch 500/704, accuracy 0.885
+  Batch 550/704, accuracy 0.886
+  Batch 600/704, accuracy 0.885
+  Batch 650/704, accuracy 0.885
+  Batch 700/704, accuracy 0.885
+704/704 - 226s - loss: 0.3285 - accuracy: 0.8855 - val_loss: 0.4655 - val_accuracy: 0.8462 - lr: 1.0000e-04 - 226s/epoch - 321ms/step
+Epoch 13/20
+  Batch 50/704, accuracy 0.889
+  Batch 100/704, accuracy 0.891
+  Batch 150/704, accuracy 0.891
+  Batch 200/704, accuracy 0.892
+  Batch 250/704, accuracy 0.893
+  Batch 300/704, accuracy 0.893
+  Batch 350/704, accuracy 0.893
+  Batch 400/704, accuracy 0.892
+  Batch 450/704, accuracy 0.893
+  Batch 500/704, accuracy 0.892
+  Batch 550/704, accuracy 0.892
+  Batch 600/704, accuracy 0.892
+  Batch 650/704, accuracy 0.892
+  Batch 700/704, accuracy 0.891
+704/704 - 228s - loss: 0.3181 - accuracy: 0.8911 - val_loss: 0.4688 - val_accuracy: 0.8426 - lr: 1.0000e-04 - 228s/epoch - 324ms/step
+Epoch 14/20
+  Batch 50/704, accuracy 0.892
+  Batch 100/704, accuracy 0.892
+  Batch 150/704, accuracy 0.890
+  Batch 200/704, accuracy 0.892
+  Batch 250/704, accuracy 0.893
+  Batch 300/704, accuracy 0.892
+  Batch 350/704, accuracy 0.891
+  Batch 400/704, accuracy 0.891
+  Batch 450/704, accuracy 0.891
+  Batch 500/704, accuracy 0.892
+  Batch 550/704, accuracy 0.891
+  Batch 600/704, accuracy 0.891
+  Batch 650/704, accuracy 0.892
+  Batch 700/704, accuracy 0.892
+704/704 - 227s - loss: 0.3125 - accuracy: 0.8915 - val_loss: 0.4605 - val_accuracy: 0.8470 - lr: 1.0000e-04 - 227s/epoch - 323ms/step
+Epoch 15/20
+  Batch 50/704, accuracy 0.889
+  Batch 100/704, accuracy 0.894
+  Batch 150/704, accuracy 0.897
+  Batch 200/704, accuracy 0.896
+  Batch 250/704, accuracy 0.896
+  Batch 300/704, accuracy 0.895
+  Batch 350/704, accuracy 0.896
+  Batch 400/704, accuracy 0.896
+  Batch 450/704, accuracy 0.895
+  Batch 500/704, accuracy 0.895
+  Batch 550/704, accuracy 0.895
+  Batch 600/704, accuracy 0.896
+  Batch 650/704, accuracy 0.895
+  Batch 700/704, accuracy 0.894
+704/704 - 226s - loss: 0.3012 - accuracy: 0.8942 - val_loss: 0.4571 - val_accuracy: 0.8472 - lr: 1.0000e-04 - 226s/epoch - 321ms/step
+Epoch 16/20
+  Batch 50/704, accuracy 0.910
+  Batch 100/704, accuracy 0.905
+  Batch 150/704, accuracy 0.902
+  Batch 200/704, accuracy 0.902
+  Batch 250/704, accuracy 0.901
+  Batch 300/704, accuracy 0.900
+  Batch 350/704, accuracy 0.901
+  Batch 400/704, accuracy 0.901
+  Batch 450/704, accuracy 0.900
+  Batch 500/704, accuracy 0.899
+  Batch 550/704, accuracy 0.899
+  Batch 600/704, accuracy 0.898
+  Batch 650/704, accuracy 0.898
+  Batch 700/704, accuracy 0.899
+704/704 - 223s - loss: 0.2920 - accuracy: 0.8988 - val_loss: 0.4568 - val_accuracy: 0.8482 - lr: 1.0000e-04 - 223s/epoch - 317ms/step
+Epoch 17/20
+  Batch 50/704, accuracy 0.897
+  Batch 100/704, accuracy 0.894
+  Batch 150/704, accuracy 0.895
+  Batch 200/704, accuracy 0.898
+  Batch 250/704, accuracy 0.896
+  Batch 300/704, accuracy 0.898
+  Batch 350/704, accuracy 0.898
+  Batch 400/704, accuracy 0.899
+  Batch 450/704, accuracy 0.900
+  Batch 500/704, accuracy 0.900
+  Batch 550/704, accuracy 0.900
+  Batch 600/704, accuracy 0.900
+  Batch 650/704, accuracy 0.900
+  Batch 700/704, accuracy 0.900
+704/704 - 224s - loss: 0.2846 - accuracy: 0.8998 - val_loss: 0.4637 - val_accuracy: 0.8504 - lr: 1.0000e-04 - 224s/epoch - 318ms/step
+Epoch 18/20
+  Batch 50/704, accuracy 0.893
+  Batch 100/704, accuracy 0.898
+  Batch 150/704, accuracy 0.900
+  Batch 200/704, accuracy 0.901
+  Batch 250/704, accuracy 0.901
+  Batch 300/704, accuracy 0.901
+  Batch 350/704, accuracy 0.902
+  Batch 400/704, accuracy 0.901
+  Batch 450/704, accuracy 0.901
+  Batch 500/704, accuracy 0.901
+  Batch 550/704, accuracy 0.901
+  Batch 600/704, accuracy 0.902
+  Batch 650/704, accuracy 0.902
+  Batch 700/704, accuracy 0.901
+704/704 - 222s - loss: 0.2789 - accuracy: 0.9015 - val_loss: 0.4608 - val_accuracy: 0.8496 - lr: 1.0000e-04 - 222s/epoch - 316ms/step
+Epoch 19/20
+  Batch 50/704, accuracy 0.900
+  Batch 100/704, accuracy 0.906
+  Batch 150/704, accuracy 0.907
+  Batch 200/704, accuracy 0.906
+  Batch 250/704, accuracy 0.907
+  Batch 300/704, accuracy 0.907
+  Batch 350/704, accuracy 0.906
+  Batch 400/704, accuracy 0.906
+  Batch 450/704, accuracy 0.906
+  Batch 500/704, accuracy 0.906
+  Batch 550/704, accuracy 0.906
+  Batch 600/704, accuracy 0.905
+  Batch 650/704, accuracy 0.906
+  Batch 700/704, accuracy 0.905
+704/704 - 223s - loss: 0.2709 - accuracy: 0.9053 - val_loss: 0.4680 - val_accuracy: 0.8456 - lr: 1.0000e-04 - 223s/epoch - 316ms/step
+Epoch 20/20
+  Batch 50/704, accuracy 0.906
+  Batch 100/704, accuracy 0.908
+  Batch 150/704, accuracy 0.908
+  Batch 200/704, accuracy 0.908
+  Batch 250/704, accuracy 0.908
+  Batch 300/704, accuracy 0.909
+  Batch 350/704, accuracy 0.909
+  Batch 400/704, accuracy 0.908
+  Batch 450/704, accuracy 0.909
+  Batch 500/704, accuracy 0.909
+  Batch 550/704, accuracy 0.909
+  Batch 600/704, accuracy 0.910
+  Batch 650/704, accuracy 0.910
+  Batch 700/704, accuracy 0.910
+704/704 - 224s - loss: 0.2558 - accuracy: 0.9098 - val_loss: 0.4530 - val_accuracy: 0.8508 - lr: 1.0000e-05 - 224s/epoch - 318ms/step
+Best checkpoint validation set: {'loss': 0.4529650807380676, 'accuracy': 0.8507999777793884}
+~/miniconda3/envs/cgra4ml_env/lib/python3.11/site-packages/keras/src/engine/training.py:3103: UserWarning: You are saving your model as an HDF5 file via `model.save()`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')`.
+  saving_api.save_model(
+Probe: 20 distinct b51 activations and 20 distinct score vectors across 20 images

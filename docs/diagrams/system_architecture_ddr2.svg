@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 660" width="1040" height="660" role="img" aria-label="DDR2 SoC used for ResNet-18 and ResNet-50 on the Nexys A7-100T"><title>DDR2 SoC used for ResNet-18 and ResNet-50 on the Nexys A7-100T</title><defs><marker id="a-data" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="a-ctrl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="a-clk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="a-flow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker></defs><rect x="0" y="0" width="1040" height="660" fill="#ffffff"/><text x="520" y="30" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#111827">FPGA system architecture: MicroBlaze + CGRA4ML + MIG DDR2 (ResNet-18 / ResNet-50)</text>
+<text x="520" y="50" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#475569">Artix-7 XC7A100T on Digilent Nexys A7-100T  ·  all logic clocked by MIG ui_clk ≈ 81.25 MHz</text>
+<rect x="20" y="64" width="1000" height="460" rx="10" fill="#fbfdff" stroke="#cbd5e1" stroke-width="1.4" stroke-dasharray="7 5"/>
+<text x="32" y="82" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="start" fill="#475569">FPGA (xc7a100tcsg324-1)</text>
+<rect x="40" y="100" width="170" height="140" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="125.0" y="138.25" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#1d4ed8">microblaze_0</text>
+<text x="125.0" y="156.75" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">MicroBlaze v11, 32-bit</text>
+<text x="125.0" y="171.25" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">barrel shift, HW mul/div,</text>
+<text x="125.0" y="185.75" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">pattern compare</text>
+<text x="125.0" y="200.25" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">16 KB D-cache configured,</text>
+<text x="125.0" y="214.75" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">disabled by firmware</text>
+<rect x="100" y="270" width="110" height="60" rx="6" fill="#f0fdf4" stroke="#15803d" stroke-width="1.6"/>
+<text x="155.0" y="297.25" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#15803d">LMB BRAM</text>
+<text x="155.0" y="315.75" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">128 KB · 0x0</text>
+<rect x="40" y="420" width="170" height="60" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1.6"/>
+<text x="125.0" y="447.25" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#475569">mdm_1</text>
+<text x="125.0" y="465.75" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">MicroBlaze debug</text>
+<rect x="275" y="100" width="135" height="140" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1.6"/>
+<text x="342.5" y="160.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#475569">smartconnect_1</text>
+<text x="342.5" y="178.5" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">1 SI → 4 MI</text>
+<text x="342.5" y="193.0" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">CPU peripheral bus</text>
+<rect x="470" y="90" width="180" height="210" rx="6" fill="#fff7ed" stroke="#c2410c" stroke-width="1.6"/>
+<text x="560.0" y="156.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#c2410c">axi_cgra4ml_0</text>
+<text x="560.0" y="174.5" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">8 × 24 PE array</text>
+<text x="560.0" y="189.0" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">4-bit × 4-bit MACs</text>
+<text x="560.0" y="203.5" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">20-bit accumulators</text>
+<text x="560.0" y="218.0" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">registers @ 0x4000_0000</text>
+<text x="560.0" y="232.5" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">3 internal AXI DMAs:</text>
+<text x="560.0" y="247.0" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">pixel, weights, output</text>
+<rect x="470" y="330" width="180" height="55" rx="6" fill="#f0fdf4" stroke="#15803d" stroke-width="1.6"/>
+<text x="560.0" y="354.75" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#15803d">BRAM 64 KB</text>
+<text x="560.0" y="373.25" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">0xC000_0000 (not used)</text>
+<rect x="470" y="410" width="180" height="55" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1.6"/>
+<text x="560.0" y="434.75" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#475569">axi_uartlite_0</text>
+<text x="560.0" y="453.25" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">115200 8N1 · 0xC001_0000</text>
+<rect x="745" y="110" width="115" height="50" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1.6"/>
+<text x="802.5" y="132.25" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#475569">fifo_pixel</text>
+<text x="802.5" y="150.75" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">512-deep read</text>
+<rect x="745" y="190" width="115" height="50" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1.6"/>
+<text x="802.5" y="212.25" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#475569">fifo_weights</text>
+<text x="802.5" y="230.75" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">512-deep read FIFO</text>
+<rect x="690" y="360" width="140" height="60" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1.6"/>
+<text x="760.0" y="387.25" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#475569">clk_wiz_1</text>
+<text x="760.0" y="405.75" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">100 MHz → 200 MHz</text>
+<rect x="885" y="100" width="125" height="200" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1.6"/>
+<text x="947.5" y="168.25" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#475569">smartconnect_ddr</text>
+<text x="947.5" y="186.75" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">5 SI → 1 MI</text>
+<text x="947.5" y="201.25" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">SI: pixel, weights,</text>
+<text x="947.5" y="215.75" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">output, CPU (via</text>
+<text x="947.5" y="230.25" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">smartconnect_1),</text>
+<text x="947.5" y="244.75" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">CPU D-cache port</text>
+<rect x="885" y="330" width="125" height="120" rx="6" fill="#f0fdf4" stroke="#15803d" stroke-width="1.6"/>
+<text x="947.5" y="372.75" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#15803d">mig_7series_0</text>
+<text x="947.5" y="391.25" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">DDR2 controller</text>
+<text x="947.5" y="405.75" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">4:1 PHY</text>
+<text x="947.5" y="420.25" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">ui_clk ≈ 81.25 MHz</text>
+<rect x="40" y="555" width="170" height="55" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="125.0" y="579.75" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#7c3aed">USB-JTAG</text>
+<text x="125.0" y="598.25" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">xsdb: bitstream, ELF, model</text>
+<rect x="470" y="555" width="180" height="55" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="560.0" y="579.75" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#7c3aed">USB-UART</text>
+<text x="560.0" y="598.25" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">results to host PC</text>
+<rect x="820" y="550" width="200" height="65" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="920.0" y="572.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#7c3aed">DDR2 SDRAM 128 MB</text>
+<text x="920.0" y="591.0" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">CPU view 0xC800_0000</text>
+<text x="920.0" y="605.5" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">CGRA DMA view 0x8000_0000</text>
+<path d="M 210,150 L 275,150" fill="none" stroke="#1f2937" stroke-width="1.8" marker-end="url(#a-data)"/>
+<text x="242.5" y="144.0" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#1f2937">M_AXI_DP</text>
+<path d="M 155,240 L 155,270" fill="none" stroke="#1f2937" stroke-width="1.8" marker-end="url(#a-data)" marker-start="url(#a-data)"/>
+<path d="M 70,420 L 70,240" fill="none" stroke="#1d4ed8" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#a-ctrl)"/>
+<text x="70.0" y="330.0" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1d4ed8">debug</text>
+<path d="M 410,130 L 470,130" fill="none" stroke="#1d4ed8" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#a-ctrl)"/>
+<text x="440.0" y="124.0" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#1d4ed8">s_axil</text>
+<path d="M 360,240 L 360,357 L 470,357" fill="none" stroke="#1f2937" stroke-width="1.8" marker-end="url(#a-data)"/>
+<path d="M 300,240 L 300,437 L 470,437" fill="none" stroke="#1d4ed8" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#a-ctrl)"/>
+<path d="M 410,220 L 440,220 L 440,315 L 870,315 L 870,285 L 885,285" fill="none" stroke="#1f2937" stroke-width="1.8" marker-end="url(#a-data)"/>
+<text x="762.5" y="309.0" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#1f2937">CPU → DDR2</text>
+<path d="M 650,135 L 745,135" fill="none" stroke="#1f2937" stroke-width="1.8" marker-end="url(#a-data)"/>
+<text x="697.5" y="129.0" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#1f2937">m_axi_pixel</text>
+<path d="M 650,215 L 745,215" fill="none" stroke="#1f2937" stroke-width="1.8" marker-end="url(#a-data)"/>
+<text x="697.5" y="209.0" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#1f2937">m_axi_weights</text>
+<path d="M 860,135 L 885,135" fill="none" stroke="#1f2937" stroke-width="1.8" marker-end="url(#a-data)"/>
+<path d="M 860,215 L 885,215" fill="none" stroke="#1f2937" stroke-width="1.8" marker-end="url(#a-data)"/>
+<path d="M 650,275 L 872,275 L 872,255 L 885,255" fill="none" stroke="#1f2937" stroke-width="1.8" marker-end="url(#a-data)"/>
+<text x="705.5" y="269.0" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#1f2937">m_axi_output</text>
+<path d="M 947,300 L 947,330" fill="none" stroke="#1f2937" stroke-width="1.8" marker-end="url(#a-data)"/>
+<path d="M 830,390 L 885,390" fill="none" stroke="#b45309" stroke-width="1.8" stroke-dasharray="2 3" marker-end="url(#a-clk)"/>
+<text x="857.5" y="384.0" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#b45309">sys_clk</text>
+<path d="M 125,480 L 125,555" fill="none" stroke="#1f2937" stroke-width="1.8" marker-end="url(#a-data)" marker-start="url(#a-data)"/>
+<path d="M 560,465 L 560,555" fill="none" stroke="#1f2937" stroke-width="1.8" marker-end="url(#a-data)" marker-start="url(#a-data)"/>
+<path d="M 947,450 L 947,555" fill="none" stroke="#1f2937" stroke-width="1.8" marker-end="url(#a-data)" marker-start="url(#a-data)"/>
+<rect x="24" y="635" width="16" height="12" rx="2" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.4"/>
+<text x="46" y="645" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#334155">MicroBlaze</text>
+<rect x="134.0" y="635" width="16" height="12" rx="2" fill="#fff7ed" stroke="#c2410c" stroke-width="1.4"/>
+<text x="156.0" y="645" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#334155">CGRA4ML accelerator</text>
+<rect x="307.0" y="635" width="16" height="12" rx="2" fill="#f0fdf4" stroke="#15803d" stroke-width="1.4"/>
+<text x="329.0" y="645" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#334155">memory</text>
+<rect x="389.0" y="635" width="16" height="12" rx="2" fill="#f8fafc" stroke="#475569" stroke-width="1.4"/>
+<text x="411.0" y="645" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#334155">interconnect</text>
+<rect x="513.0" y="635" width="16" height="12" rx="2" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="535.0" y="645" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#334155">off-chip</text>
+<path d="M 609.0,641 L 635.0,641" stroke="#1f2937" stroke-width="1.8" marker-end="url(#a-data)"/>
+<text x="643.0" y="645" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#334155">AXI4 data</text>
+<path d="M 724.0,641 L 750.0,641" stroke="#1d4ed8" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#a-ctrl)"/>
+<text x="758.0" y="645" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#334155">AXI4-Lite / debug</text>
+<path d="M 895.0,641 L 921.0,641" stroke="#b45309" stroke-width="1.8" stroke-dasharray="2 3" marker-end="url(#a-clk)"/>
+<text x="929.0" y="645" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#334155">clock</text></svg>
